@@ -1,0 +1,48 @@
+{
+ "format": 1,
+ "language": "en",
+ "articles": [],
+ "images": {},
+ "sections": [
+  {
+   "id": "get-started",
+   "title": "Get started"
+  },
+  {
+   "id": "displays",
+   "title": "Connect a display"
+  },
+  {
+   "id": "input",
+   "title": "Mouse, trackpad and keyboard"
+  },
+  {
+   "id": "windows",
+   "title": "Windows and desktops"
+  },
+  {
+   "id": "apps",
+   "title": "Apps"
+  },
+  {
+   "id": "web",
+   "title": "Web, web apps and passwords"
+  },
+  {
+   "id": "iphone",
+   "title": "Your iPhone while connected"
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Fix a problem"
+  },
+  {
+   "id": "limits",
+   "title": "What iPhone doesn't allow"
+  },
+  {
+   "id": "support",
+   "title": "Privacy, support and feedback"
+  }
+ ]
+}

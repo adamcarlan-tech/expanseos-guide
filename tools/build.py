@@ -2,9 +2,9 @@
 """Checks the guide's content and builds what ExpanseOS downloads.
 
   python3 tools/build.py            check, then write public/
-  python3 tools/build.py --check    check only
+  python3 tools/build.py --check    check only; also fails if public/ is out of date
 
-public/ is the whole website the app reads, and nothing else in this repository is served. index.json names one file per
+public/ is what the app reads, straight from GitHub (raw.githubusercontent.com). index.json names one file per
 language with its SHA-256. <lang>.json holds every article in that language, so the app gets a complete, consistent guide in
 one download. Pictures are in images/<lang>/ and are listed with their SHA-256.
 """
@@ -134,7 +134,14 @@ def main():
     outputs["index.json"] = (json.dumps({"format": FORMAT, "languages": languages}, indent=1) + "\n").encode()
     if errors:
         sys.exit("\n".join(errors))
-    if "--check" not in sys.argv:
+    if "--check" in sys.argv:
+        stale = [name for name, data in outputs.items()
+                 if not (DIST / name).is_file() or (DIST / name).read_bytes() != data
+                 or any(not (DIST / i["path"]).is_file() or sha((DIST / i["path"]).read_bytes()) != i["sha256"]
+                        for i in json.loads(data).get("images", {}).values())]
+        if stale:
+            sys.exit("public/ is out of date, run tools/build.py: " + ", ".join(stale))
+    else:
         shutil.rmtree(DIST, ignore_errors=True)
         DIST.mkdir()
         for name, data in outputs.items():
