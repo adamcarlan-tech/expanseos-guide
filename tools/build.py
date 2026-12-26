@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """Checks the guide's content and builds what ExpanseOS downloads.
 
-  python3 tools/build.py            check, then write dist/
-  python3 tools/build.py --check    check only; also fails if dist/ is out of date
+  python3 tools/build.py            check, then write public/
+  python3 tools/build.py --check    check only
 
-dist/index.json names one file per language with its SHA-256. dist/<lang>.json holds every article in that language, so the
-app gets a complete, consistent guide in one download. Pictures stay in content/ and are listed with their SHA-256.
+public/ is the whole website the app reads, and nothing else in this repository is served. index.json names one file per
+language with its SHA-256. <lang>.json holds every article in that language, so the app gets a complete, consistent guide in
+one download. Pictures are in images/<lang>/ and are listed with their SHA-256.
 """
-import hashlib, json, re, sys
+import hashlib, json, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CONTENT, DIST = ROOT / "content", ROOT / "dist"
+CONTENT, DIST = ROOT / "content", ROOT / "public"
 FORMAT = 1
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 VERSION = re.compile(r"^\d+(\.\d+){0,2}$")
@@ -110,7 +111,7 @@ def build_language(folder, sections, slugs):
                 data = picture.read_bytes()
                 if len(data) > MAX_IMAGE:
                     fail(where, f"picture over {MAX_IMAGE} bytes: {target}")
-                images[target] = {"path": f"../content/{lang}/images/{target}", "sha256": sha(data), "bytes": len(data)}
+                images[target] = {"path": f"images/{lang}/{target}", "sha256": sha(data), "bytes": len(data)}
             articles.append({"id": slug, "section": section["id"], **meta, "body": body})
     return {"format": FORMAT, "language": lang, "articles": articles, "images": dict(sorted(images.items())),
             "sections": [{"id": s["id"], "title": names.get(s["id"], "")} for s in sections]}
@@ -133,15 +134,15 @@ def main():
     outputs["index.json"] = (json.dumps({"format": FORMAT, "languages": languages}, indent=1) + "\n").encode()
     if errors:
         sys.exit("\n".join(errors))
-    if "--check" in sys.argv:
-        stale = [name for name, data in outputs.items()
-                 if not (DIST / name).is_file() or (DIST / name).read_bytes() != data]
-        if stale:
-            sys.exit("dist/ is out of date, run tools/build.py: " + ", ".join(stale))
-    else:
-        DIST.mkdir(exist_ok=True)
+    if "--check" not in sys.argv:
+        shutil.rmtree(DIST, ignore_errors=True)
+        DIST.mkdir()
         for name, data in outputs.items():
             (DIST / name).write_bytes(data)
+            for image in json.loads(data).get("images", {}).values():
+                target = DIST / image["path"]
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(CONTENT / name.removesuffix(".json") / "images" / target.name, target)
     print(f"OK: {len(slugs)} articles, {len(languages)} language(s)")
 
 

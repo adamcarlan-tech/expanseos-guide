@@ -1,15 +1,16 @@
 # ExpanseOS User Guide
 
-The articles shown in the User Guide app in ExpanseOS. The app downloads them from here, so a change on `main` reaches
-people without an app update.
+The articles shown in the User Guide app in ExpanseOS. A push to `main` publishes them
+to the guide's website, where the app downloads them, so a change reaches people without an app update.
 
-This repository is public. Never add email addresses, personal details, support tickets or unannounced plans.
+This repository is private, but everything in `content/` on `main` becomes public. Never put email addresses, personal
+details, support tickets or unannounced plans in an article. Unfinished articles stay on a branch.
 
 ## Change an article
 
 1. Edit `content/en/articles/<id>.md`.
-2. Run `python3 tools/build.py`. It checks everything and rebuilds `dist/`, which is what the app reads.
-3. Commit the article and `dist/` together.
+2. Run `python3 tools/build.py --check`.
+3. Commit, and push to `main` to publish.
 
 To add an article, also list its id in `content/guide.json`. The order there is the order in the sidebar. An id never
 changes once published, because links in the app point to it.
