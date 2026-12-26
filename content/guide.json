@@ -1,0 +1,14 @@
+{
+  "sections": [
+    {"id": "get-started", "articles": []},
+    {"id": "displays", "articles": []},
+    {"id": "input", "articles": []},
+    {"id": "windows", "articles": []},
+    {"id": "apps", "articles": []},
+    {"id": "web", "articles": []},
+    {"id": "iphone", "articles": []},
+    {"id": "troubleshooting", "articles": []},
+    {"id": "limits", "articles": []},
+    {"id": "support", "articles": []}
+  ]
+}
