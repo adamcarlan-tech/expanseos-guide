@@ -31,4 +31,6 @@ If 7, 8, 9, U, I, O, J, K, L and M do nothing, Mouse Keys is on. It uses those k
 - For a Bluetooth keyboard, check that it is connected in Settings › Bluetooth.
 - For a USB keyboard, unplug it from the hub and plug it back in.
 
+::: more
 See also: [Connect a keyboard](expanseos://guide/connect-a-keyboard), [Keyboard shortcuts](expanseos://guide/keyboard-shortcuts)
+:::

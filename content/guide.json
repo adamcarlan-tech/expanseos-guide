@@ -7,7 +7,8 @@
         "learn-the-basics",
         "find-your-way-around",
         "keyboard-shortcuts"
-      ]
+      ],
+      "symbol": "sparkles"
     },
     {
       "id": "displays",
@@ -17,7 +18,8 @@
         "adapters-hubs-and-docks",
         "use-airplay",
         "resolution-and-size"
-      ]
+      ],
+      "symbol": "display"
     },
     {
       "id": "input",
@@ -27,7 +29,8 @@
         "connect-a-keyboard",
         "bluetooth-devices",
         "game-controllers"
-      ]
+      ],
+      "symbol": "computermouse"
     },
     {
       "id": "windows",
@@ -36,7 +39,8 @@
         "launcher-and-dock",
         "saved-desktops",
         "personalize-your-desktop"
-      ]
+      ],
+      "symbol": "macwindow.on.rectangle"
     },
     {
       "id": "apps",
@@ -51,7 +55,8 @@
         "photos-and-media",
         "terminal",
         "task-manager"
-      ]
+      ],
+      "symbol": "square.grid.2x2"
     },
     {
       "id": "web",
@@ -62,7 +67,8 @@
         "extensions",
         "cloud-gaming",
         "remote-desktop"
-      ]
+      ],
+      "symbol": "globe"
     },
     {
       "id": "iphone",
@@ -73,7 +79,8 @@
         "lock-and-passcode",
         "unplug-and-continue",
         "backup-and-restore"
-      ]
+      ],
+      "symbol": "iphone"
     },
     {
       "id": "troubleshooting",
@@ -86,21 +93,77 @@
         "picture-dim-flickers-or-wrong-size",
         "video-and-sound",
         "dropbox-files-missing"
-      ]
+      ],
+      "symbol": "wrench.and.screwdriver"
     },
     {
       "id": "limits",
       "articles": [
         "iphone-apps-on-the-monitor",
         "known-limits"
-      ]
+      ],
+      "symbol": "hand.raised"
     },
     {
       "id": "support",
       "articles": [
         "privacy",
         "contact-support"
-      ]
+      ],
+      "symbol": "questionmark.bubble"
     }
-  ]
+  ],
+  "symbols": {
+    "learn-the-basics": "hand.tap",
+    "find-your-way-around": "map",
+    "keyboard-shortcuts": "command",
+    "what-you-need": "checklist",
+    "connect-a-display": "display",
+    "adapters-hubs-and-docks": "cable.connector",
+    "use-airplay": "airplay.video",
+    "resolution-and-size": "arrow.up.left.and.arrow.down.right",
+    "iphone-trackpad-and-keyboard": "iphone",
+    "connect-a-mouse": "computermouse",
+    "connect-a-keyboard": "keyboard",
+    "bluetooth-devices": "antenna.radiowaves.left.and.right",
+    "game-controllers": "gamecontroller",
+    "move-and-arrange-windows": "rectangle.split.2x1",
+    "launcher-and-dock": "dock.rectangle",
+    "saved-desktops": "rectangle.on.rectangle",
+    "personalize-your-desktop": "paintbrush",
+    "built-in-apps": "square.grid.2x2",
+    "files": "com.pocketdesktop.files",
+    "cloud-storage": "icloud",
+    "notes": "com.pocketdesktop.text",
+    "office-documents": "doc.text",
+    "present-slides": "play.rectangle",
+    "calendar-reminders-contacts": "com.pocketdesktop.calendar",
+    "photos-and-media": "com.pocketdesktop.photos",
+    "terminal": "com.pocketdesktop.terminal",
+    "task-manager": "com.pocketdesktop.taskmanager",
+    "browse-the-web": "com.pocketdesktop.web",
+    "web-apps": "macwindow.badge.plus",
+    "passwords": "key",
+    "extensions": "puzzlepiece.extension",
+    "cloud-gaming": "gamecontroller",
+    "remote-desktop": "desktopcomputer",
+    "using-your-iphone-while-connected": "iphone",
+    "iphone-notifications": "bell.badge",
+    "battery-charging-and-heat": "battery.75percent",
+    "lock-and-passcode": "lock",
+    "unplug-and-continue": "powerplug",
+    "backup-and-restore": "arrow.counterclockwise.icloud",
+    "windows-wont-move": "macwindow",
+    "pointer-slow-or-laggy": "cursorarrow.motionlines",
+    "mouse-not-working": "computermouse",
+    "keys-missing-or-wrong": "keyboard.badge.ellipsis",
+    "no-picture": "display.trianglebadge.exclamationmark",
+    "picture-dim-flickers-or-wrong-size": "sun.min",
+    "video-and-sound": "speaker.wave.2",
+    "dropbox-files-missing": "questionmark.folder",
+    "iphone-apps-on-the-monitor": "apps.iphone",
+    "known-limits": "hand.raised",
+    "privacy": "hand.raised.fill",
+    "contact-support": "questionmark.bubble"
+  }
 }

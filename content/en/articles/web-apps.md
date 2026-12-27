@@ -9,6 +9,7 @@ A web app is a website that opens in its own window, with its own icon in the La
 
 ## Add one from the list
 
+::: beside
 1. Open the [Launcher](expanseos://launcher) (**⌥Space**, Alt+Space).
 2. Click **Add Web Apps…** at the bottom.
 3. Find a site and click **Add**.
@@ -16,6 +17,7 @@ A web app is a website that opens in its own window, with its own icon in the La
 ![The Web Apps window: featured sites such as ChatGPT and Google Docs, a place to add your own site, and the full list by category](welcome-web-apps.png)
 
 Site not in the list? Enter its address under **Add your own**.
+:::
 
 ## Add the site you're on
 

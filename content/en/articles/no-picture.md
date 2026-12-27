@@ -30,4 +30,6 @@ The display may be asleep. Move the pointer or press a key. You can change when 
 
 On your iPhone, open ExpanseOS and tap **Help**. Choose how you connect to see the steps, or tap **Contact support** to write to us. This works without a display.
 
-See also: [What you need](expanseos://guide/what-you-need), [Adapters, hubs and docks](expanseos://guide/adapters-hubs-and-docks)
+::: more
+See also: [What you need](expanseos://guide/what-you-need), [Choose an adapter, hub or dock](expanseos://guide/adapters-hubs-and-docks)
+:::

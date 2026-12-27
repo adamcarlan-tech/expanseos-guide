@@ -12,10 +12,12 @@ The first time you open each app, click **Continue** and allow access on your iP
 
 Open [Calendar](expanseos://app/com.pocketdesktop.calendar) to see your iCloud, Google, Exchange and other calendars.
 
+::: cards 2 calendar.badge.plus arrow.up.and.down.and.arrow.left.and.right calendar 1.square
 - **Add an event:** double-click a time, or press **⌘N** (Win+N).
 - **Move an event:** drag it.
 - **Change the view:** press **⌘1** to **⌘4** (Win+1 to Win+4).
 - **Go to today:** press **⌘T** (Win+T).
+:::
 
 You invite people on your iPhone. ExpanseOS saves the event first, then you add them there.
 

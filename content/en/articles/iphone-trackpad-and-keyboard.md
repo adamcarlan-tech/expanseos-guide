@@ -4,6 +4,7 @@ summary: Gestures, typing, and how to change the pointer speed.
 tags: [gestures, swipe, pinch, zoom, touchpad, on-screen keyboard, dictation]
 ---
 
+::: beside
 When a display is connected, your iPhone screen is a trackpad. Below it are buttons for the keyboard and the Launcher.
 
 ![The iPhone trackpad with the Click and Right-click buttons below it](welcome-trackpad.png)
@@ -20,6 +21,7 @@ When a display is connected, your iPhone screen is a trackpad. Below it are butt
 | Zoom | Pinch with two fingers |
 | Switch apps | Swipe left or right with three fingers |
 | Show the desktop | Swipe up with three fingers. Swipe up again to bring your windows back |
+:::
 
 ## Type with the iPhone keyboard
 

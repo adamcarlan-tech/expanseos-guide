@@ -6,6 +6,12 @@ tags: [requirements, compatible, iOS 26, iOS version, supported, iPhone models, 
 
 You need three things: an iPhone with iOS 26 or later, a monitor, TV or projector, and a cable, an adapter or AirPlay to connect them. A mouse and keyboard are optional.
 
+::: flow iphone cable.connector display
+- iPhone
+- Cable, hub or AirPlay
+- Monitor or TV
+:::
+
 ## How your iPhone connects
 
 ExpanseOS is optimized for iPhone 15 and later.
@@ -20,6 +26,7 @@ The iPhone Air, iPhone 17e and iPhone 16e have a USB-C port, but it doesn't send
 
 Older iPhones may feel slower with many windows open.
 
+::: columns display keyboard bolt
 ## Your display
 
 Any monitor, TV or projector with HDMI works with the right adapter. Many monitors also have a USB-C input. iPhone can use one external display at a time.
@@ -31,5 +38,8 @@ You don't need either one. Your iPhone is the trackpad and the keyboard. If you 
 ## Power
 
 Driving a display uses more battery than everyday iPhone use. For longer sessions, choose an adapter or hub with a charging port.
+:::
 
+::: more
 Next: [Connect a display](expanseos://guide/connect-a-display) or [Choose an adapter, hub or dock](expanseos://guide/adapters-hubs-and-docks)
+:::

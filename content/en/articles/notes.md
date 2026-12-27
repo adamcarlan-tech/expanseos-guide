@@ -24,6 +24,7 @@ Right-click a note to pin it to the top, rename it, duplicate it or delete it. F
 
 Deleted notes stay in the Trash until you remove them. Open the Trash in Notes to restore one.
 
+::: columns iphone laptopcomputer
 ## Use your notes on your iPhone
 
 - **Without a display:** open ExpanseOS on your iPhone to read and write the same notes.
@@ -32,6 +33,7 @@ Deleted notes stay in the Trash until you remove them. Open the Trash in Notes t
 ## Use your notes on a Mac
 
 Keep the ExpanseOS folder in iCloud Drive ([Storage settings](expanseos://settings/storage)). Your notes are then ordinary text files in iCloud Drive, in **ExpanseOS › Notes**. Open them in any text editor.
+:::
 
 ## Your Apple Notes
 

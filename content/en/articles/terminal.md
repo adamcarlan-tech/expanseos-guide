@@ -37,4 +37,6 @@ Your iPhone closes connections when it locks. To keep your programs running on t
 
 When no display is connected, open ExpanseOS on your iPhone to open a session on its own screen. Add your computers on the monitor first.
 
+::: more
 To see and control the whole desktop of a computer instead, see [Control another computer](expanseos://guide/remote-desktop).
+:::

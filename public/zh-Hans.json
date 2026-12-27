@@ -1,0 +1,1175 @@
+{
+ "format": 1,
+ "language": "zh-Hans",
+ "articles": [
+  {
+   "id": "welcome",
+   "section": "get-started",
+   "title": "欢迎使用ExpanseOS",
+   "summary": "了解ExpanseOS是什么，以及最值得先试试的几件事。",
+   "tags": [
+    "开始",
+    "入门",
+    "教程",
+    "介绍",
+    "简介",
+    "概览",
+    "新手",
+    "使用指南"
+   ],
+   "body": "::: hero\n![显示器上的ExpanseOS桌面，打开了浏览器、一份备忘录和“文件”窗口](hero-desktop.jpg)\n![用作触控板的iPhone](welcome-trackpad.png)\n\n## 跳出手机，*大有可为。*\n\n[掌握基本操作](expanseos://guide/learn-the-basics)\n:::\n\nExpanseOS让你的iPhone变身台式电脑。连接显示器或电视，即可拥有窗口、程序坞、菜单栏、文件和完整的桌面浏览器，全部在你的iPhone上运行。\n\n## 先试试这些\n\n::: cards 3 hand.tap square.grid.3x3 rectangle.split.2x1 folder contextualmenu.and.cursorarrow paintbrush\n- **[指向和点按](expanseos://guide/learn-the-basics)**：在iPhone上滑动手指即可移动指针。轻点即为点按。\n- **[打开App](expanseos://guide/launcher-and-dock)**：Launcher显示所有App。按 **⌥Space**（Alt+Space）即可打开。\n- **[两个窗口并排](expanseos://guide/move-and-arrange-windows)**：拖移各自的标题栏，分别放到左右两侧边缘。\n- **[查看文件](expanseos://guide/files)**：“文件”中有你的文稿、下载内容和云端文件夹。\n- **[右键点按任何内容](expanseos://guide/learn-the-basics)**：用两根手指轻点，查看可以执行的操作。\n- **[个性化](expanseos://guide/personalize-your-desktop)**：选取背景、强调色，以及深色或浅色外观。\n:::\n\n## 查找主题\n\n::: topics\n:::\n\n## 须知\n\n::: cards 3 iphone bolt square.grid.2x2\n- **保持ExpanseOS打开**：如果切换到其他iPhone App，iOS会改为在显示器上显示那个App。\n- **边用边充**：请使用带充电端口的转接器或集线器。\n- **[你的iPhone App](expanseos://guide/iphone-apps-on-the-monitor)**：iOS不允许它们在ExpanseOS中运行。了解原因以及替代方法。\n:::\n"
+  },
+  {
+   "id": "learn-the-basics",
+   "section": "get-started",
+   "symbol": "hand.tap",
+   "title": "掌握基本操作",
+   "summary": "指向、点按、键入、打开App和回到桌面。",
+   "tags": [
+    "点按",
+    "点击",
+    "单击",
+    "轻点",
+    "拖移",
+    "拖动",
+    "滚动",
+    "右键",
+    "打字",
+    "输入",
+    "教程",
+    "新手"
+   ],
+   "body": "你可以用iPhone屏幕控制显示器上的桌面，它就像笔记本电脑的触控板。\n\n::: beside\n![iPhone触控板，下方有“点按”和“右键点按”按钮](welcome-trackpad.png)\n\n## 指向和点按\n\n- **移动指针**：用一根手指滑动。\n- **点按**：用一根手指轻点，或按下触控板下方的“**点按**”。\n- **右键点按**：用两根手指轻点，或按下“**右键点按**”。\n- **拖移**：按住“**点按**”，再用另一根手指在触控板上滑动。\n- **滚动**：用两根手指向上或向下滑动。\n\n如果你有鼠标，请参阅[连接鼠标](expanseos://guide/connect-a-mouse)。\n\n## 键入\n\n1. 点按要键入的位置，例如备忘录或浏览器的地址栏。\n2. 如果iPhone键盘没有出现，请轻点触控板下方的“**键盘**”。\n3. 在iPhone上键入。文字会显示在显示器上。\n\n如果已连接键盘，直接键入即可。文字会输入到最前面的窗口。\n:::\n\n## 打开和关闭App\n\n1. 在程序坞中点按App，或按 **⌥Space**（Alt+Space）打开[Launcher](expanseos://launcher)，然后在其中点按App。\n2. 若要收起窗口，请点按标题栏中的 **–**。窗口会在程序坞中等候。\n3. 若要关闭窗口，请按 **⌘W**（Win+W）。\n4. 若要退出App，请按 **⌥Q**（Alt+Q）。\n\n> 请勿使用Win+Q，也就是 ⌘Q。你的iPhone会保留这个快捷键，并前往主屏幕。\n\n## 右键点按查看更多\n\n右键点按桌面、程序坞中的App、窗口的标题栏或文件。菜单中会显示可以执行的操作。\n\n::: more\n下一篇：[认识桌面](expanseos://guide/find-your-way-around)\n:::\n"
+  },
+  {
+   "id": "find-your-way-around",
+   "section": "get-started",
+   "symbol": "map",
+   "title": "认识桌面",
+   "summary": "菜单栏、程序坞、Launcher和iPhone屏幕上的内容。",
+   "tags": [
+    "菜单栏",
+    "状态图标",
+    "桌面",
+    "程序坞",
+    "Dock",
+    "快捷设置",
+    "界面",
+    "布局"
+   ],
+   "body": "桌面主要分为三部分：顶部的菜单栏、程序坞，以及两者之间放置窗口的区域。\n\n## 菜单栏\n\n- **ExpanseOS（标志）菜单**，位于左上角：包含本使用手册、“获取支持”、“系统设置”、“立即锁定”、“已保存的桌面”、“强制退出”和“让显示器睡眠”。\n- **App菜单**，位于其旁：最前面App的菜单，以及用于排列窗口的“**窗口**”菜单。\n- **帮助**，最后一个菜单：键入关键词可搜索本手册，打开最前面App的帮助，或获取支持。在小尺寸显示器上，它可能收在 **•••** 中。\n- **右侧的图标**：Launcher、桌面、鼠标或触控板、键盘、声音、网络、电池、快捷设置、时钟和用于通知的铃铛。将指针停在图标上可查看名称，点按即可打开。\n\n“**快捷设置**”中有深色或浅色外观、强调色和界面大小。\n\n::: columns dock.rectangle square.grid.3x3 desktopcomputer\n## 程序坞\n\n程序坞中有你喜爱的App、已打开的App、最小化的窗口、下载内容和废纸篓。请参阅[使用Launcher和程序坞](expanseos://guide/launcher-and-dock)。\n\n## Launcher\n\n[Launcher](expanseos://launcher)显示所有App，并带有搜索框。按 **⌥Space**（Alt+Space）可打开或关闭。\n\n## 桌面\n\n你可以在桌面上放置App、文件和文件夹。右键点按空白处可更改背景或整理图标。在多个图标周围拖移出一个框即可选中它们。\n:::\n\n## iPhone屏幕\n\n- 大片区域是触控板，其下方是“**点按**”和“**右键点按**”。\n- “**键盘**”用于显示或隐藏iPhone键盘。它旁边的按钮可打开Launcher。\n- **齿轮**用于打开快捷设置，如果画面与显示器不匹配，还可在其中调整显示器缩放和过扫描。\n\n所有设置都在显示器上的“[系统](expanseos://app/com.pocketdesktop.system)”中。请从ExpanseOS菜单中选取“**系统设置…**”。\n"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "section": "get-started",
+   "symbol": "command",
+   "title": "键盘快捷键",
+   "summary": "值得记住的快捷键，适用于Mac和Windows键盘。",
+   "tags": [
+    "按键",
+    "热键",
+    "组合键",
+    "command",
+    "alt",
+    "Windows键",
+    "截屏",
+    "截图",
+    "快捷方式"
+   ],
+   "body": "在Windows键盘上，**⌘** 是Windows键，**⌥** 是Alt，**⌃** 是Ctrl，**⇧** 是Shift。\n\n## App和窗口\n\n| 快捷键 | Windows键盘 | 功能 |\n|---|---|---|\n| **⌥Space** | Alt+Space | 打开或关闭Launcher |\n| **⌥Tab** | Alt+Tab | 切换App |\n| **⌥`** | Alt和Tab上方的键 | 将下一个窗口置于前面 |\n| **⌘N** | Win+N | 在大多数App中新建窗口，在“备忘录”中新建备忘录 |\n| **⌘W** | Win+W | 关闭窗口，或关闭浏览器中的标签页 |\n| **⌥H** | Alt+H | 最小化窗口 |\n| **⌥Q** | Alt+Q | 退出App |\n| **⌃F** | Ctrl+F | 填满显示器，再按一次即可还原 |\n| **⌃⌘F** | Ctrl+Win+F | 进入或退出全屏幕 |\n\n## 桌面\n\n| 快捷键 | Windows键盘 | 功能 |\n|---|---|---|\n| **⌃↑** | Ctrl+↑ | 显示你的桌面 |\n| **⌃←** 和 **⌃→** | Ctrl+← 和 Ctrl+→ | 前往上一个或下一个桌面 |\n| **⌥⌘N** | Alt+Win+N | 打开通知中心 |\n| **⌥⌘L** | Alt+Win+L | 锁定桌面 |\n| **⌥⌘Esc** | Alt+Win+Esc | 强制退出 |\n| **⌃⇧⌘3** | Ctrl+Shift+Win+3 | 为桌面截屏 |\n| **⌃⇧⌘4** | Ctrl+Shift+Win+4 | 为所选区域截屏 |\n| **F5** | F5 | 开始或停止听写 |\n\n## 文本和文件\n\n| 快捷键 | Windows键盘 | 功能 |\n|---|---|---|\n| **⌘C**、**⌘X**、**⌘V** | Win+C、Win+X、Win+V | 拷贝、剪切、粘贴 |\n| **⌘A** | Win+A | 全选 |\n| **⌘Z** | Win+Z | 撤销 |\n| **空格键** | 空格键 | 在“文件”中快速查看所选文件 |\n| **⌘⌫** | Win+Backspace | 在“文件”中将所选文件移到废纸篓 |\n\n## 浏览器\n\n| 快捷键 | Windows键盘 | 功能 |\n|---|---|---|\n| **⌘T** | Win+T | 新建标签页 |\n| **⇧⌘T** | Shift+Win+T | 重新打开上次关闭的标签页 |\n| **⌘L** | Win+L | 前往地址栏 |\n| **⌘F** | Win+F | 在页面中查找 |\n| **⌘R** | Win+R | 重新载入 |\n\n## 被iPhone保留的快捷键\n\n有些快捷键会先被iOS占用，任何App都收不到。请改用以下组合：\n\n::: cards 3\n- 用 **⌥Q** 代替⌘Q\n- 用 **⌥H** 代替⌘H\n- 用 **⌥Tab** 代替⌘Tab\n- 用 **⌥Space** 代替⌘Space\n- 用 **⌥`**（Alt和Tab上方的键）代替⌘加同一按键\n:::\n\nApp自己的快捷键显示在其菜单中相应命令的旁边。\n"
+  },
+  {
+   "id": "what-you-need",
+   "section": "displays",
+   "symbol": "checklist",
+   "title": "所需设备",
+   "summary": "一部iPhone、一台显示器或电视，以及连接两者的方式。",
+   "tags": [
+    "要求",
+    "兼容",
+    "iOS 26",
+    "iOS版本",
+    "支持",
+    "iPhone型号",
+    "机型",
+    "lightning",
+    "usb-c",
+    "iPhone 15"
+   ],
+   "body": "你需要三样东西：运行iOS 26或更高版本的iPhone；显示器、电视或投影仪；以及用于连接的线缆、转接器或AirPlay。鼠标和键盘可有可无。\n\n::: flow iphone cable.connector display\n- iPhone\n- 线缆、集线器或AirPlay\n- 显示器或电视\n:::\n\n## iPhone的连接方式\n\nExpanseOS针对iPhone 15及后续机型进行了优化。\n\n| 你的iPhone | 连接方式 | 画面 |\n|---|---|---|\n| 带USB-C的iPhone 15及后续机型（下列机型除外） | USB-C线缆、USB-C转HDMI转接器或AirPlay | 使用线缆时最高4K 60 Hz |\n| iPhone Air、iPhone 17e、iPhone 16e | 仅AirPlay | 取决于电视或接收设备 |\n| 带Lightning端口的iPhone | Apple的Lightning数字AV转接器或AirPlay | 使用转接器时最高1080p |\n\niPhone Air、iPhone 17e和iPhone 16e虽有USB-C端口，但不输出视频。用线缆连接显示器对它们无效。\n\n在打开很多窗口时，较旧的iPhone可能会显得较慢。\n\n::: columns display keyboard bolt\n## 你的显示器\n\n任何带HDMI的显示器、电视或投影仪，配合合适的转接器即可使用。许多显示器还带有USB-C输入端口。iPhone一次只能使用一台外接显示器。\n\n## 鼠标和键盘\n\n两者都不是必需的。你的iPhone就是触控板和键盘。如果你有蓝牙或USB鼠标和键盘，也可以使用。\n\n## 电源\n\n驱动显示器比日常使用iPhone更耗电。如需长时间使用，请选择带充电端口的转接器或集线器。\n:::\n\n::: more\n下一篇：[连接显示器](expanseos://guide/connect-a-display)或[选择转接器、集线器或扩展坞](expanseos://guide/adapters-hubs-and-docks)\n:::\n"
+  },
+  {
+   "id": "connect-a-display",
+   "section": "displays",
+   "symbol": "display",
+   "title": "连接显示器",
+   "summary": "通过USB-C或HDMI连接显示器、电视或投影仪。",
+   "tags": [
+    "显示器",
+    "电视",
+    "投影仪",
+    "线缆",
+    "数据线",
+    "hdmi",
+    "usb-c",
+    "外接屏幕",
+    "投屏",
+    "插线"
+   ],
+   "body": "在iPhone上打开ExpanseOS，然后连接线缆。你的桌面会出现在显示器上，iPhone则变成触控板和键盘。\n\niPhone Air、iPhone 17e和iPhone 16e无法通过线缆传输视频。请改用[AirPlay](expanseos://guide/use-airplay)。\n\n::: columns cable.connector tv\n## 通过USB-C连接\n\n1. 使用支持视频传输的USB-C线缆，或通过带显示输出的扩展坞，将iPhone连接到显示器。\n2. 打开显示器，并选择其USB-C或扩展坞输入源。\n3. 在桌面出现时，让ExpanseOS在iPhone上保持打开。\n\n> 有些USB-C线缆只能充电。如果没有画面，请换用支持视频传输的线缆。\n\n## 通过HDMI连接\n\n1. 将[转接器](expanseos://guide/adapters-hubs-and-docks)插到iPhone上：USB-C转HDMI转接器；带Lightning端口的iPhone则使用Apple的Lightning数字AV转接器。\n2. 用HDMI线缆连接转接器和显示器。\n3. 打开显示器，并选择相应的HDMI输入源。\n4. 在桌面出现时，让ExpanseOS在iPhone上保持打开。\n:::\n\n## 连接期间\n\n::: cards 3 iphone display powerplug\n- **让ExpanseOS保持在iPhone最前面**。当其他iPhone App来到前面时，iOS会收回显示器。再次打开ExpanseOS即可回到桌面。\n- **一次一台显示器**。iPhone仅支持一台外接显示器。\n- **随时可以拔掉**。请参阅[拔掉后继续](expanseos://guide/unplug-and-continue)。\n:::\n\n::: more\n如果显示器一直黑屏，请参阅[显示器没有画面](expanseos://guide/no-picture)。如果画面不匹配，请参阅[更改分辨率和大小](expanseos://guide/resolution-and-size)。\n:::\n"
+  },
+  {
+   "id": "adapters-hubs-and-docks",
+   "section": "displays",
+   "symbol": "cable.connector",
+   "title": "选择转接器、集线器或扩展坞",
+   "summary": "挑选时要注意什么，才能同时获得画面、供电和USB端口。",
+   "tags": [
+    "转接头",
+    "转换器",
+    "拓展坞",
+    "displayport",
+    "displaylink",
+    "alt mode",
+    "hdmi",
+    "充电",
+    "pd",
+    "usb集线器"
+   ],
+   "body": "带USB-C的iPhone，请选择支持 **DisplayPort Alt Mode** 并带充电端口的集线器或扩展坞。带Lightning端口的iPhone，请使用Apple的Lightning数字AV转接器。\n\n## 带USB-C的iPhone\n\n请在包装盒或规格说明中查找以下项目：\n\n- **DisplayPort Alt Mode**，有时写作“DP Alt Mode”。iPhone通过这一方式经USB-C传输视频。\n- **HDMI 2.0** 或更高版本（如需4K 60 Hz）。\n- **USB-C充电端口**，通常标有“PD”或“电源直通”，让iPhone边用边充。\n- **USB端口**（如需插接鼠标或键盘）。\n\n如果不需要充电或USB端口，一个简单的USB-C转HDMI转接器就够了。\n\n> 使用 **DisplayLink** 的扩展坞无法与iPhone配合使用。它们需要驱动程序，而iOS上无法安装。\n\niPhone Air、iPhone 17e和iPhone 16e无法通过USB-C传输视频，因此任何转接器或扩展坞都无法让它们输出画面。请使用[AirPlay](expanseos://guide/use-airplay)。\n\n## 带Lightning端口的iPhone\n\nApple的Lightning数字AV转接器带有用于连接显示器的HDMI端口和用于充电的Lightning端口。iOS将画面限制为1080p。\n\n## 集线器上的鼠标或键盘\n\n将USB鼠标或键盘插入集线器的USB端口即可，无需配对。鼠标仍需打开辅助触控。请参阅[连接鼠标](expanseos://guide/connect-a-mouse)。\n\n::: more\n下一篇：[连接显示器](expanseos://guide/connect-a-display)\n:::\n"
+  },
+  {
+   "id": "use-airplay",
+   "section": "displays",
+   "symbol": "airplay.video",
+   "title": "使用AirPlay",
+   "summary": "无需线缆，连接到Apple TV、Mac或支持AirPlay的电视。",
+   "tags": [
+    "无线",
+    "屏幕镜像",
+    "投屏",
+    "apple tv",
+    "智能电视",
+    "chromecast",
+    "隔空播放",
+    "cast"
+   ],
+   "body": "AirPlay无需线缆即可在Apple TV、Mac或支持AirPlay的电视上显示你的桌面。\n\n1. 确保iPhone与电视或Mac连接到同一Wi-Fi网络。\n2. 在iPhone上打开ExpanseOS。\n3. 打开控制中心：从iPhone右上角向下轻扫。\n4. 轻点“**屏幕镜像**”，然后选取你的Apple TV、Mac或电视。\n5. 如果显示器上出现验证码，请在iPhone上输入。\n6. 返回ExpanseOS并让它保持打开。\n\n## 断开连接\n\n打开控制中心，轻点“**屏幕镜像**”，然后轻点“**停止镜像**”。\n\n## 使用须知\n\n- **指针可能比使用线缆时反应慢**，因为画面经由Wi-Fi传输。如果你的iPhone支持，USB-C转HDMI连接的响应最快。\n- **有些电视会裁掉画面边缘**。请参阅[更改分辨率和大小](expanseos://guide/resolution-and-size)。\n\n## 可以使用Chromecast吗？\n\n不可以。iPhone的屏幕镜像使用AirPlay，而Chromecast无法接收AirPlay。请使用线缆、Apple TV或支持AirPlay的电视。\n"
+  },
+  {
+   "id": "resolution-and-size",
+   "section": "displays",
+   "symbol": "arrow.up.left.and.arrow.down.right",
+   "title": "更改分辨率和大小",
+   "summary": "放大或缩小文字，并解决画面不匹配的问题。",
+   "tags": [
+    "缩放",
+    "字体大小",
+    "文字大小",
+    "过扫描",
+    "超宽屏",
+    "带鱼屏",
+    "4k",
+    "拉伸",
+    "画面被裁切"
+   ],
+   "body": "若要放大或缩小菜单、按钮和文字，请打开“[显示与外观](expanseos://settings/display)”，在“**界面大小**”下选取一种大小。\n\n## 整体放大或缩小\n\n“**界面大小**”仅更改桌面自身的控件和文字。若要缩放所有内容（包括网页）：\n\n1. 打开“[显示与外观](expanseos://settings/display)”。\n2. 在“**高级设置**”下找到“**显示器缩放**”。\n3. 更改“**标度**”。ExpanseOS会为这台显示器记住此设置。\n\n这两项也可以在iPhone上更改。请轻点齿轮。\n\n## 更改分辨率\n\n1. 打开“[显示与外观](expanseos://settings/display)”。\n2. 在“**显示器**”下，在“**分辨率**”旁选取一种尺寸。当显示器提供多种尺寸时，此菜单才会出现。\n3. 如果画面正常，请点按“**保留**”。如果不执行任何操作，15秒后会恢复原来的分辨率。\n\niPhone最高输出4K。带Lightning端口的iPhone最高输出1080p。\n\n> iOS可能会列出显示器实际无法切换到的尺寸。如果没有任何变化，请选取其他尺寸。\n\n## 边缘被裁掉\n\n有些电视会裁切画面。请在“**过扫描边距**”下增大“**安全边距**”，直到能看到整个桌面。\n\n## 超宽显示器上画面被拉伸\n\niPhone输出的画面宽高比不超过16:9，因此超宽显示器会将其拉伸。这是iOS的限制。可以用以下两种方法之一解决：\n\n- 在“**显示器形状**”下选取你的显示器形状。桌面会以正确的比例填满显示器，但文字和图像会略显模糊。\n- 在显示器自带的菜单中，将宽高比设为16:9。画面更清晰，但两侧会有黑边。\n"
+  },
+  {
+   "id": "iphone-trackpad-and-keyboard",
+   "section": "input",
+   "symbol": "iphone",
+   "title": "将iPhone用作触控板和键盘",
+   "summary": "手势、键入，以及如何更改指针速度。",
+   "tags": [
+    "手势",
+    "轻扫",
+    "捏合",
+    "缩放",
+    "触摸板",
+    "屏幕键盘",
+    "虚拟键盘",
+    "听写"
+   ],
+   "body": "::: beside\n连接显示器后，iPhone屏幕就是触控板。其下方是键盘和Launcher的按钮。\n\n![iPhone触控板，下方有“点按”和“右键点按”按钮](welcome-trackpad.png)\n\n## 触控板手势\n\n| 要执行的操作 | 方法 |\n|---|---|\n| 移动指针 | 用一根手指滑动 |\n| 点按 | 用一根手指轻点，或按下“**点按**” |\n| 右键点按 | 用两根手指轻点，或按下“**右键点按**” |\n| 拖移 | 按住“**点按**”，再用另一根手指滑动 |\n| 滚动 | 用两根手指滑动 |\n| 缩放 | 用两根手指捏合 |\n| 切换App | 用三根手指向左或向右轻扫 |\n| 显示桌面 | 用三根手指向上轻扫。再次向上轻扫即可让窗口回来 |\n:::\n\n## 使用iPhone键盘键入\n\n1. 在显示器上点按要键入的位置。\n2. 如果键盘没有出现，请在iPhone上轻点“**键盘**”。\n3. 完成后轻点“**隐藏键盘**”。\n\n连接键盘后，该按钮会显示“**键盘已连接**”，此时请用那个键盘键入。\n\n## 更改指针速度\n\n1. 打开“[输入与键盘](expanseos://settings/input)”。\n2. 在“**触控板**”下更改“**速度**”。\n3. 更改“**加速**”，决定快速移动手指时指针加快多少。\n\n打开或关闭“**自然滚动**”可改变页面的移动方向。\n\n点按菜单栏中的触控板图标也可进入这些设置。\n"
+  },
+  {
+   "id": "connect-a-mouse",
+   "section": "input",
+   "symbol": "computermouse",
+   "title": "连接鼠标",
+   "summary": "先打开辅助触控，再配对或插入鼠标。",
+   "tags": [
+    "蓝牙鼠标",
+    "指针",
+    "光标",
+    "辅助触控",
+    "AssistiveTouch",
+    "跟踪速度",
+    "滚轮",
+    "妙控鼠标",
+    "magic mouse"
+   ],
+   "body": "iPhone需要打开辅助触控才能使用鼠标。请先打开它，然后在其中配对鼠标。\n\n## 打开辅助触控\n\n1. 在iPhone上，打开“**设置”>“无障碍”>“触控”>“辅助触控**”。\n2. 打开“**辅助触控**”。\n\n## 连接鼠标\n\n**USB鼠标**：插到集线器或扩展坞上即可，无需配对。\n\n**蓝牙鼠标**：\n\n1. 让鼠标进入配对模式。底部通常有一个按钮。\n2. 在iPhone上，打开“**设置”>“无障碍”>“触控”>“辅助触控”>“设备”>“蓝牙设备**”。\n3. 轻点你的鼠标。\n\n> 请在“辅助触控”中配对鼠标，而不是在“设置”>“蓝牙”中。\n\n## 推荐设置\n\n在同一个“辅助触控”页面上：\n\n::: cards 2 hand.tap timer circle.circle tortoise\n- **执行触控手势**：关闭。打开时，窗口可能无法移动，拖移还可能在iPhone上调出控制中心或Siri。\n- **停留控制**：关闭，以免指针自行点按。\n- **始终显示菜单**：关闭，让圆形按钮仅在连接鼠标时出现。\n- **追踪速度**：调到最慢。如果太慢，可稍微调高。\n:::\n\n然后在“[输入与键盘](expanseos://settings/input)”的“**鼠标**”下设定喜欢的速度。你还可以在那里更改滚轮速度和滚动方向。“鼠标”部分仅在连接鼠标时出现。\n\n## 使用须知\n\n- iPhone屏幕上也会出现一个小光标。\n- 在圆形辅助触控按钮所在的位置，右键点按会变成左键点按。请将按钮拖到右下角，以免妨碍操作。\n- 连接鼠标时主屏幕指示条会隐藏，因此鼠标无法通过上滑让你离开ExpanseOS。\n\n## Apple妙控鼠标\n\n使用可更换电池的第一代妙控鼠标可以移动和点按，但无法滚动。较新的型号无法连接到iPhone。带滚轮的鼠标是更好的选择。\n\n::: more\n如果有异常，请参阅[鼠标无法使用](expanseos://guide/mouse-not-working)或[窗口无法移动](expanseos://guide/windows-wont-move)。\n:::\n"
+  },
+  {
+   "id": "connect-a-keyboard",
+   "section": "input",
+   "symbol": "keyboard",
+   "title": "连接键盘",
+   "summary": "配对蓝牙键盘，或插入USB键盘。",
+   "tags": [
+    "蓝牙键盘",
+    "打字",
+    "输入",
+    "Windows键盘",
+    "语言",
+    "输入法",
+    "拼写",
+    "听写"
+   ],
+   "body": "在iPhone的“设置”中配对蓝牙键盘，或将USB键盘插到集线器上。你键入的内容会输入到最前面的窗口。\n\n::: columns keyboard cable.connector\n## 配对蓝牙键盘\n\n1. 让键盘进入配对模式。许多键盘需要按住蓝牙键，直到指示灯闪烁。\n2. 在iPhone上，打开“**设置”>“蓝牙**”。\n3. 轻点你的键盘。\n4. 如果要求输入配对码，请在键盘上键入并按下Return键。\n\n## 插入USB键盘\n\n将它连接到集线器或扩展坞的USB端口。无需配对。\n:::\n\n## Mac和Windows键盘\n\n两者都可以使用。在Windows键盘上，Windows键是 **⌘**，Alt是 **⌥**，Ctrl是 **⌃**。因此用于拷贝的 ⌘C 就是Win+C。请参阅[键盘快捷键](expanseos://guide/keyboard-shortcuts)。\n\n## 键入时切换语言\n\n如果你的iPhone添加了多种语言的键盘，按 **⌃Space**（Ctrl+Space）可切换到下一种。\n\n## 检查拼写\n\n1. 打开“[输入与键盘](expanseos://settings/input)”。\n2. 在“**拼写**”下打开“**键入时检查拼写**”。\n3. 选取“**拼写语言**”，或让它跟随iPhone。\n\nExpanseOS会提供更正建议，但不会自行更改你的文字。\n\n## 听写\n\n按 **F5** 开始听写，再按一次即可停止。如果你键盘上的F5另有用途，请在菜单栏中选取“**窗口 › 开始听写**”。\n\n::: more\n如果某个键没有反应或键入了错误的字符，请参阅[按键缺失或错误](expanseos://guide/keys-missing-or-wrong)。\n:::\n"
+  },
+  {
+   "id": "bluetooth-devices",
+   "section": "input",
+   "symbol": "antenna.radiowaves.left.and.right",
+   "title": "连接蓝牙设备",
+   "summary": "键盘、鼠标、游戏控制器和耳机应在哪里配对。",
+   "tags": [
+    "配对",
+    "耳机",
+    "airpods",
+    "无线",
+    "蓝牙",
+    "设置",
+    "手柄"
+   ],
+   "body": "蓝牙设备连接到你的iPhone，因此请在iPhone的“设置”中配对。配对后，ExpanseOS即可使用它们。\n\n| 设备 | 在iPhone上的配对位置 |\n|---|---|\n| 键盘 | “设置”>“蓝牙” |\n| 鼠标 | “设置”>“无障碍”>“触控”>“辅助触控”>“设备”>“蓝牙设备” |\n| 游戏控制器 | “设置”>“蓝牙” |\n| 耳机和扬声器 | “设置”>“蓝牙” |\n\n## 配对设备\n\n1. 让设备进入配对模式。如果不确定方法，请查看其说明书。\n2. 在iPhone上，打开表中所示的位置。\n3. 当设备名称出现时轻点它。\n\n> 鼠标是个例外。iPhone将其视为无障碍设备，因此要在“辅助触控”中配对。\n\n当你打开“设置”时，iOS会在显示器上显示它，取代你的桌面。再次打开ExpanseOS，桌面就会回来。\n\n## 检查是否已连接\n\n打开“[输入与键盘](expanseos://settings/input)”。“**设备**”中会显示鼠标和键盘是否已连接。\n\n::: more\n分别了解详情：[连接鼠标](expanseos://guide/connect-a-mouse)、[连接键盘](expanseos://guide/connect-a-keyboard)、[使用游戏控制器](expanseos://guide/game-controllers)\n:::\n"
+  },
+  {
+   "id": "game-controllers",
+   "section": "input",
+   "symbol": "gamecontroller",
+   "title": "使用游戏控制器",
+   "summary": "用实体手柄玩浏览器游戏，或把iPhone变成手柄。",
+   "tags": [
+    "手柄",
+    "游戏手柄",
+    "gamepad",
+    "xbox",
+    "playstation",
+    "dualshock",
+    "摇杆",
+    "玩游戏",
+    "虚拟手柄"
+   ],
+   "body": "你可以用蓝牙控制器玩浏览器中的游戏，也可以把iPhone用作控制器。\n\n## 使用蓝牙控制器\n\n1. 让控制器进入配对模式。具体方法见其说明书。\n2. 在iPhone上，打开“**设置”>“蓝牙**”，然后轻点控制器。\n3. 再次打开ExpanseOS，点按游戏窗口，将其置于前面。\n\n控制器操作的是最前面窗口中的游戏。它适用于网页上支持控制器的游戏，不能在桌面上移动指针。\n\n## 将iPhone用作控制器\n\n1. 在“[网页](expanseos://app/com.pocketdesktop.web)”中打开游戏。\n2. 在iPhone上，轻点“**控制器**”。如果没有看到，请轻点 **•••**，然后轻点“**用作控制器**”。\n3. 将iPhone横过来。\n\n若要更换按键，请轻点iPhone上的顶部栏，然后轻点“**布局**”。有适用于赛车、射击、格斗和复古游戏的布局。\n\n若要换回触控板，请按住iPhone屏幕顶部中央的按钮。\n\n> Amazon Luna、NVIDIA GeForce NOW和Xbox Cloud Gaming会自动显示“**控制器**”按钮。其他游戏请使用•••菜单。\n\n如果iPhone上显示“**游戏未处于焦点**”，说明有其他窗口挡在游戏前面。请轻点“**将游戏置于前面**”。\n\n::: more\n另请参阅：[玩云游戏](expanseos://guide/cloud-gaming)\n:::\n"
+  },
+  {
+   "id": "move-and-arrange-windows",
+   "section": "windows",
+   "symbol": "rectangle.split.2x1",
+   "title": "移动和排列窗口",
+   "summary": "移动、调整大小、平铺、最小化和进入全屏幕。",
+   "tags": [
+    "平铺",
+    "吸附",
+    "分屏",
+    "并排",
+    "最大化",
+    "全屏",
+    "调整大小",
+    "最小化",
+    "窗口"
+   ],
+   "body": "拖移窗口的标题栏即可移动窗口。拖移任意边缘即可调整大小。\n\n如果窗口不跟随拖移，请参阅[窗口无法移动](expanseos://guide/windows-wont-move)。\n\n## 两个窗口并排\n\n::: beside\n1. 拖移窗口的标题栏，直到指针到达显示器的左边缘或右边缘。\n2. 出现预览后松开。\n3. 将另一个窗口拖到对侧，做同样的操作。\n\n拖移两者之间的手柄可同时调整两个窗口的大小。\n\n![浏览器窗口和“备忘录”窗口并排平铺](welcome-tiling.png)\n:::\n\n## 填满显示器\n\n连按标题栏两下、点按最大化按钮，或按 **⌃F**（Ctrl+F）。再做一次即可还原窗口。\n\n## 使用现成布局\n\n1. 将指针停在 **–** 旁边的最大化按钮上。\n2. 点按一种布局：左半、右半、上半或下半，或者两个、三个或四个窗口组合。\n\n“**窗口**”菜单中和右键点按标题栏时也有同样的选项。\n\n## 进入全屏幕\n\n按 **⌃⌘F**（Ctrl+Win+F），或从“窗口”菜单中选取“**进入全屏幕**”。菜单栏和程序坞会隐藏。将指针移到顶部边缘可显示菜单栏。再按一次快捷键即可退出。\n\n## 最小化、关闭和整理\n\n::: cards 2 minus.square xmark.square square.grid.2x2 rectangle.stack.badge.minus\n- **最小化**：点按 **–**，或按 **⌥H**（Alt+H）。点按程序坞中的窗口可将其恢复。\n- **关闭**：按 **⌘W**（Win+W）。\n- **整理所有窗口**：选取“**窗口 › 整理窗口**”。\n- **全部关闭**：选取“**窗口 › 关闭所有窗口**”。\n:::\n\n## 查找其他窗口\n\n- **⌥Tab**（Alt+Tab）用于切换App。按住 ⌥ 并反复按Tab，直到选中所需App，然后松开。\n- **⌥`**（Alt和Tab上方的键）将下一个窗口置于前面。\n- “**窗口**”菜单列出所有打开的窗口。\n"
+  },
+  {
+   "id": "launcher-and-dock",
+   "section": "windows",
+   "symbol": "dock.rectangle",
+   "title": "使用Launcher和程序坞",
+   "summary": "打开和查找App与文件，把常用项目放在手边。",
+   "tags": [
+    "搜索",
+    "聚焦搜索",
+    "spotlight",
+    "开始菜单",
+    "任务栏",
+    "固定应用",
+    "打开应用",
+    "退出",
+    "强制退出",
+    "Dock"
+   ],
+   "body": "按 **⌥Space**（Alt+Space）打开[Launcher](expanseos://launcher)。它显示所有App，并可搜索桌面上的几乎所有内容。将最常用的App放在程序坞中。\n\n## 用Launcher查找\n\n::: beside\n1. 按 **⌥Space**（Alt+Space），或点按程序坞中的Launcher。\n2. 开始键入App、文件、文件夹、联系人、备忘录、日程、提醒事项或设置的名称。\n3. 使用 **↑** 和 **↓** 选取结果，然后按Return键打开。\n\n若要改为在文件夹中查看某个文件，请按 **⌘Return**（Win+Enter）。按 **Esc** 关闭Launcher。\n\n![Launcher搜索结果中显示一个App、一个文件夹和一个文件](welcome-launcher.png)\n\n键入算式（例如18*24）即可看到结果。按Return键可拷贝结果。\n\n共享显示器时，联系人和备忘录等个人结果会隐藏。\n:::\n\n拖移App可更改顺序。底部的“**添加网页App…**”可将网站变成App。请参阅[将网站当App使用](expanseos://guide/web-apps)。\n\n## 将App保留在程序坞中\n\n- 将App从Launcher拖到程序坞上，或者\n- 打开App，右键点按其在程序坞中的图标，然后选取“**保留在程序坞中**”。\n\n若要移除，请右键点按并选取“**从程序坞中移除**”。App不会被删除。“文件”始终保留在程序坞中。\n\n## 右键点按程序坞中的App\n\n你可以前往它的某个窗口、打开新窗口、将App添加到桌面或退出App。按住 **⌥**（Alt），“退出”会变成“**强制退出**”，用于卡住的App。\n\n## 更改程序坞\n\n右键点按程序坞的空白部分即可：\n\n- 将其移到底部、左侧或右侧\n- 将其隐藏，直到指针触及所在边缘\n- 打开“**放大**”，让指针下的图标变大\n\n大小可在“[桌面与程序坞](expanseos://settings/desktopDock)”中调整。\n"
+  },
+  {
+   "id": "saved-desktops",
+   "section": "windows",
+   "symbol": "rectangle.on.rectangle",
+   "title": "使用多个桌面",
+   "summary": "分开保存多组窗口，并在它们之间切换。",
+   "tags": [
+    "空间",
+    "虚拟桌面",
+    "工作区",
+    "调度中心",
+    "多桌面",
+    "切换桌面"
+   ],
+   "body": "桌面是ExpanseOS为你保存的一组窗口。例如，可以为工作和家庭各建一个，然后在它们之间切换。\n\n## 新建桌面\n\n1. 按 **⌃↑**（Ctrl+↑），或从ExpanseOS菜单中选取“**已保存的桌面…**”。\n2. 点按“**新建桌面**”。新桌面是空的。\n3. 在其中打开所需的App。\n\n你原来的桌面连同其窗口会一并保存。\n\n## 切换桌面\n\n- 按 **⌃←** 或 **⌃→**（Ctrl+← 或 Ctrl+→）前往上一个或下一个桌面。\n- 或按 **⌃↑**（Ctrl+↑），然后点按所需桌面。“**实况**”标示当前使用的桌面。\n\n::: columns pencil trash\n## 给桌面重新命名\n\n1. 按 **⌃↑**（Ctrl+↑）。\n2. 点按桌面名称，键入新名称，然后按Return键。\n\n## 删除桌面\n\n1. 按 **⌃↑**（Ctrl+↑）。\n2. 将指针停在桌面上，点按其删除按钮。\n3. 点按“**删除**”进行确认。\n\n其中的窗口和标签页将丢失。你保存的文件不会被删除。如果只有一个桌面，则无法删除。\n:::\n\n::: more\n另请参阅：[移动和排列窗口](expanseos://guide/move-and-arrange-windows)\n:::\n"
+  },
+  {
+   "id": "personalize-your-desktop",
+   "section": "windows",
+   "symbol": "paintbrush",
+   "title": "个性化桌面",
+   "summary": "更改背景、颜色、图标和程序坞。",
+   "tags": [
+    "壁纸",
+    "墙纸",
+    "背景",
+    "深色模式",
+    "暗黑模式",
+    "浅色模式",
+    "强调色",
+    "主题",
+    "图标"
+   ],
+   "body": "大部分外观设置集中在两处：“[显示与外观](expanseos://settings/display)”和“[桌面与程序坞](expanseos://settings/desktopDock)”。\n\n::: columns photo circle.lefthalf.filled\n## 更改背景\n\n1. 右键点按桌面，选取“**更改背景…**”。\n2. 点按图片，在显示器上预览。\n3. 点按“**应用**”保留，或点按“**取消**”返回。\n\n若要使用自己的图片，请点按“**从“照片”添加…**”或“**从“文件”添加…**”。“照片”会在iPhone上打开，请在那里选取图片。“**填充**”和“**适合**”决定图片在显示器上的摆放方式。\n\n## 选取深色或浅色\n\n1. 打开“[显示与外观](expanseos://settings/display)”。\n2. 在“**模式**”旁选取“**深色**”、“**浅色**”或“**自动**”。“自动”会跟随iPhone。\n3. 为按钮和所选内容选取“**强调色**”。\n\n背景在“桌面与程序坞”中有单独的“**外观**”设置，因此可以在浅色窗口下保留深色图片。\n:::\n\n## 排列桌面图标\n\n右键点按桌面即可：\n\n- 用“**整理**”理顺图标\n- 按名称或种类排列图标\n- 打开或关闭“**对齐到网格**”\n- 用“**隐藏桌面快捷方式**”将它们隐藏\n\n图标大小、标签大小和间距可在“[桌面与程序坞](expanseos://settings/desktopDock)”中调整。\n\n## 在桌面上添加项目\n\n右键点按程序坞或Launcher中的App，或“文件”中的文件，然后选取“**添加到桌面**”。若要移除，请右键点按并选取“**从桌面移除**”。App或文件本身不会被删除。\n\n::: more\n另请参阅：[使用Launcher和程序坞](expanseos://guide/launcher-and-dock)、[更改分辨率和大小](expanseos://guide/resolution-and-size)\n:::\n"
+  },
+  {
+   "id": "built-in-apps",
+   "section": "apps",
+   "symbol": "square.grid.2x2",
+   "title": "ExpanseOS自带的App",
+   "summary": "每个内置App的用途。",
+   "tags": [
+    "应用",
+    "软件",
+    "计算器",
+    "时钟",
+    "捕捉",
+    "截屏",
+    "查看器",
+    "PDF",
+    "文稿",
+    "电子表格",
+    "演示文稿",
+    "媒体播放器",
+    "系统"
+   ],
+   "body": "这些App开箱即用，无需安装。请从[Launcher](expanseos://launcher)（**⌥Space**，Alt+Space）中打开。\n\n## 网页和文件\n\n::: cards\n- **[网页](expanseos://app/com.pocketdesktop.web)**：带标签页、书签、密码和扩展的桌面浏览器。请参阅[浏览网页](expanseos://guide/browse-the-web)。\n- **[文件](expanseos://app/com.pocketdesktop.files)**：你的文稿、下载内容和云端文件夹。请参阅[使用文件](expanseos://guide/files)。\n:::\n\n## 文稿\n\n::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf\n- **[备忘录](expanseos://app/com.pocketdesktop.text)**：在显示器或iPhone上写备忘录。请参阅[写备忘录](expanseos://guide/notes)。\n- **文稿**：阅读Word和Pages文稿，编辑文本和RTF文件。\n- **电子表格**：阅读Excel工作簿和CSV文件。\n- **演示文稿**：阅读和演示PowerPoint与Keynote文件。请参阅[打开和编辑Office文稿](expanseos://guide/office-documents)。\n- **[查看器](expanseos://app/com.pocketdesktop.pdf)**：打开PDF和图像。可以添加标记、填写PDF表单，以及裁剪、旋转图像或调整图像大小。\n:::\n\n## 日常安排\n\n::: cards\n- **[日历](expanseos://app/com.pocketdesktop.calendar)**：iPhone上已有的日历。\n- **[提醒事项](expanseos://app/com.pocketdesktop.reminders)**：iPhone上已有的提醒事项列表。\n- **[联系人](expanseos://app/com.pocketdesktop.contacts)**：iPhone上已有的联系人。请参阅[日历、提醒事项和联系人](expanseos://guide/calendar-reminders-contacts)。\n- **[时钟](expanseos://app/com.pocketdesktop.clock)**：世界时钟、秒表和计时器。\n- **[计算器](expanseos://app/com.pocketdesktop.calculator)**：基本和科学计算、单位换算和历史记录。若只需快速算一下，在Launcher中键入即可。\n:::\n\n## 照片、视频和录制\n\n::: cards\n- **[照片](expanseos://app/com.pocketdesktop.photos)**：浏览iPhone上的照片和视频。\n- **[媒体播放器](expanseos://app/com.pocketdesktop.media)**：播放视频和音频文件。请参阅[照片、视频和音乐](expanseos://guide/photos-and-media)。\n- **[捕捉](expanseos://app/com.pocketdesktop.capture)**：截屏，以及录制桌面、摄像头或麦克风。按 **⌃⇧⌘3**（Ctrl+Shift+Win+3）截取整个桌面，按 **⌃⇧⌘4**（Ctrl+Shift+Win+4）截取所选区域。\n:::\n\n## 工具\n\n::: cards\n- **[任务管理器](expanseos://app/com.pocketdesktop.taskmanager)**：查看是什么在消耗iPhone的电量。请参阅[任务管理器](expanseos://guide/task-manager)。\n- **[终端](expanseos://app/com.pocketdesktop.terminal)**：连接你自己的电脑，并在上面键入命令。请参阅[用终端连接电脑](expanseos://guide/terminal)。\n- **[系统](expanseos://app/com.pocketdesktop.system)**：ExpanseOS的设置，例如显示器、输入、声音和备份。\n:::\n\n::: more\n还需要别的？许多服务可以作为[网页App](expanseos://guide/web-apps)使用。\n:::\n"
+  },
+  {
+   "id": "files",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.files",
+   "title": "使用文件",
+   "summary": "在“文件”中查找、预览、移动和删除文稿。",
+   "tags": [
+    "文件",
+    "文件夹",
+    "废纸篓",
+    "回收站",
+    "删除",
+    "重命名",
+    "搜索",
+    "快速查看",
+    "预览",
+    "下载",
+    "拷贝",
+    "复制",
+    "粘贴",
+    "撤销"
+   ],
+   "app": "com.pocketdesktop.files",
+   "body": "你的文稿保存在iCloud云盘或iPhone上的“**ExpanseOS文件夹**”中。可在“[文件](expanseos://app/com.pocketdesktop.files)”中查看。若要更改该文件夹的存放位置，请打开“[储存空间设置](expanseos://settings/storage)”。\n\n![“文件”窗口，边栏中有“位置”部分及其+按钮](welcome-files.png)\n\n## 打开或预览文件\n\n::: cards 3 arrow.up.forward.app eye iphone\n- **打开**：连按两下。\n- **预览**：选择文件并按下**空格键**。用 **←** 和 **→** 逐个浏览文件，再按一次**空格键**关闭。\n- **在iPhone屏幕上打开**：右键点按文件并选取“**在iPhone上打开**”。\n:::\n\n## 整理文件\n\n::: cards 2 folder.badge.plus pencil doc.on.doc plus.square.on.square rectangle.grid.2x2\n- **新建文件夹**：选取“**整理 › 新建文件夹**”（**⇧⌘N**，Shift+Win+N）。\n- **重新命名**：选择文件并按 **Return** 键。\n- **拷贝或移动**：使用 **⌘C**、**⌘X** 和 **⌘V**（Win+C、Win+X、Win+V）。也可以右键点按并选取“**移到…**”或“**拷贝到…**”。\n- **复制**：按 **⌘D**（Win+D）。\n- **更改显示方式**：在“**显示**”菜单中选取图标、列表或分栏。也可以在那里排序。\n:::\n\n## 搜索\n\n在搜索框中键入。选取是搜索当前打开的文件夹还是“**所有文件**”。搜索只查找文件和文件夹名称，不查找文件内的文字。\n\n## 删除或恢复文件\n\n1. 右键点按文件并选取“**移到废纸篓**”（**⌘⌫**，Win+Backspace）。\n2. 马上反悔了？按 **⌘Z**（Win+Z）。\n3. 若要以后找回，请打开边栏中的“**废纸篓**”，右键点按文件并选取“**恢复**”。\n\n“**清倒废纸篓…**”会永久移除废纸篓中的所有内容。\n\n::: more\n若要添加Dropbox或其他服务，请参阅[使用iCloud云盘、Dropbox和其他云储存](expanseos://guide/cloud-storage)。\n:::\n"
+  },
+  {
+   "id": "cloud-storage",
+   "section": "apps",
+   "symbol": "icloud",
+   "title": "使用iCloud云盘、Dropbox和其他云储存",
+   "summary": "将云端文件夹添加到“文件”，或在“网页”中打开服务。",
+   "tags": [
+    "iCloud云盘",
+    "iCloud Drive",
+    "Dropbox",
+    "Google Drive",
+    "谷歌云端硬盘",
+    "OneDrive",
+    "云盘",
+    "网盘",
+    "添加位置",
+    "同步",
+    "位置"
+   ],
+   "app": "com.pocketdesktop.files",
+   "body": "将iCloud云盘或Dropbox中的文件夹添加到“文件”，它会一直保留在边栏中。Google Drive和OneDrive请使用浏览器。\n\n## 将文件夹添加到“文件”\n\n你的iPhone上必须已安装该服务的App。\n\n1. 在显示器上打开“[文件](expanseos://app/com.pocketdesktop.files)”。\n2. 点按边栏中“**位置**”旁的 **+**，或选取“**文件 › 添加位置…**”。\n3. iPhone屏幕上会显示文件夹选择器。请在那里选取文件夹。\n\n该文件夹现在会出现在“**位置**”下。若要从边栏中移除，请右键点按并选取“**忘记位置…**”。\n\n如果某个位置显示“**重新连接**”，说明其访问权限已失效。请右键点按并选取“**重新连接…**”。\n\n## 仍在云端的文件\n\n有些文件需要先下载才能打开。“文件”会显示下载进行中。若要提前下载，请右键点按文件并选取“**下载**”。\n\n## Google Drive和OneDrive\n\n这两项无法添加到“文件”，因为它们的iPhone App不允许其他App打开其文件夹。请改在“[网页](expanseos://app/com.pocketdesktop.web)”中使用：\n\n- 前往drive.google.com或onedrive.com并登录。\n- 或通过Launcher底部的“**添加网页App…**”添加 **Google Drive** 或 **OneDrive**，让它在单独的窗口中打开。\n\n## 将自己的文件保存在iCloud中\n\nExpanseOS文件夹可以存放在iCloud云盘中，这样你的文稿也会出现在其他设备上。请在“[储存空间设置](expanseos://settings/storage)”中选取。\n\n::: more\nDropbox文件不见了？请参阅[Dropbox文件缺失或无法打开](expanseos://guide/dropbox-files-missing)。\n:::\n"
+  },
+  {
+   "id": "notes",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.text",
+   "title": "写备忘录",
+   "summary": "在显示器或iPhone上书写，并在其他设备上找到备忘录。",
+   "tags": [
+    "备忘录",
+    "苹果备忘录",
+    "Apple备忘录",
+    "笔记",
+    "记事本",
+    "写作",
+    "核对清单",
+    "置顶",
+    "文件夹",
+    "自动保存",
+    "iCloud",
+    "文本"
+   ],
+   "app": "com.pocketdesktop.text",
+   "body": "打开“[备忘录](expanseos://app/com.pocketdesktop.text)”，按 **⌘N**（Win+N），然后键入。备忘录会自动保存。\n\n## 设置备忘录格式\n\n选择一些文字，然后使用“**格式**”菜单或快捷键：\n\n- **粗体**、*斜体*和下划线：**⌘B**、**⌘I**、**⌘U**（Win+B、Win+I、Win+U）\n- 标题：**⌘1**、**⌘2**、**⌘3**，正文为 **⌘0**\n- 核对清单：**⇧⌘L**（Shift+Win+L）\n- 链接：**⌘K**（Win+K）\n\n若要添加图片或文件，请选取“**插入图像/附件…**”。\n\n## 保持备忘录井井有条\n\n右键点按备忘录，可将其置顶、重新命名、复制或删除。文件夹位于边栏中。\n\n删除的备忘录会留在废纸篓中，直到你将其移除。在“备忘录”中打开废纸篓即可恢复。\n\n::: columns iphone laptopcomputer\n## 在iPhone上使用备忘录\n\n- **没有显示器时**：在iPhone上打开ExpanseOS，阅读和撰写相同的备忘录。\n- **连接显示器时**：选取“**在iPhone上编辑**”，在iPhone屏幕上继续编辑备忘录。\n\n## 在Mac上使用备忘录\n\n将ExpanseOS文件夹保存在iCloud云盘中（[储存空间设置](expanseos://settings/storage)）。这样备忘录就是iCloud云盘“**ExpanseOS › Notes**”中的普通文本文件。可用任何文本编辑器打开。\n:::\n\n## 你的Apple备忘录\n\niOS不允许其他App读取iPhone自带的备忘录，因此它们不会显示在这里。若要访问，请在“网页”中打开[icloud.com/notes](https://www.icloud.com/notes)，并使用你的Apple账户登录。你在那里所做的更改会同步回iPhone。\n"
+  },
+  {
+   "id": "office-documents",
+   "section": "apps",
+   "symbol": "doc.text",
+   "title": "打开和编辑Office文稿",
+   "summary": "阅读Word、Excel和PowerPoint文件，并在线编辑。",
+   "tags": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Office",
+    "docx",
+    "xlsx",
+    "pptx",
+    "Pages",
+    "CSV",
+    "Google文档",
+    "Google Docs",
+    "Google表格",
+    "Google幻灯片",
+    "Microsoft 365",
+    "编辑",
+    "办公"
+   ],
+   "app": "com.pocketdesktop.office",
+   "body": "在“文件”中连按文稿两下即可阅读。若要更改Word、Excel或PowerPoint文件，请点按窗口顶部的“**在以下位置编辑…**”。\n\n## 各类文件的打开方式\n\n| App | 可打开的文件 |\n|---|---|\n| 文稿 | Word、Pages、RTF和文本文件 |\n| 电子表格 | Excel和CSV文件 |\n| 演示文稿 | PowerPoint和Keynote文件 |\n\nRTF和文本文件可直接在此编辑。其他文件以只读方式打开。\n\n## 编辑Word、Excel或PowerPoint文件\n\nExpanseOS会将副本发送到你的Microsoft 365或Google账户，在在线编辑器中打开，然后将你的更改带回原文件。\n\n1. 打开文件并点按“**在以下位置编辑…**”。\n2. 第一次使用时，选取“**Microsoft 365**”或“**Google**”，然后登录。登录的第一步在iPhone屏幕上完成。\n3. 在打开的窗口中编辑文稿。\n4. 点按栏中的“**同步**”将更改发送回去；完成后点按“**同步并关闭**”。\n\n系统会保留上一版本的备份。首次使用之后，该按钮会显示你所用编辑器的名称，例如“**在Word中编辑**”。\n\n若要使用其他编辑器或账户，请在“文稿”、“电子表格”或“演示文稿”中打开“**设置**”（**⌘,**，Win+逗号）。\n\n## 须知\n\n- 此功能适用于.docx、.xlsx和.pptx文件。Pages、Keynote以及较旧的.doc、.xls和.ppt文件没有在线编辑器。\n- Google幻灯片会移除演示文稿中的视频和声音。ExpanseOS会事先提醒你。若要保留，请使用PowerPoint。\n- 若要将CSV文件作为文本编辑，请在“文件”中右键点按它，选取“**打开方式**”，然后选取“**文稿**”。\n\n::: more\n要做演讲？请参阅[演示幻灯片](expanseos://guide/present-slides)。\n:::\n"
+  },
+  {
+   "id": "present-slides",
+   "section": "apps",
+   "symbol": "play.rectangle",
+   "title": "演示幻灯片",
+   "summary": "在显示器上放映PowerPoint、Keynote或PDF幻灯片，备注显示在iPhone上。",
+   "tags": [
+    "演示",
+    "放映",
+    "幻灯片",
+    "PPT",
+    "PowerPoint",
+    "Keynote",
+    "PDF",
+    "演讲者备注",
+    "演讲者视图",
+    "翻页笔",
+    "投影仪"
+   ],
+   "app": "com.pocketdesktop.office",
+   "body": "幻灯片会填满显示器，iPhone屏幕则显示备注和下一张幻灯片。\n\n1. 从“[文件](expanseos://app/com.pocketdesktop.files)”中打开PowerPoint或Keynote文件。它会在“演示文稿”中打开。\n2. 选取“**显示 › 从头开始演示**”（**⇧⌘Return**，Shift+Win+Enter）。若要从当前幻灯片开始，请按 **⌥⌘Return**（Alt+Win+Enter）。\n3. 若要停止，请按 **Esc**，或在iPhone上结束放映。\n\nPDF的操作方式相同。在“查看器”中打开PDF，然后选取“**从头开始演示**”。PDF没有演讲者备注。\n\n## 控制放映\n\n| 要执行的操作 | 在iPhone屏幕上 | 在键盘上 |\n|---|---|---|\n| 下一张幻灯片 | 向左轻扫 | **→** 或**空格键** |\n| 上一张幻灯片 | 向右轻扫 | **←** |\n| 显示器黑屏 | 轻点“**黑色**” | **B** |\n| 跳到某张幻灯片 | | 键入其编号，然后按 **Return** 键 |\n\niPhone还会显示计时器。用两个文字大小按钮可放大或缩小备注。\n\n若要指向幻灯片上的内容，请轻点iPhone上的指针按钮。iPhone会变成触控板，直到你返回演讲者视图。\n\n## 须知\n\n- 演示期间，通知会隐藏内容。可在“[通知](expanseos://settings/notifications)”中更改。\n- 在Keynote文件中，分部分构件出现的表格和图表会整体显示。\n- 无法打开设有密码的Keynote文件。请先在Keynote中移除密码。\n\n::: more\n若要更改演示文稿，请参阅[打开和编辑Office文稿](expanseos://guide/office-documents)。\n:::\n"
+  },
+  {
+   "id": "calendar-reminders-contacts",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calendar",
+   "title": "日历、提醒事项和联系人",
+   "summary": "查看和更改iPhone上已有的内容。",
+   "tags": [
+    "日历",
+    "提醒事项",
+    "联系人",
+    "通讯录",
+    "日程",
+    "约会",
+    "待办",
+    "Google日历",
+    "Exchange",
+    "权限",
+    "邀请"
+   ],
+   "body": "这三个App显示的是iPhone上已有的内容。你在这里所做的更改，iPhone上也会随之更改。\n\n首次打开每个App时，请点按“**继续**”，并在iPhone屏幕上允许访问。\n\n## 日历\n\n打开“[日历](expanseos://app/com.pocketdesktop.calendar)”，查看你的iCloud、Google、Exchange及其他日历。\n\n::: cards 2 calendar.badge.plus arrow.up.and.down.and.arrow.left.and.right calendar 1.square\n- **添加日程**：在某个时间上连按两下，或按 **⌘N**（Win+N）。\n- **移动日程**：拖移日程。\n- **切换视图**：按 **⌘1** 到 **⌘4**（Win+1到Win+4）。\n- **回到今天**：按 **⌘T**（Win+T）。\n:::\n\n邀请他人需在iPhone上操作。ExpanseOS会先保存日程，然后你在iPhone上添加受邀人。\n\n## 提醒事项\n\n打开“[提醒事项](expanseos://app/com.pocketdesktop.reminders)”查看你的列表。\n\n- **添加提醒事项**：按 **⌘N**（Win+N）。\n- **添加日期、重复或优先级**：选择提醒事项，按 **⌘I**（Win+I）查看其详细信息。\n- **完成提醒事项**：按 **⌘Return**（Win+Enter）。\n\n## 联系人\n\n打开“[联系人](expanseos://app/com.pocketdesktop.contacts)”，可搜索、添加、编辑和删除联系人，并用列表给他们分组。\n\n电话和信息会转到iPhone上继续。点按“**呼叫**”或“**信息**”，然后在iPhone屏幕上完成。\n\n删除联系人也会将其从iPhone以及使用同一账户的其他设备上移除。此操作无法撤销。\n\n## 如果App什么都不显示\n\n可能是访问权限已关闭。在iPhone上打开“**设置”>“ExpanseOS**”，允许完全访问“日历”、“提醒事项”或“通讯录”。\n"
+  },
+  {
+   "id": "photos-and-media",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.photos",
+   "title": "照片、视频和音乐",
+   "summary": "浏览iPhone的照片，播放视频和音频文件。",
+   "tags": [
+    "照片",
+    "图片",
+    "相册",
+    "幻灯片",
+    "视频",
+    "音乐",
+    "播放器",
+    "MP4",
+    "MP3",
+    "字幕",
+    "实况照片",
+    "相簿"
+   ],
+   "body": "## 查看照片\n\n1. 打开“[照片](expanseos://app/com.pocketdesktop.photos)”并点按“**继续**”。\n2. 在iPhone屏幕上，选取共享所有照片还是仅部分照片。\n3. 连按照片两下可放大查看。用 **←** 和 **→** 切换到下一张。\n\n不会拷贝或上传任何内容。新拍的照片会自动显示。\n\n::: cards 3 play.rectangle.on.rectangle info.circle photo.on.rectangle\n- **幻灯片显示**：按 **⌥⌘S**（Alt+Win+S）。\n- **照片详细信息**：按 **⌘I**（Win+I）。\n- **放大或缩小缩略图**：按 **⌘+** 或 **⌘-**（Win+加号或Win+减号）。\n:::\n\n“照片”仅显示你的图库。若要编辑或删除照片，请使用iPhone上的“照片”App。若要在这里处理照片副本，请打开照片，然后在“**文件**”菜单中选取“**在查看器中打开**”。\n\n如果只共享了部分照片，选取“**管理所选内容…**”可添加更多。共享所有照片时才会显示相簿。\n\n## 播放视频或音频文件\n\n在“[文件](expanseos://app/com.pocketdesktop.files)”中连按文件两下。它会在“[媒体播放器](expanseos://app/com.pocketdesktop.media)”中打开，该App可播放MP4、MOV、M4V、MP3、M4A、WAV和AIFF文件。\n\n::: cards 2 playpause arrow.up.left.and.arrow.down.right gauge.with.dots.needle.67percent captions.bubble\n- **播放或暂停**：按**空格键**。\n- **全屏幕**：按 **⌃⌘F**（Ctrl+Win+F）。\n- **加快或减慢**：按 **⌘]** 或 **⌘[**（Win+] 或 Win+[）。\n- **字幕和语言**：如果文件带有字幕和其他语言，可在“**播放**”菜单中选取。\n:::\n\n流媒体服务请使用“[网页](expanseos://app/com.pocketdesktop.web)”或[网页App](expanseos://guide/web-apps)。如果无法播放，请参阅[视频和声音问题](expanseos://guide/video-and-sound)。\n"
+  },
+  {
+   "id": "terminal",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.terminal",
+   "title": "用终端连接电脑",
+   "summary": "登录你自己的Mac、PC或Linux电脑，并在上面键入命令。",
+   "tags": [
+    "终端",
+    "SSH",
+    "命令行",
+    "远程登录",
+    "tmux",
+    "Tailscale",
+    "Claude Code",
+    "Codex",
+    "树莓派",
+    "Raspberry Pi",
+    "服务器",
+    "密钥"
+   ],
+   "app": "com.pocketdesktop.terminal",
+   "body": "“终端”通过SSH连接你拥有的电脑。SSH是从别处登录并键入命令的标准方式。命令在那台电脑上运行，而不是在iPhone上。\n\n## 准备电脑\n\n对于Mac：\n\n1. 在Mac上，打开“**系统设置 › 通用 › 共享**”。\n2. 打开“**远程登录**”。\n3. 记下它显示的用户名和地址。\n\n对于Linux或Windows，请打开“[终端](expanseos://app/com.pocketdesktop.terminal)”，在“**连接列表**”菜单中选取设置指南。\n\n## 连接\n\n1. 在“终端”中，点按“**添加电脑…**”（**⌘N**，Win+N）。\n2. 输入地址和你在那台电脑上的用户名。\n3. 进行连接，并用那台电脑的密码登录。\n\n电脑必须处于唤醒状态，并与iPhone在同一网络上。若要从别处连接，请选取“**连接列表 › 随时随地连接**”查看步骤。\n\n## 无密码登录\n\n请改用密钥。打开“终端”的设置，选取“**密钥**”并创建一个，然后选取“**添加到电脑…**”。密钥的私密部分保留在iPhone上。\n\n## 让程序保持运行\n\niPhone锁定时会关闭连接。若要让程序在电脑上继续运行，请打开“**将会话保留在电脑上**”。这需要电脑上装有名为tmux的免费程序。如果缺少它，请在连接状态下从该电脑的 **⋯** 菜单中选取“**安装tmux…**”。\n\n## 在iPhone上使用终端\n\n未连接显示器时，在iPhone上打开ExpanseOS，即可在iPhone屏幕上打开会话。请先在显示器上添加电脑。\n\n::: more\n若要查看并控制电脑的整个桌面，请参阅[控制另一台电脑](expanseos://guide/remote-desktop)。\n:::\n"
+  },
+  {
+   "id": "task-manager",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.taskmanager",
+   "title": "用任务管理器查看耗电",
+   "summary": "找到耗能最多的窗口，重新载入或关闭它。",
+   "tags": [
+    "任务管理器",
+    "电池",
+    "发热",
+    "发烫",
+    "卡顿",
+    "慢",
+    "耗电",
+    "能耗",
+    "强制退出",
+    "卡死",
+    "无响应",
+    "网络",
+    "网速"
+   ],
+   "app": "com.pocketdesktop.taskmanager",
+   "body": "如果iPhone发热或耗电很快，请在“[任务管理器](expanseos://app/com.pocketdesktop.taskmanager)”中找出最繁忙的窗口，将其关闭或重新载入。\n\n1. 打开“任务管理器”。\n2. 选取“**显示 › 按能耗影响排序**”。最繁忙的窗口排在顶部。\n3. 右键点按该窗口，选取“**重新载入**”。这通常能解决网页占用过高的问题。\n4. 仍然繁忙？再次右键点按，选取“**关闭窗口**”。如果没有响应，请选取“**强制退出…**”。\n\n## 数字的含义\n\n- **发热、电池和iPhone处理器**为精确值。\n- 每个窗口的**能耗影响**是估计值，因为iOS不提供每个页面的确切用量。\n- **下载和上传**显示整部iPhone的网络速度，而不仅是ExpanseOS。\n- “**休眠中**”表示网页正在休息以节省内存。打开其窗口时它会恢复运行。\n\n## 某个App卡住了\n\n这种情况不需要“任务管理器”。按 **⌥⌘Esc**（Alt+Win+Esc），选择该App并强制退出。\n\n::: more\n有关更多省电方法，请参阅[电池、充电和发热](expanseos://guide/battery-charging-and-heat)。\n:::\n"
+  },
+  {
+   "id": "browse-the-web",
+   "section": "web",
+   "symbol": "com.pocketdesktop.web",
+   "title": "浏览网页",
+   "summary": "“网页”中的标签页、书签、下载和无痕窗口。",
+   "tags": [
+    "浏览器",
+    "网页",
+    "标签页",
+    "书签",
+    "收藏夹",
+    "历史记录",
+    "无痕",
+    "隐私模式",
+    "下载",
+    "缩放",
+    "搜索引擎",
+    "Safari",
+    "Chrome",
+    "导入"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "“[网页](expanseos://app/com.pocketdesktop.web)”是完整的桌面浏览器。在顶部的栏中键入地址或搜索内容，然后按 **Return** 键。\n\n## 标签页和窗口\n\n- **新建标签页**：**⌘T**（Win+T）。**关闭标签页**：**⌘W**（Win+W），或用中键点按标签页。\n- **重新打开上次关闭的标签页**：**⇧⌘T**（Shift+Win+T）。\n- **下一个标签页**：**⌃Tab**（Ctrl+Tab）。\n- **让标签页单独成窗**：将它从标签栏中拖出。拖到另一个窗口上即可合并。\n- **无痕窗口**：**⇧⌘N**（Shift+Win+N）。关闭后不保留历史记录和Cookie。你添加的书签和下载的文件仍会保存。\n\n## 在页面上\n\n::: cards 3 text.magnifyingglass plus.magnifyingglass arrow.clockwise\n- **查找词语**：**⌘F**（Win+F）。\n- **缩放**：**⌘+** 和 **⌘-**（Win+加号和Win+减号）。**⌘0**（Win+0）恢复正常大小。\n- **重新载入**：**⌘R**（Win+R）。\n:::\n\n## 书签\n\n按 **⌘D**（Win+D）为页面添加书签。按 **⇧⌘L**（Shift+Win+L）在边栏中显示书签。\n\n若要从其他浏览器带入书签：\n\n1. 在原浏览器中将书签导出为.html文件，并存到iCloud云盘。在iPhone上的Safari浏览器中，请使用“**设置 › App › Safari浏览器 › 导出**”，并保存到“文件”。\n2. 在“网页”中，选取“**书签 › 导入书签…**”，然后选取该文件。\n\n## 下载\n\n下载的文件会存放在“文件”的“**下载**”中。按 **⇧⌘J**（Shift+Win+J）打开该文件夹。\n\n## 设置\n\n按 **⌘,**（Win+逗号）可选取搜索引擎、新标签页打开的内容，以及是否阻止弹出式窗口。若要删除历史记录和Cookie，请选取“**历史记录 › 清除浏览数据…**”。\n\n::: more\n下一篇：[网页App](expanseos://guide/web-apps)、[密码](expanseos://guide/passwords)和[扩展](expanseos://guide/extensions)。\n:::\n"
+  },
+  {
+   "id": "web-apps",
+   "section": "web",
+   "symbol": "macwindow.badge.plus",
+   "title": "将网站当App使用",
+   "summary": "让网站拥有自己的窗口、图标，并放入程序坞。",
+   "tags": [
+    "网页应用",
+    "网页App",
+    "安装",
+    "Gmail",
+    "Spotify",
+    "ChatGPT",
+    "WhatsApp",
+    "Outlook",
+    "图标",
+    "后台运行",
+    "卸载"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "网页App是在单独窗口中打开的网站，在Launcher和程序坞中有自己的图标。\n\n## 从列表中添加\n\n::: beside\n1. 打开[Launcher](expanseos://launcher)（**⌥Space**，Alt+Space）。\n2. 点按底部的“**添加网页App…**”。\n3. 找到网站，点按“**添加**”。\n\n![“网页App”窗口：精选网站（例如ChatGPT和Google Docs）、添加你自己网站的位置，以及按类别排列的完整列表](welcome-web-apps.png)\n\n列表中没有该网站？请在“**添加你自己的**”下输入其地址。\n:::\n\n## 添加当前网站\n\n在“[网页](expanseos://app/com.pocketdesktop.web)”中，选取“**书签 › 安装**”并加上网站名称（**⇧⌘A**，Shift+Win+A）。你可以同时将它添加到程序坞和桌面。\n\n## 保持运行\n\n在网页App自己的菜单（位于ExpanseOS菜单旁）中打开“**关闭时保持运行**”。这样关闭窗口后，音乐会继续播放，通知也会继续送达。\n\n## 更改或移除\n\n右键点按网页App的图标即可：\n\n- 选取“**重新命名…**”或“**更改图标…**”\n- 移除它：选取“**卸载**”加App名称\n\n网页App仍然是网站，因此需要联网。找不到你在iPhone上用的App？请参阅[显示器上的iPhone App](expanseos://guide/iphone-apps-on-the-monitor)。\n"
+  },
+  {
+   "id": "passwords",
+   "section": "web",
+   "symbol": "key",
+   "title": "使用密码",
+   "summary": "从Apple“密码”App带入密码，并在网站上填写。",
+   "tags": [
+    "密码",
+    "登录",
+    "账号",
+    "Apple密码",
+    "iCloud钥匙串",
+    "导入",
+    "1Password",
+    "Bitwarden",
+    "密码管理器",
+    "通行密钥",
+    "自动填充"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "ExpanseOS单独保存自己的密码。你可以从Apple的“密码”App一次性拷贝过来。\n\n## 带入你的密码\n\n1. 在iPhone上，打开“**密码**”App。\n2. 轻点顶部的三点菜单，然后选取“**将数据导出到其他App**”。\n3. 选取要导出的密码，然后轻点“**继续**”。\n4. 选取“**ExpanseOS**”并确认。\n\n在“网页”的“**设置 › 密码 › 从Apple“密码”导入**”中也可以看到这些步骤。\n\n这样做只是制作一份副本，不会保持同步，因此之后在一处更改的密码不会在另一处跟着改变。重新导入即可更新。通行密钥无法转移。\n\n## 登录网站\n\n点按用户名或密码栏，从列表中选取你的登录信息。如果用新密码登录，“网页”会询问“**要保存密码吗**？”。\n\n若要查看某个网站的所有登录信息，请点按地址栏中的钥匙图标。\n\n## 查看、更改或删除密码\n\n1. 在“[网页](expanseos://app/com.pocketdesktop.web)”中，按 **⌘,**（Win+逗号），然后选取“**密码**”。\n2. 找到登录信息。使用其按钮可显示或拷贝密码，也可编辑或删除。\n\n## 选取何时验证身份\n\n在“**填写已保存的密码**”下，选取“**每次解锁询问一次**”、“**每次都询问**”或“**不询问**”。如果你在“[密码与安全性](expanseos://settings/security)”中设定了桌面密码，ExpanseOS会使用它。\n\n## 使用其他密码管理器\n\nBitwarden、Proton Pass和NordPass可作为[扩展](expanseos://guide/extensions)使用。在同一设置中的“**密码管理器**”下选取由哪一个填写密码。一次只能有一个负责填写。\n\nExpanseOS备份中绝不包含密码。\n"
+  },
+  {
+   "id": "extensions",
+   "section": "web",
+   "symbol": "puzzlepiece.extension",
+   "title": "添加浏览器扩展",
+   "summary": "在“网页”中拦截广告、使用密码管理器或调暗页面。",
+   "tags": [
+    "扩展",
+    "插件",
+    "广告拦截",
+    "去广告",
+    "uBlock",
+    "AdGuard",
+    "Bitwarden",
+    "Dark Reader",
+    "拼图",
+    "Chrome应用商店",
+    "Firefox"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "1. 在“[网页](expanseos://app/com.pocketdesktop.web)”中，点按工具栏中的拼图按钮。\n2. 点按“**获取扩展…**”。\n3. 点按某个扩展，了解它的功能以及可访问的内容。\n4. 添加并确认。\n\n扩展可在浏览器窗口和网页App中使用，但不能在无痕窗口中使用。\n\n## 使用扩展\n\n点按拼图按钮并选取扩展。若要让其按钮保留在工具栏中，请在该菜单中固定它。\n\n右键点按扩展可查看其选项、详细信息，或将其移除。\n\n如果添加广告拦截器后页面显示异常，请在该页面上打开拦截器，并对此网站将其关闭。\n\n## 更新扩展\n\n拼图按钮上的圆点可能表示有可用更新。右键点按扩展，选取“**更新**”。\n\n## 添加列表中没有的扩展\n\n1. 在“网页”中，从开发者处下载扩展的.zip文件，或从Firefox Add-ons下载其.xpi文件。\n2. 点按拼图按钮，然后点按“**获取扩展…**”。\n3. 选取“**从文件安装…**”，然后从“下载”中选取该文件。\n\n添加之前，ExpanseOS会告诉你哪些功能无法使用。同时提供Safari浏览器版本的扩展效果最好。需要自带App、文件下载或侧边面板的扩展在iPhone上无法使用。请只添加你信任的开发者的扩展。\n\n::: more\n若要用扩展管理登录信息，请参阅[使用密码](expanseos://guide/passwords)。\n:::\n"
+  },
+  {
+   "id": "cloud-gaming",
+   "section": "web",
+   "symbol": "gamecontroller",
+   "title": "玩云游戏",
+   "summary": "串流GeForce NOW、Xbox Cloud Gaming或Amazon Luna中的游戏。",
+   "tags": [
+    "游戏",
+    "云游戏",
+    "GeForce NOW",
+    "Xbox",
+    "Game Pass",
+    "Amazon Luna",
+    "Boosteroid",
+    "手柄",
+    "控制器",
+    "串流",
+    "全屏"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "云游戏在远处的电脑上运行，并串流到你的显示器。你需要游戏服务的账户和良好的网络连接。\n\n1. 打开[Launcher](expanseos://launcher)，点按“**添加网页App…**”。\n2. 在“**游戏**”下，添加 **GeForce NOW**、**Xbox Cloud Gaming**、**Amazon Luna** 或 **Boosteroid**。\n3. 打开它并登录。\n4. 开始游戏。\n\n若要退出全屏幕，请按 **Esc**。\n\n## 用控制器玩\n\n将控制器连接到iPhone，游戏即可使用它。请参阅[游戏控制器](expanseos://guide/game-controllers)。\n\n没有控制器？用iPhone代替：\n\n1. 点按游戏窗口，使其位于最前面。\n2. 轻点iPhone屏幕上触控板下方的“**控制器**”。如果没有看到，请轻点 **•••**，选取“**用作控制器**”。\n3. 将iPhone横过来，轻点“**开始玩游戏**”。\n\n选取“**布局**”可换用适合游戏的布局，例如赛车或射击。若要返回触控板，请按住顶部中央的按钮。\n\n如果游戏支持，也可以用键盘和鼠标玩。\n\n## 如果游戏卡顿\n\n- 靠近Wi-Fi路由器。连接不稳定是常见原因。\n- 让iPhone降温。发热时iOS可能会降低其速度。\n- 使用AirPlay时，操作可能有延迟。使用线缆响应更快。\n\n::: more\n另请参阅[电池、充电和发热](expanseos://guide/battery-charging-and-heat)。\n:::\n"
+  },
+  {
+   "id": "remote-desktop",
+   "section": "web",
+   "symbol": "desktopcomputer",
+   "title": "控制另一台电脑",
+   "summary": "通过Chrome远程桌面，在ExpanseOS中使用你的Mac、Windows或Linux电脑。",
+   "tags": [
+    "远程桌面",
+    "远程控制",
+    "Chrome远程桌面",
+    "Chrome Remote Desktop",
+    "Mac",
+    "Windows",
+    "PC",
+    "Linux",
+    "控制",
+    "屏幕",
+    "公司电脑"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "借助Google的Chrome远程桌面，你可以在窗口中看到电脑的桌面，并用鼠标和键盘操作它。\n\n## 对电脑做一次性设置\n\n1. 在要控制的电脑上，打开Chrome并前往[remotedesktop.google.com/access](https://remotedesktop.google.com/access)。\n2. 用你的Google账户登录，并按步骤设置远程访问。\n\n电脑必须保持开机、唤醒并连接到互联网。\n\n## 从ExpanseOS连接\n\n1. 打开[Launcher](expanseos://launcher)，点按“**添加网页App…**”。\n2. 在“**工作**”下，添加 **Chrome Remote Desktop** 并打开它。\n3. 用同一个Google账户登录。\n4. 在列表中点按你的电脑。\n\n如果Google的页面提示需要最新的网页功能，请点按“**Continue Anyway**”。\n\n## 须知\n\n- 在全屏幕中，滚轮、鼠标和iPhone键盘都可在另一台电脑上使用。\n- 有些快捷键会被iPhone保留，例如 **⌘Q**、**⌘H**、**⌘Tab** 和 **⌘Space**。它们不会传到另一台电脑。\n- 如果公司电脑不允许进行此设置，请咨询管理它的人员。\n\n::: more\n若只需在电脑上键入命令，请参阅[用终端连接电脑](expanseos://guide/terminal)。\n:::\n"
+  },
+  {
+   "id": "using-your-iphone-while-connected",
+   "section": "iphone",
+   "symbol": "iphone",
+   "title": "连接显示器时使用iPhone",
+   "summary": "桌面显示在显示器上时iPhone屏幕的作用，以及打开其他App时的情况。",
+   "tags": [
+    "iPhone",
+    "触控板",
+    "键盘",
+    "快捷设置",
+    "其他应用",
+    "来电",
+    "电话",
+    "请在你的iPhone上继续",
+    "勿扰模式",
+    "专注模式"
+   ],
+   "body": "当桌面显示在显示器上时，iPhone屏幕就是它的触控板和键盘。请让ExpanseOS在iPhone上始终保持打开。\n\n::: beside\n![iPhone触控板，下方有“点按”和“右键点按”按钮](welcome-trackpad.png)\n\n- “**键盘**”打开iPhone键盘，用于在桌面上键入。\n- “**Launcher**”在显示器上打开Launcher。\n- **齿轮**打开快捷设置，例如深色或浅色、强调色、界面大小和显示器适配。\n- 当显示器上的视频全屏播放时，iPhone会显示播放控件。\n\n如果一分钟不触碰，iPhone屏幕会变暗。这样可以省电，而桌面仍保持开启。触碰iPhone屏幕即可重新点亮。可在“[节能设置](expanseos://settings/energy)”中更改延迟时间。\n:::\n\n## 打开其他iPhone App\n\n只有当ExpanseOS位于最前面时，iOS才会将显示器交给它。打开其他iPhone App时，显示器会改为显示iPhone自己的屏幕内容。\n\n再次打开ExpanseOS，桌面就会回来。\n\n## 当iPhone需要你回应时\n\n有些询问（例如面容ID或相机使用权限）始终要在iPhone上回应。此时显示器会提示你在iPhone上继续。\n\n## 避免打扰\n\n1. 在iPhone上，打开控制中心。\n2. 轻点“**专注模式**”，然后轻点“**勿扰模式**”。\n\n如果没有看到“专注模式”，请在“设置”>“控制中心”中添加。\n\n::: more\n另请参阅：[将iPhone用作触控板和键盘](expanseos://guide/iphone-trackpad-and-keyboard)、[拔掉后在iPhone上继续](expanseos://guide/unplug-and-continue)\n:::\n"
+  },
+  {
+   "id": "iphone-notifications",
+   "section": "iphone",
+   "symbol": "bell.badge",
+   "title": "在显示器上查看iPhone通知",
+   "summary": "用Apple的“快捷指令”App，在桌面上显示信息、验证码和其他通知。",
+   "tags": [
+    "通知",
+    "信息",
+    "短信",
+    "验证码",
+    "双重认证",
+    "2FA",
+    "快捷指令",
+    "自动化",
+    "WhatsApp",
+    "在显示器上显示"
+   ],
+   "body": "ExpanseOS可以显示iPhone收到的通知，例如新信息和验证码。这需要在Apple的“快捷指令”App中设置一次自动化。需要iOS 27或更高版本。\n\n## 设置“信息”\n\n1. 在显示器上打开“[通知设置](expanseos://settings/notifications)”。在“**iPhone App**”下点按“**设置方法**”。“**观看视频**”会演示步骤。\n2. 点按“**获取快捷指令**”。在iPhone上轻点“**添加快捷指令**”。\n3. 在“快捷指令”中，返回“**资料库**”并轻点“**自动化**”。\n4. 打开新自动化的开关。\n\n如果“快捷指令”询问是否允许该快捷指令访问“信息”，请轻点“**始终允许**”。\n\n## 设置其他App\n\n为每个App各创建一个自动化。\n\n1. 在iPhone上的“快捷指令”中，打开“**自动化**”并轻点添加按钮。\n2. 选取“**通知**”，然后选取一个App。\n3. 打开“**立即运行**”，然后轻点“**下一步**”。\n4. 选取“**新建空白自动化**”。\n5. 添加“**在显示器上显示**”操作。\n6. 将“**App**”、“**标题**”、“**正文**”、“**发件人**”和“**收件人**”设为通知中对应的值。\n7. 轻点“**完成**”。\n\n该App收到第一条通知后，会出现在“**iPhone App**”下。在那里点按它，可更改其通知的显示方式或将其关闭。\n\n## 阅读和打开通知\n\n点按通知可将其展开并阅读全文。“**拷贝**”可拷贝文字。“**在…中打开**”（后接App名称）可打开该App。\n\n- 如果你已将同一服务作为网页App安装在ExpanseOS中，它会在显示器上打开。否则App会在iPhone上打开，显示器将显示iPhone的屏幕，直到你返回ExpanseOS。\n- 使用现成的“信息”快捷指令时，短信会在其对话中打开。如果ExpanseOS需要查找发件人，iPhone会请求一次通讯录访问权限。\n- 当同一服务在ExpanseOS中打开且获准发送通知时，你只会看到它自己的通知，而不会再看到来自iPhone的第二份。\n\n对于“信息”以外的App，iOS只传递前256个字符。请打开App阅读其余内容。\n\n## 使用验证码\n\n当网页上选中了验证码栏时，带验证码的通知会有“**填写**”按钮。否则会显示“**拷贝验证码**”。通知会在3分钟后移除。\n\n## 如果显示器上什么都没显示\n\n- 检查该自动化在“快捷指令”中已打开，并设为“**立即运行**”。\n- 检查“**在显示器上显示**”的各项字段均已填写。\n- 在“[通知设置](expanseos://settings/notifications)”中，检查“**安静**”已关闭，且该App未被关闭。\n- 让桌面保持在显示器上。桌面不在显示器上时到达的通知，之后不会再显示。\n\nExpanseOS不保存iPhone通知。关闭后即消失。\n"
+  },
+  {
+   "id": "battery-charging-and-heat",
+   "section": "iphone",
+   "symbol": "battery.75percent",
+   "title": "电池、充电和发热",
+   "summary": "边用边充，让iPhone保持凉爽，并查看最耗电的项目。",
+   "tags": [
+    "电池",
+    "充电",
+    "充电器",
+    "发热",
+    "发烫",
+    "过热",
+    "耗电",
+    "能耗",
+    "USB-C集线器",
+    "扩展坞",
+    "20W",
+    "低电量模式"
+   ],
+   "body": "**工作时请给iPhone充电**。驱动整个显示器比日常使用iPhone更耗电，因此电量消耗更快，iPhone也可能发热。\n\n::: cards 2 cable.connector bolt\n- **带USB-C的iPhone**：使用带HDMI和充电端口的USB-C集线器，通常标有“PD”或“电源直通”。\n- **带Lightning端口的iPhone**：Apple的Lightning数字AV转接器自带充电端口。\n:::\n\n如果ExpanseOS显示“**充电器无法跟上耗电速度**”，请使用20W或更大功率的充电器。\n\n## 让iPhone保持凉爽\n\n- 给它通风。厚壳、柔软的表面或阳光直射会让它更热。支架会有帮助。\n- 打开摄像头的视频通话发热最多。长时间通话时，请关闭摄像头，或尝试拔掉充电器。\n- 如果iPhone变热，iOS可能会降低其速度或暂停充电。这是正常现象，冷却后即恢复。\n- 如果看到“**iPhone过热**”，请断开显示器，让iPhone冷却。\n\n## 减少耗电\n\n- 打开“[任务管理器](expanseos://app/com.pocketdesktop.taskmanager)”查看是什么在耗电，并关闭不需要的项目。\n- 在“[节能设置](expanseos://settings/energy)”中，选取iPhone屏幕何时变暗、显示器何时睡眠。使用电池和接入电源时可分别设定时间。\n- 如果ExpanseOS提示某个App正在消耗大量电量，请点按“**重新载入**”。\n\niOS无法让HDMI或AirPlay显示器进入待机。显示器睡眠时，画面变黑，但显示器仍然开着。如果要离开一段时间，请自行关闭显示器。\n"
+  },
+  {
+   "id": "lock-and-passcode",
+   "section": "iphone",
+   "symbol": "lock",
+   "title": "锁定桌面和设定密码",
+   "summary": "离开时锁定显示器，用密码或iPhone解锁。",
+   "tags": [
+    "锁定",
+    "锁屏",
+    "密码",
+    "安全",
+    "面容ID",
+    "隐私",
+    "自动锁定",
+    "忘记密码",
+    "离开"
+   ],
+   "body": "按 **⌥⌘L**（Alt+Win+L），或从菜单栏左上角的ExpanseOS菜单中选取“**立即锁定**”。\n\n若要解锁，请在显示器上键入桌面密码。如果尚未设定，请选取“**使用iPhone解锁**”，并用面容ID或iPhone密码确认。\n\n## 设定密码\n\n桌面密码为六位数字。它与iPhone密码是分开的，但iPhone必须先设有密码。\n\n1. 打开“[密码与安全性设置](expanseos://settings/security)”。\n2. 点按“**设定密码…**”，并在iPhone上确认。\n3. 键入六位数字，然后再键入一次。\n\n在显示器上查看和填写已保存的密码时，使用的也是这个密码。\n\n## 自动锁定\n\n自动锁定默认关闭，需在设置过程中或在“[密码与安全性设置](expanseos://settings/security)”中选择开启：\n\n- “**闲置时锁定**”会在1、5或15分钟或1小时后锁定。播放全屏视频、演示或录制期间不会锁定。\n- **屏幕保护程序启动或显示器睡眠时锁定**。\n- **连接显示器时锁定**。\n\n如果在桌面锁定时拔掉显示器，再次连接时它仍处于锁定状态。\n\n你还可以选取锁定的桌面上显示哪些内容。闹钟、计时器和电池提醒始终会出现。\n\n## 如果忘记密码\n\n在锁定的桌面上，选取“**重置密码…**”。在iPhone上确认是你本人，然后选取新密码。\n"
+  },
+  {
+   "id": "unplug-and-continue",
+   "section": "iphone",
+   "symbol": "powerplug",
+   "title": "拔掉后在iPhone上继续",
+   "summary": "断开连接后桌面会保留，最近的项目可在iPhone上打开。",
+   "tags": [
+    "拔线",
+    "拔掉",
+    "断开连接",
+    "重新连接",
+    "继续",
+    "保存",
+    "窗口",
+    "恢复",
+    "接力",
+    "内容丢失"
+   ],
+   "body": "你可以随时拔掉显示器。ExpanseOS会保存你的桌面，再次连接时窗口仍在。\n\n断开连接时：\n\n- 音频继续播放。视频暂停。\n- 演示、屏幕录制和屏幕共享会结束。\n\n## 在iPhone上继续\n\n::: beside\n未连接显示器时，iPhone上的ExpanseOS会显示“**请在你的iPhone上继续**”：最近的文稿、浏览器标签页和正在播放的内容。\n\n![iPhone主屏幕，在“请在你的iPhone上继续”下显示最近的文稿和标签页](welcome-continue.png)\n\n- 轻点文稿可在iPhone上打开。\n- 轻点浏览器标签页，可在对应的App或Safari浏览器中打开页面。\n- 轻扫某个项目可将其移除。它之后也不会再在桌面上重新打开。\n\n如果某个文稿在桌面上有未保存的编辑，iPhone会打开上次保存的版本。若想继续处理最新版本，请在拔掉前保存。\n:::\n\n## 再次连接\n\n打开ExpanseOS并连接显示器。桌面随即回来。如果保存了多个桌面，可以选取要打开哪一个。\n\n如果在已连接显示器时iPhone显示“**你的桌面已收起**。”，请轻点“**重新连接**”。\n\n::: more\n另请参阅：[使用多个桌面](expanseos://guide/saved-desktops)、[备份和恢复](expanseos://guide/backup-and-restore)\n:::\n"
+  },
+  {
+   "id": "backup-and-restore",
+   "section": "iphone",
+   "symbol": "arrow.counterclockwise.icloud",
+   "title": "备份和恢复",
+   "summary": "自动备份包含什么，以及如何在本机或新iPhone上恢复。",
+   "tags": [
+    "备份",
+    "恢复",
+    "还原",
+    "iCloud",
+    "换新手机",
+    "重新安装",
+    "设置丢失",
+    "备忘录",
+    "迁移"
+   ],
+   "body": "每次使用结束后，如有更改，ExpanseOS会将你的设置、桌面和备忘录备份到iCloud。它保留最近5个备份。你需要在iPhone上登录iCloud。\n\n有两样东西不在备份中：\n\n::: cards 2 key folder\n- **密码和登录状态**。恢复后需要重新登录网站。\n- **其他文件**。如果ExpanseOS文件夹在iCloud云盘中，文件已经在那里。如果在本机iPhone上，删除App时它们也会被删除。若要移动该文件夹，请打开“[储存空间设置](expanseos://settings/storage)”，选取“**移到iCloud…**”。\n:::\n\n## 立即备份\n\n1. 打开“[备份设置](expanseos://settings/backup)”。\n2. 点按“**立即备份**”。\n\n若要将备份保存到文件夹而不是iCloud，请在同一处点按“**更改…**”。\n\n## 恢复备份\n\n1. 打开“[备份设置](expanseos://settings/backup)”。\n2. 在“**恢复**”下找到所需备份，点按“**恢复…**”。\n3. 查看其包含的内容，然后点按“**恢复**”。\n4. 关闭ExpanseOS再重新打开，即可完成。\n\nExpanseOS会先为iPhone上现有的内容保存一个备份，以便你退回。\n\n## 换用新iPhone\n\n登录同一个iCloud账户，安装并打开ExpanseOS。设置过程中会提供你最新的iCloud备份。选取“**恢复**”。\n\n如果设置过程中没有提供（例如重新安装App之后），请完成设置，然后在“[备份设置](expanseos://settings/backup)”中恢复。你的备份仍在那里。\n"
+  },
+  {
+   "id": "windows-wont-move",
+   "section": "troubleshooting",
+   "symbol": "macwindow",
+   "title": "窗口无法移动或调整大小",
+   "summary": "用鼠标时关闭“执行触控手势”；用触控板时按住“点按”再拖移。",
+   "tags": [
+    "拖移",
+    "拖动",
+    "移动窗口",
+    "调整大小",
+    "卡住",
+    "鼠标",
+    "辅助触控",
+    "执行触控手势",
+    "触控板",
+    "标题栏"
+   ],
+   "body": "::: columns computermouse iphone\n## 使用鼠标时\n\n在iPhone上关闭“执行触控手势”：\n\n1. 打开“设置”>“无障碍”>“触控”>“辅助触控”。\n2. 关闭“**执行触控手势**”。\n3. 回到ExpanseOS，拖移窗口的标题栏。\n\n请让“辅助触控”本身保持开启。iPhone需要它才能使用鼠标。\n\n## 使用iPhone触控板时\n\n用一根手指滑动只会移动指针。若要拖移：\n\n1. 将指针移到窗口的标题栏上。\n2. 用一根手指按住触控板下方的“**点按**”。\n3. 用另一根手指在触控板上滑动。\n4. 松开两根手指。\n\n若要调整窗口大小，请将指针放在窗口边缘，做同样的操作。\n:::\n\n## 如果仍然无法移动\n\n- 拖移标题栏的空白部分，而不是按钮或浏览器标签页。\n- 如果窗口处于全屏幕，请先按 **⌃⌘F**（Ctrl+Win+F）退出全屏幕。\n- 如果窗口上方有打开的对话框，请关闭对话框。\n\n::: more\n另请参阅：[移动和排列窗口](expanseos://guide/move-and-arrange-windows)、[连接鼠标](expanseos://guide/connect-a-mouse)\n:::\n"
+  },
+  {
+   "id": "pointer-slow-or-laggy",
+   "section": "troubleshooting",
+   "symbol": "cursorarrow.motionlines",
+   "title": "指针太慢、太快或延迟",
+   "summary": "设定指针速度，并用线缆和游戏模式消除延迟。",
+   "tags": [
+    "指针",
+    "光标",
+    "卡顿",
+    "延迟",
+    "太慢",
+    "太快",
+    "速度",
+    "追踪速度",
+    "加速",
+    "AirPlay",
+    "游戏模式",
+    "鼠标漂移"
+   ],
+   "body": "如果指针移动流畅但太慢或太快，请更改其速度。如果它总比你的手慢半拍，延迟通常来自AirPlay或电视。\n\n## 指针有延迟\n\n1. **使用线缆**。AirPlay会带来延迟。USB-C或HDMI线缆的响应最快。\n2. **在电视上打开游戏模式或PC模式**。许多电视会先处理画面，从而造成延迟。请在电视的画面设置中查找。\n3. **关闭不需要的内容**。打开“[任务管理器](expanseos://app/com.pocketdesktop.taskmanager)”查看哪些项目占用高。如果iPhone发热，请让它降温。\n\n## 鼠标太快或太慢\n\niPhone会在ExpanseOS收到鼠标移动之前先进行加速，因此请先设置iPhone。\n\n1. 在iPhone上，打开“设置”>“无障碍”>“触控”>“辅助触控”。\n2. 将“**追踪速度**”调到最慢。如果指针随后太慢，可稍微调高。\n3. 在桌面上打开“[输入与键盘设置](expanseos://settings/input)”，在“**鼠标**”下设定“**速度**”。\n\n## iPhone触控板太快或太慢\n\n打开“[输入与键盘设置](expanseos://settings/input)”，在“**触控板**”下更改“**速度**”和“**加速**”。加速越高，快速轻扫时指针移动得越远。\n\n点按菜单栏中的鼠标或键盘图标也可进入这些滑块。\n\n::: more\n另请参阅：[使用AirPlay](expanseos://guide/use-airplay)、[鼠标无法使用](expanseos://guide/mouse-not-working)\n:::\n"
+  },
+  {
+   "id": "mouse-not-working",
+   "section": "troubleshooting",
+   "symbol": "computermouse",
+   "title": "鼠标无法使用",
+   "summary": "打开辅助触控，并在其中配对鼠标，而不是在普通的蓝牙设置中。",
+   "tags": [
+    "鼠标",
+    "蓝牙",
+    "USB",
+    "配对",
+    "辅助触控",
+    "滚动",
+    "滚轮",
+    "右键",
+    "妙控鼠标",
+    "Magic Mouse",
+    "检测不到",
+    "没反应"
+   ],
+   "body": "## 指针不移动\n\niPhone需要打开辅助触控才能使用任何鼠标。\n\n1. 在iPhone上，打开“设置”>“无障碍”>“触控”>“辅助触控”。\n2. 打开“**辅助触控**”。\n3. USB鼠标：插到集线器上即可，无需配对。\n4. 蓝牙鼠标：让它进入配对模式。在iPhone的同一位置轻点“**设备**”，然后轻点“**蓝牙设备**”，并选取鼠标。\n\n鼠标不会出现在“设置”>“蓝牙”中。Apple将鼠标配对放在“辅助触控”里。\n\n如果鼠标之前可以用，请关闭再打开它，或拔下后重新插入。\n\n## 鼠标自行点按或打开内容\n\n在“辅助触控”设置中，关闭“**停留控制**”和“**执行触控手势**”。“停留控制”会在指针静止时点按。“执行触控手势”打开时，拖移可能在iPhone上调出控制中心或Siri。\n\n## 右键点按变成普通点按\n\n这只发生在一个位置：圆形辅助触控按钮在iPhone屏幕上所处的地方，即使按钮已隐藏。iOS在那里不会传递右键。如果需要看到按钮，请打开“**始终显示菜单**”，然后将按钮拖到iPhone屏幕右下角。\n\n## 滚轮无法滚动，或滚动过多\n\n- 在“[输入与键盘设置](expanseos://settings/input)”的“**鼠标**”下更改“**滚轮速度**”。\n- 第一代妙控鼠标在iPhone上可以移动和点按，但无法滚动。较新的妙控鼠标无法连接到iPhone。请使用带滚轮的鼠标。\n- 如果其他鼠标出现此问题，请滚动几次，然后立即[发送反馈](expanseos://guide/contact-support)。\n\n## 以下属于正常现象\n\n- iPhone屏幕上也显示一个小光标\n- 连接鼠标时，iPhone上的主屏幕指示条会隐藏。\n\n::: more\n另请参阅：[连接鼠标](expanseos://guide/connect-a-mouse)、[窗口无法移动](expanseos://guide/windows-wont-move)\n:::\n"
+  },
+  {
+   "id": "keys-missing-or-wrong",
+   "section": "troubleshooting",
+   "symbol": "keyboard.badge.ellipsis",
+   "title": "按键缺失或键入错误字符",
+   "summary": "检查iPhone上的实体键盘布局，然后检查鼠标键。",
+   "tags": [
+    "键盘",
+    "布局",
+    "语言",
+    "打错字",
+    "按键失灵",
+    "鼠标键",
+    "Mouse Keys",
+    "符号",
+    "@符号",
+    "QWERTZ",
+    "AZERTY",
+    "快捷键"
+   ],
+   "body": "## 按键键入错误的字符\n\n已连接键盘使用哪种布局由iPhone决定。请让它与你的键盘一致。\n\n1. 连接键盘。\n2. 在iPhone上，打开“设置”>“通用”>“键盘”>“实体键盘”。\n3. 选取键盘上印制的语言和布局。\n\n## 某些字母和数字完全无法键入\n\n如果7、8、9、U、I、O、J、K、L和M没有反应，说明“鼠标键”已打开。它用这些键移动指针。在某些布局上，受影响的是它们附近的键，例如6或H。\n\n1. 在iPhone上，打开“设置”>“无障碍”>“触控”>“辅助触控”>“鼠标键”。\n2. 关闭“**鼠标键**”。\n3. 同时关闭“**Option键切换**”。它打开时，按五次Option（Alt）键会再次打开“鼠标键”。\n\n## 快捷键不起作用\n\n- 在Windows键盘上，**⌘** 是Windows键，**⌥** 是Alt，**⌃** 是Ctrl。\n- iPhone会保留 **⌘Q**（Win+Q）并前往主屏幕。请使用 **⌥Q**（Alt+Q）退出App。\n\n## 键盘什么都输入不了\n\n- 点按要键入的窗口或文本框。\n- 蓝牙键盘：检查它在“设置”>“蓝牙”中是否已连接。\n- USB键盘：从集线器上拔下后重新插入。\n\n::: more\n另请参阅：[连接键盘](expanseos://guide/connect-a-keyboard)、[键盘快捷键](expanseos://guide/keyboard-shortcuts)\n:::\n"
+  },
+  {
+   "id": "no-picture",
+   "section": "troubleshooting",
+   "symbol": "display.trianglebadge.exclamationmark",
+   "title": "显示器没有画面",
+   "summary": "检查线缆、输入源，以及ExpanseOS是否在iPhone上打开。",
+   "tags": [
+    "无信号",
+    "黑屏",
+    "空白",
+    "检测不到",
+    "线缆",
+    "转接器",
+    "HDMI",
+    "USB-C",
+    "AirPlay",
+    "屏幕镜像",
+    "扩展坞",
+    "DisplayLink"
+   ],
+   "body": "最常见的原因是USB-C线缆只能充电。请按以下顺序尝试：\n\n1. **使用能传输视频的线缆**。许多USB-C线缆（包括部分随充电器附赠的）不能传输视频。\n2. **在显示器或电视上选择正确的输入源**。\n3. **在iPhone上打开ExpanseOS**，并让它保持在最前面。\n4. **从iPhone上拔下线缆或转接器**，等几秒再重新插入。\n5. **直接连接**。去掉扩展坞、延长线和切换器，找出问题出在哪个部分。\n\n## 检查iPhone和转接器能否传输视频\n\n- iPhone Air、iPhone 17e和iPhone 16e无法通过USB-C端口传输视频。请改[用AirPlay](expanseos://guide/use-airplay)。\n- 带Lightning端口的iPhone需要Apple的Lightning数字AV转接器，或使用AirPlay。\n- USB-C扩展坞或集线器必须支持DisplayPort Alt Mode。DisplayLink扩展坞无法与iPhone配合使用。\n\n## 显示器显示的是iPhone屏幕而不是桌面\n\n连接正常，但ExpanseOS不在最前面。请在iPhone上打开ExpanseOS。如果显示“**你的桌面已收起**。”，请轻点“**重新连接**”。\n\n## 工作时画面突然变黑\n\n显示器可能已睡眠。移动指针或按任意键。可在“[节能设置](expanseos://settings/energy)”中更改睡眠时间。\n\n## 如果仍然没有画面\n\n在iPhone上打开ExpanseOS，轻点“**帮助**”。选取你的连接方式查看步骤，或轻点“**联系支持团队**”给我们写信。没有显示器也可以操作。\n\n::: more\n另请参阅：[所需设备](expanseos://guide/what-you-need)、[选择转接器、集线器或扩展坞](expanseos://guide/adapters-hubs-and-docks)\n:::\n"
+  },
+  {
+   "id": "picture-dim-flickers-or-wrong-size",
+   "section": "troubleshooting",
+   "symbol": "sun.min",
+   "title": "画面偏暗、闪烁或尺寸不对",
+   "summary": "解决短暂黑屏、颜色暗淡、边缘被裁和桌面拉伸的问题。",
+   "tags": [
+    "闪烁",
+    "闪屏",
+    "黑屏",
+    "偏暗",
+    "发灰",
+    "HDR",
+    "模糊",
+    "拉伸",
+    "超宽屏",
+    "带鱼屏",
+    "过扫描",
+    "裁切",
+    "分辨率",
+    "1080p",
+    "4K"
+   ],
+   "body": "## 画面短暂变黑\n\n这通常由转接器或线缆引起。\n\n1. 如果转接器或集线器带充电端口，请接上充电器。有些设备需要额外供电。\n2. 换一根HDMI线缆。用于4K时，请使用经过认证的Premium High Speed或Ultra High Speed线缆。\n3. 打开“[显示与外观设置](expanseos://settings/display)”，如果“**分辨率**”提供多个选项，请选取1080p尺寸（1920 × 1080）。如果黑屏停止，说明线缆或转接器无法应付更高的分辨率。\n\n如果新分辨率看起来不对，请稍等。除非你选择保留，否则ExpanseOS会自行恢复到之前的分辨率。\n\n## 画面偏暗或颜色发淡\n\n这通常是显示器或电视上的设置问题。\n\n- 更改其图像模式。节能和电影模式通常偏暗。\n- 调高亮度，并关闭自动亮度。\n- 如果输入源有HDR设置，请关闭它并对比效果。\n\niPhone屏幕变暗是正常现象，不影响显示器。\n\n## 边缘被裁掉\n\n许多电视会放大画面。请在电视的画面设置中查找“Just Scan”、“Screen Fit”或类似选项。如果无效，请在“[显示与外观设置](expanseos://settings/display)”的“**高级设置**”下调高“**安全边距**”。\n\n## 超宽显示器上画面被拉伸\n\niPhone只能输出16:9画面，因此更宽的显示器会将其拉伸。请在“[显示与外观设置](expanseos://settings/display)”中打开“**高级设置**”，在“**显示器形状**”下选取显示器的形状。文字会略显模糊。如果想要更清晰的画面且接受两侧黑边，请改为将显示器自身的宽高比设为16:9。\n\n## 文字和按钮太小或太大\n\n在同一设置中更改“**界面大小**”。若要缩放所有内容（包括网页），请使用“**高级设置**”下的“**显示器缩放**”。\n\n::: more\n另请参阅：[更改分辨率和大小](expanseos://guide/resolution-and-size)、[显示器没有画面](expanseos://guide/no-picture)\n:::\n"
+  },
+  {
+   "id": "video-and-sound",
+   "section": "troubleshooting",
+   "symbol": "speaker.wave.2",
+   "title": "视频和声音问题",
+   "summary": "选取声音播放位置、调整音量，并重新载入停止运行的页面。",
+   "tags": [
+    "声音",
+    "音频",
+    "音量",
+    "静音",
+    "扬声器",
+    "耳机",
+    "HDMI",
+    "AirPods",
+    "输出",
+    "视频",
+    "此页面已停止运行",
+    "内存"
+   ],
+   "body": "## 声音从错误的设备播放\n\n1. 点按菜单栏中的声音图标。\n2. 点按“**选取输出…**”。\n3. 在iPhone上选取声音播放位置。\n\n蓝牙耳机在iPhone的“设置”>“蓝牙”中配对后会出现在那里。\n\n如果选取iPhone自带扬声器后显示器黑屏，请改为选取显示器或耳机播放声音，并[发送反馈](expanseos://guide/contact-support)。\n\n## 音量无法改变\n\n如果声音菜单提示音量在显示器上设置，请使用显示器或电视的按钮或遥控器。通过HDMI连接时，音量由显示器控制，iPhone的按钮无法改变它。\n\n## 没有声音\n\n- 检查显示器是否带扬声器。许多显示器没有。如果没有，请使用耳机或连接扬声器。\n- 检查显示器或电视没有静音。\n- 检查视频或网站本身没有静音。\n\n## “此页面已停止运行”\n\n该页面占用内存过多或遇到了问题。iOS限制每个网页可使用的内存，超出的页面会被停止。\n\n1. 点按“**重新载入**”。\n2. 如果再次发生，请关闭不需要的其他标签页和窗口，然后重新载入页面。\n3. 如果页面仍然负担过重，请关闭不需要的扩展。\n\n## 视频卡顿\n\n- 在视频播放器中选取较低画质。\n- 如果使用AirPlay，请尝试线缆。\n- 如果iPhone发热，请让它降温。温度过高时iOS会降低其速度。\n\n::: more\n另请参阅：[浏览网页](expanseos://guide/browse-the-web)、[电池、充电和发热](expanseos://guide/battery-charging-and-heat)\n:::\n"
+  },
+  {
+   "id": "dropbox-files-missing",
+   "section": "troubleshooting",
+   "symbol": "questionmark.folder",
+   "title": "Dropbox文件缺失或无法打开",
+   "summary": "打开Dropbox App刷新文件，或清除其缓存。",
+   "tags": [
+    "Dropbox",
+    "云盘",
+    "文件",
+    "缺失",
+    "消失",
+    "下载",
+    "缓存",
+    "同步"
+   ],
+   "body": "打开Dropbox文件时，你可能会看到以下信息，同时该文件可能从列表中消失：\n\n> 无法下载“photo.png”，因为其云服务找不到它。打开该服务的App可能会刷新此文件夹。\n\n**这不会将文件从Dropbox中删除**。ExpanseOS通过iPhone上的Dropbox App获取你的文件。当该App保存的文件列表过期时，就可能出现这条信息。\n\n## 解决方法\n\n1. 在iPhone上打开Dropbox App，检查文件是否还在。如果不在，请到dropbox.com的已删除文件中查找。\n2. 回到ExpanseOS，再次打开该文件。\n\n如果没有效果，请清除Dropbox App的缓存：\n\n1. 如果你在iPhone上更改过Dropbox文件，请先等它们上传完毕。\n2. 在Dropbox App中轻点“**Personal**”，然后轻点设置齿轮。\n3. 轻点“**Native Files Integration**”，然后轻点“**Clear Cache**”。\n4. 在ExpanseOS中打开“[文件](expanseos://app/com.pocketdesktop.files)”，在边栏中选择 **Dropbox**，再次打开该文件。\n\nDropbox可能会在其App中更改这些名称。\n\n## 如果仍然无效\n\n- 退出登录Dropbox App，然后重新登录。\n- 在“文件”中选取“**文件 › 添加位置…**”，重新选取Dropbox文件夹。\n- 在iPhone上用Apple的“文件”App打开同一文件。如果那里也打不开，问题出在Dropbox。如果能打开，请[联系我们](expanseos://guide/contact-support)，并附上你看到的信息。\n\n::: more\n另请参阅：[云储存](expanseos://guide/cloud-storage)\n:::\n"
+  },
+  {
+   "id": "iphone-apps-on-the-monitor",
+   "section": "limits",
+   "symbol": "apps.iphone",
+   "title": "显示器上的iPhone App",
+   "summary": "iOS不允许一个App显示另一个App，但多数服务可在浏览器中或作为网页App使用。",
+   "tags": [
+    "iPhone应用",
+    "App Store",
+    "运行应用",
+    "微信",
+    "WhatsApp",
+    "Instagram",
+    "镜像",
+    "限制",
+    "网页应用",
+    "能不能用手机App"
+   ],
+   "body": "不能在ExpanseOS内部使用。iOS不允许App在其窗口中显示其他iPhone App。ExpanseOS有自己的桌面App，而你常用的大多数服务也提供网站。\n\n## 将服务作为网页App使用\n\n网页App有自己的窗口，在程序坞中有自己的图标，很像桌面App。\n\n::: beside\n1. 点按[Launcher](expanseos://launcher)底部的“**添加网页App…**”。\n2. 从列表中选取服务，或添加任意网站。\n\n![“网页App”窗口，显示精选网站和按类别排列的完整列表](welcome-web-apps.png)\n:::\n\n## 使用iPhone上已有的内容\n\n- “日历”、“提醒事项”、“联系人”和“照片”显示iPhone上的内容。\n- “[文件](expanseos://guide/files)”可打开iCloud云盘以及Dropbox等服务中的文稿。\n- [信息和其他通知](expanseos://guide/iphone-notifications)可以出现在桌面上。\n- 右键点按文件并选取“**在iPhone上打开**”，可将它交给iPhone。\n\n## 使用iPhone App本身\n\n连接显示器时，你可以打开任何iPhone App。此时iOS会按iPhone的屏幕比例在显示器上显示iPhone自己的屏幕。再次打开ExpanseOS即可回到桌面。\n\n::: more\n另请参阅：[将网站当App使用](expanseos://guide/web-apps)、[iPhone的限制](expanseos://guide/known-limits)\n:::\n"
+  },
+  {
+   "id": "known-limits",
+   "section": "limits",
+   "symbol": "hand.raised",
+   "title": "iPhone的限制",
+   "summary": "来自iPhone和iOS的限制，以及替代做法。",
+   "tags": [
+    "限制",
+    "双显示器",
+    "两个屏幕",
+    "扩展屏",
+    "16:9",
+    "超宽屏",
+    "Google Drive",
+    "OneDrive",
+    "Apple备忘录",
+    "Chromecast",
+    "DisplayLink"
+   ],
+   "body": "ExpanseOS在iOS为每个App设定的规则范围内运行。以下是大家问得最多的限制。\n\n## 显示器\n\n- **一次一台显示器**。iOS只给App一台外接显示器。带两个输出口的扩展坞会在两台上显示相同画面。\n- **16:9画面**。更宽的显示器会将其拉伸。你可以[校正形状](expanseos://guide/picture-dim-flickers-or-wrong-size)。\n- **带Lightning端口的iPhone最高1080p**。\n- **没有待机**。App可以让画面变黑，但无法关闭显示器。\n- **无法使用Chromecast或DisplayLink扩展坞**。请使用线缆或AirPlay。\n\n## iPhone App\n\n- iOS不允许ExpanseOS在其窗口中显示[其他iPhone App](expanseos://guide/iphone-apps-on-the-monitor)。\n- 当其他iPhone App来到前面时，iOS会在显示器上显示iPhone的屏幕，直到你返回ExpanseOS。\n\n## 鼠标、键盘和声音\n\n- 鼠标需要辅助触控。\n- 在辅助触控按钮所在位置，右键点按的效果与普通点按相同。\n- **⌘Q**（Win+Q）会前往iPhone的主屏幕。请使用 **⌥Q**（Alt+Q）。\n- 通过HDMI连接时，需在显示器上调节音量。\n\n## 文件、备忘录和密码\n\n- Google Drive和OneDrive的App不允许其他App打开其文件夹。请在“[网页](expanseos://app/com.pocketdesktop.web)”中使用。\n- App无法读取Apple备忘录。请改在“网页”中打开[icloud.com/notes](https://www.icloud.com/notes)。\n- 从Apple“密码”导入的密码是副本。之后在Apple“密码”中所做的更改不会出现在ExpanseOS中。\n\n## 通知\n\n- iPhone通知需要iOS 27，并需[在“快捷指令”中设置一次](expanseos://guide/iphone-notifications)。\n- 对于“信息”以外的App，iOS只传递前256个字符。\n"
+  },
+  {
+   "id": "privacy",
+   "section": "support",
+   "symbol": "hand.raised.fill",
+   "title": "ExpanseOS中的隐私",
+   "summary": "哪些内容留在iPhone上，哪些会联网，以及你选择发给我们什么。",
+   "tags": [
+    "隐私",
+    "数据",
+    "跟踪",
+    "分析",
+    "广告",
+    "权限",
+    "安全",
+    "诊断",
+    "iCloud"
+   ],
+   "body": "ExpanseOS没有分析工具、不跟踪使用情况，也没有广告。我们看不到你的文件、浏览记录、备忘录或密码。\n\n## 你的内容存放在哪里\n\n你的文件保存在ExpanseOS文件夹中，位于iCloud云盘或iPhone上。可在“[储存空间设置](expanseos://settings/storage)”中选取。ExpanseOS也会打开你自己添加的文件夹和服务。\n\n## 权限\n\n在使用你的照片、联系人、日历、提醒事项、相机、麦克风、位置或听写之前，ExpanseOS会先征得同意，并且只在你使用需要它们的功能时才请求。每一项都可以在iPhone的“设置”中关闭。\n\n若要查看ExpanseOS中每个App可使用哪些权限，请打开“[隐私设置](expanseos://settings/privacy)”。点按“**撤销授权**”可收回权限。\n\n## 哪些内容会联网\n\n有些功能需要互联网。此时ExpanseOS直接连接到相应服务，而不经过我们：\n\n- 你访问的网站和选取的搜索引擎\n- 你登录的云账户\n- iCloud，用于你的文件和备份\n- Apple的语音识别，仅当iPhone无法自行识别听写内容时。\n\n每项服务都有自己的隐私政策。\n\n## 你发给我们的内容\n\n只有当你发送反馈或联系支持团队时，我们才会收到内容：你的留言、用于回复你的电子邮件地址，以及（如果保持开启）一张屏幕截图和诊断信息。诊断信息描述你的设备配置，例如iPhone型号、iOS版本、显示器、电池以及鼠标和键盘的名称。其中绝不包含你键入或点按过的内容。\n\n如果你使用TestFlight版本，Apple还可能根据你的iPhone设置向我们分享崩溃报告。\n\n完整政策请访问[expanseos.app/privacy](https://www.expanseos.app/privacy)。\n"
+  },
+  {
+   "id": "contact-support",
+   "section": "support",
+   "symbol": "questionmark.bubble",
+   "title": "发送反馈或联系支持",
+   "summary": "在桌面上给我们写信；显示器无法使用时，从iPhone发送。",
+   "tags": [
+    "支持",
+    "帮助",
+    "反馈",
+    "错误",
+    "bug",
+    "报告",
+    "问题",
+    "联系",
+    "建议",
+    "诊断",
+    "截图",
+    "客服"
+   ],
+   "body": "::: columns desktopcomputer iphone\n## 从桌面发送\n\n1. 从“**帮助**”菜单中选取“**获取支持…**”。测试期间，也可以点按菜单栏中的“**反馈**”。\n2. 说明发生了什么，或你希望看到什么。\n3. 输入你的电子邮件地址，方便我们回复。\n4. 点按“**发送**”。\n\n“**包含屏幕截图**”会附上一张桌面和iPhone屏幕的图片，在窗口打开前一刻截取。如果其中有私密内容，请将其关闭。“**包含诊断信息**”会附上iPhone、显示器、鼠标和键盘的详细信息。请尽量保持开启，这有助于我们找到原因。\n\n## 显示器无法使用时从iPhone发送\n\n1. 在iPhone上打开ExpanseOS。\n2. 轻点“**帮助**”，然后轻点“**联系支持团队**”。\n3. 选取你的连接方式，输入电子邮件地址和留言。\n4. 轻点“**发送**”。\n:::\n\n## 帮助我们查找问题\n\n- 问题发生后立即发送反馈。\n- 说明你做了什么、预期结果是什么，以及实际发生了什么。\n- 说明是每次都发生还是偶尔发生。\n- 如果是显示问题，请写明显示器以及转接器或扩展坞的型号。\n\n我们会通过电子邮件回复。\n\n::: more\n另请参阅：[ExpanseOS中的隐私](expanseos://guide/privacy)\n:::\n"
+  }
+ ],
+ "images": {
+  "hero-desktop.jpg": {
+   "path": "images/en/hero-desktop.jpg",
+   "sha256": "372c8c599579d01b4103cd44a614864baece65534dc38df48bea011ab3022759",
+   "bytes": 272212
+  },
+  "welcome-continue.png": {
+   "path": "images/zh-Hans/welcome-continue.png",
+   "sha256": "101676b707790b3a6ca83d6aa879c54e71b1fcd5d43c75c49e88f97b391c3a23",
+   "bytes": 88188
+  },
+  "welcome-files.png": {
+   "path": "images/zh-Hans/welcome-files.png",
+   "sha256": "a5d9a28e77518939c1c604987d1d5d8da6088fd0711a297b0f810745978cde59",
+   "bytes": 114198
+  },
+  "welcome-launcher.png": {
+   "path": "images/zh-Hans/welcome-launcher.png",
+   "sha256": "3e468cc315ee8393acec604cb3ebbc9b1728798ade87b73989f2886b44f6f21e",
+   "bytes": 200928
+  },
+  "welcome-tiling.png": {
+   "path": "images/zh-Hans/welcome-tiling.png",
+   "sha256": "1bf3168d0126c47230a76fa462618d649f295f22f8d60580288abd947a8bc333",
+   "bytes": 590114
+  },
+  "welcome-trackpad.png": {
+   "path": "images/zh-Hans/welcome-trackpad.png",
+   "sha256": "9c5a9d00f3169f7a7c6562d9adab7f0bb8b1e4bfafcd67229177d1d2c9407809",
+   "bytes": 51517
+  },
+  "welcome-web-apps.png": {
+   "path": "images/zh-Hans/welcome-web-apps.png",
+   "sha256": "7ed7d622e766998064c20b8af4c9709eff8b0c2a92ccdc0498788dc483e9de33",
+   "bytes": 452601
+  }
+ },
+ "sections": [
+  {
+   "id": "get-started",
+   "title": "入门",
+   "symbol": "sparkles"
+  },
+  {
+   "id": "displays",
+   "title": "连接显示器",
+   "symbol": "display"
+  },
+  {
+   "id": "input",
+   "title": "鼠标、触控板和键盘",
+   "symbol": "computermouse"
+  },
+  {
+   "id": "windows",
+   "title": "窗口与桌面",
+   "symbol": "macwindow.on.rectangle"
+  },
+  {
+   "id": "apps",
+   "title": "App",
+   "symbol": "square.grid.2x2"
+  },
+  {
+   "id": "web",
+   "title": "网页、网页App和密码",
+   "symbol": "globe"
+  },
+  {
+   "id": "iphone",
+   "title": "连接时的iPhone",
+   "symbol": "iphone"
+  },
+  {
+   "id": "troubleshooting",
+   "title": "解决问题",
+   "symbol": "wrench.and.screwdriver"
+  },
+  {
+   "id": "limits",
+   "title": "iPhone不允许的操作",
+   "symbol": "hand.raised"
+  },
+  {
+   "id": "support",
+   "title": "隐私、支持与反馈",
+   "symbol": "questionmark.bubble"
+  }
+ ]
+}

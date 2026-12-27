@@ -4,28 +4,37 @@ summary: What ExpanseOS is, and a short path through the first things to try.
 tags: [start, tutorial, introduction, overview, begin]
 ---
 
-![ExpanseOS](welcome-logo.png)
+::: hero
+![The ExpanseOS desktop on a monitor, with a browser, a note and the Files window](hero-desktop.jpg)
+![The iPhone as the trackpad](welcome-trackpad.png)
+
+## Think outside *the phone.*
+
+[Learn the basics](expanseos://guide/learn-the-basics)
+:::
 
 ExpanseOS turns your iPhone into a desktop computer. Connect a monitor or TV and you get windows, a Dock, a menu bar, files and a full desktop browser, all running on your iPhone.
 
-Your iPhone becomes the trackpad and keyboard. You can also use your own mouse and keyboard.
-
-iOS doesn't let your iPhone's other apps run inside ExpanseOS, so they don't move to the monitor. [Learn why](expanseos://guide/iphone-apps-on-the-monitor). ExpanseOS has its own apps, and most services you use work in its browser.
-
 ## Try these first
 
-Each one takes a minute or two.
+::: cards 3 hand.tap square.grid.3x3 rectangle.split.2x1 folder contextualmenu.and.cursorarrow paintbrush
+- **[Point and click](expanseos://guide/learn-the-basics):** Slide a finger on your iPhone to move the pointer. Tap to click.
+- **[Open an app](expanseos://guide/launcher-and-dock):** The Launcher shows every app. Press **⌥Space** (Alt+Space) to open it.
+- **[Put two windows side by side](expanseos://guide/move-and-arrange-windows):** Drag each one by its title bar to an opposite edge.
+- **[Look at your files](expanseos://guide/files):** Files has your documents, downloads and cloud folders.
+- **[Right-click anything](expanseos://guide/learn-the-basics):** Tap with two fingers to see what you can do with it.
+- **[Make it yours](expanseos://guide/personalize-your-desktop):** Pick a background, an accent color, and dark or light.
+:::
 
-1. **Learn to point and click.** Slide a finger on your iPhone to move the pointer, and tap to click. See [Learn the basics](expanseos://guide/learn-the-basics).
-2. **Open an app.** Open the [Launcher](expanseos://launcher) and click [Notes](expanseos://app/com.pocketdesktop.text).
-3. **Put two windows side by side.** Open [Web](expanseos://app/com.pocketdesktop.web) too, then drag each window by its title bar to an opposite edge of the display. See [Move and arrange windows](expanseos://guide/move-and-arrange-windows).
-4. **Look at your files.** Open [Files](expanseos://app/com.pocketdesktop.files) to see your documents and downloads.
-5. **Make it yours.** Pick a background and choose dark or light in [Personalize your desktop](expanseos://guide/personalize-your-desktop).
+## Find a topic
+
+::: topics
+:::
 
 ## Good to know
 
-- Keep ExpanseOS open on your iPhone while you work. If you switch to another iPhone app, iOS shows that app on the monitor instead.
-- Charge your iPhone while you work if your adapter or hub has a charging port.
-- Right-click almost anything to see what you can do with it.
-
-Next: [Learn the basics](expanseos://guide/learn-the-basics) or [Find your way around](expanseos://guide/find-your-way-around)
+::: cards 3 iphone bolt square.grid.2x2
+- **Keep ExpanseOS open:** If you switch to another iPhone app, iOS shows that app on the monitor instead.
+- **Charge while you work:** Use an adapter or hub with a charging port.
+- **[Your iPhone apps](expanseos://guide/iphone-apps-on-the-monitor):** iOS doesn't let them run inside ExpanseOS. Learn why, and what to use instead.
+:::

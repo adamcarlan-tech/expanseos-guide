@@ -8,8 +8,10 @@ ExpanseOS backs up your settings, desktops and Notes to iCloud after each sessio
 
 Two things are not in a backup:
 
+::: cards 2 key folder
 - **Passwords and sign-ins.** You sign in to websites again after a restore.
 - **Your other files.** If your ExpanseOS folder is in iCloud Drive, they are already there. If it is on this iPhone, they are deleted if you delete the app. To move the folder, open [Storage settings](expanseos://settings/storage) and choose **Move to iCloud…**.
+:::
 
 ## Back up now
 

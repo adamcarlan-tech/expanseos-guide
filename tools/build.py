@@ -20,6 +20,7 @@ LINK = re.compile(r"(!?)\[((?:[^\[\]\\]|\\.)*)\]\(([^)\s]+)\)")
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 PANES = {"display", "energy", "dateTime", "input", "sound", "desktopDock", "notifications", "privacy", "security",
          "storage", "backup"}
+LAYOUTS = {"beside", "cards", "columns", "flow", "hero", "more", "topics"}
 KEYS = {"title", "summary", "tags", "app", "minVersion"}
 MAX_IMAGE = 1_500_000
 errors = []
@@ -72,7 +73,7 @@ def check_link(where, target, slugs):
         fail(where, f"link type not allowed: {target}")
 
 
-def build_language(folder, sections, slugs):
+def build_language(folder, sections, slugs, symbols):
     lang = folder.name
     names = read_json(folder / "sections.json")
     for section in sections:
@@ -98,6 +99,7 @@ def build_language(folder, sections, slugs):
                 fail(where, "contains an email address")
             if re.search(r"^# ", body, re.M):
                 fail(where, "the title comes from the front matter; start headings at ##")
+            check_layouts(where, body)
             for bang, label, target in LINK.findall(body):
                 if not bang:
                     check_link(where, target, slugs)
@@ -111,14 +113,65 @@ def build_language(folder, sections, slugs):
                 data = picture.read_bytes()
                 if len(data) > MAX_IMAGE:
                     fail(where, f"picture over {MAX_IMAGE} bytes: {target}")
-                images[target] = {"path": f"images/{lang}/{target}", "sha256": sha(data), "bytes": len(data)}
-            articles.append({"id": slug, "section": section["id"], **meta, "body": body})
+                # The same picture as the English one is kept once.
+                english = CONTENT / "en/images" / target
+                home = "en" if english.is_file() and english.read_bytes() == data else lang
+                images[target] = {"path": f"images/{home}/{target}", "sha256": sha(data), "bytes": len(data)}
+            symbol = {"symbol": symbols[slug]} if slug in symbols else {}
+            articles.append({"id": slug, "section": section["id"], **symbol, **meta, "body": body})
     return {"format": FORMAT, "language": lang, "articles": articles, "images": dict(sorted(images.items())),
-            "sections": [{"id": s["id"], "title": names.get(s["id"], "")} for s in sections]}
+            "sections": [{"id": s["id"], "title": names.get(s["id"], ""), "symbol": s["symbol"]} for s in sections]}
+
+
+def check_layouts(where, body):
+    """`::: kind …` and `:::` come in pairs, and the kind is one the app knows."""
+    is_open = False
+    for line in body.split("\n"):
+        if not line.startswith(":::"):
+            continue
+        words = line[3:].split()
+        if bool(words) == is_open:
+            fail(where, f"a layout is not closed, or closed twice, at {line!r}")
+        if words and words[0] not in LAYOUTS:
+            fail(where, f"unknown layout: {words[0]}")
+        is_open = bool(words)
+    if is_open:
+        fail(where, "the last layout is not closed")
+
+
+def shape(body):
+    """What a translation must share with the English article: headings, lists, tables, quotes, links and pictures."""
+    lines = [line for line in body.split("\n") if line.strip()]
+    kinds = [re.match(r"(#+ |- |\d+\. |\||> |!\[|:::.*)?", line).group(0) for line in lines]
+    return {"line kinds": ["1. " if k[:1].isdigit() else k for k in kinds],
+            "links": sorted(target for bang, _, target in LINK.findall(body) if not bang),
+            "pictures": [target for bang, _, target in LINK.findall(body) if bang],
+            # Key names (Space, Return, Tab) may be in the reader's language.
+            "shortcuts": sorted(re.match(r"[⌘⌥⌃⇧]+.?", key).group(0) if len(re.sub("[⌘⌥⌃⇧]", "", key)) < 2 else re.match(r"[⌘⌥⌃⇧]+", key).group(0)
+                                for key in re.findall(r"[⌘⌥⌃⇧]+[^\s*),.;|、。），]*", body)),
+            "bold marks": body.count("**")}
+
+
+def check_translation(folder, slugs):
+    for slug in sorted(slugs):
+        english, path = CONTENT / "en/articles" / f"{slug}.md", folder / "articles" / f"{slug}.md"
+        if not (english.is_file() and path.is_file()):
+            continue
+        ours = shape(parse(path, f"{folder.name}/{slug}")[1])
+        for what, expected in shape(parse(english, f"en/{slug}")[1]).items():
+            if ours[what] != expected and what != "bold marks":
+                fail(f"{folder.name}/{slug}", f"{what} differ from the English article: {ours[what]} instead of {expected}")
+            elif what == "bold marks" and ours[what] % 2:
+                fail(f"{folder.name}/{slug}", "an unpaired **")
 
 
 def main():
-    sections = read_json(CONTENT / "guide.json")["sections"]
+    if "--language" in sys.argv:
+        only = sys.argv[sys.argv.index("--language") + 1]
+    else:
+        only = None
+    guide = read_json(CONTENT / "guide.json")
+    sections, symbols = guide["sections"], guide.get("symbols", {})
     listed = [slug for section in sections for slug in section["articles"]]
     slugs = set(listed)
     for slug in slugs:
@@ -128,12 +181,19 @@ def main():
             fail("guide.json", f"listed twice: {slug}")
     outputs, languages = {}, {}
     for folder in sorted(p for p in CONTENT.iterdir() if p.is_dir()):
-        data = (json.dumps(build_language(folder, sections, slugs), ensure_ascii=False, indent=1) + "\n").encode()
+        if only and folder.name != only:
+            continue
+        if folder.name != "en":
+            check_translation(folder, slugs)
+        data = (json.dumps(build_language(folder, sections, slugs, symbols), ensure_ascii=False, indent=1) + "\n").encode()
         outputs[f"{folder.name}.json"] = data
         languages[folder.name] = {"path": f"{folder.name}.json", "sha256": sha(data), "bytes": len(data)}
     outputs["index.json"] = (json.dumps({"format": FORMAT, "languages": languages}, indent=1) + "\n").encode()
     if errors:
         sys.exit("\n".join(errors))
+    if only:
+        print(f"OK: {only}")
+        return
     if "--check" in sys.argv:
         stale = [name for name, data in outputs.items()
                  if not (DIST / name).is_file() or (DIST / name).read_bytes() != data

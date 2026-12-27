@@ -4,6 +4,7 @@ summary: Write to us from the desktop, or from your iPhone when no display works
 tags: [support, help, feedback, bug, report, problem, contact, idea, diagnostics, screenshot]
 ---
 
+::: columns desktopcomputer iphone
 ## From the desktop
 
 1. Choose **Get Support…** from the **Help** menu. During the beta, you can also click **Feedback** in the menu bar.
@@ -19,6 +20,7 @@ tags: [support, help, feedback, bug, report, problem, contact, idea, diagnostics
 2. Tap **Help**, then **Contact support**.
 3. Choose how you connect, and enter your email address and a message.
 4. Tap **Send**.
+:::
 
 ## Help us find the problem
 
@@ -29,4 +31,6 @@ tags: [support, help, feedback, bug, report, problem, contact, idea, diagnostics
 
 We reply by email.
 
+::: more
 See also: [Your privacy in ExpanseOS](expanseos://guide/privacy)
+:::

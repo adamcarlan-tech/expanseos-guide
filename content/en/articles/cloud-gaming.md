@@ -34,4 +34,6 @@ You can also play with a keyboard and mouse, if the game supports them.
 - Let your iPhone cool down. iOS may slow it down when it's hot.
 - With AirPlay, controls can feel delayed. A cable is more responsive.
 
+::: more
 See also [Battery, charging and heat](expanseos://guide/battery-charging-and-heat).
+:::

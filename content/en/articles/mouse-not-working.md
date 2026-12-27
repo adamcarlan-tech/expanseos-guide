@@ -36,4 +36,6 @@ This happens in one spot: where the round AssistiveTouch button sits on the iPho
 - a small cursor also shows on the iPhone screen
 - the Home bar is hidden on the iPhone while a mouse is connected.
 
+::: more
 See also: [Connect a mouse](expanseos://guide/connect-a-mouse), [Windows won't move](expanseos://guide/windows-wont-move)
+:::

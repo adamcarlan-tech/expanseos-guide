@@ -29,4 +29,6 @@ Apple's Lightning Digital AV Adapter has an HDMI port for the display and a Ligh
 
 Plug a USB mouse or keyboard into the hub's USB port. There's nothing to pair. A mouse still needs AssistiveTouch turned on. See [Connect a mouse](expanseos://guide/connect-a-mouse).
 
+::: more
 Next: [Connect a display](expanseos://guide/connect-a-display)
+:::

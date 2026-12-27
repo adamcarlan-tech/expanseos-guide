@@ -57,10 +57,12 @@ On a Windows keyboard, **⌘** is the Windows key, **⌥** is Alt, **⌃** is Ct
 
 iOS uses a few shortcuts before any app can see them. Use these instead:
 
+::: cards 3
 - **⌥Q** instead of ⌘Q
 - **⌥H** instead of ⌘H
 - **⌥Tab** instead of ⌘Tab
 - **⌥Space** instead of ⌘Space
 - **⌥`** (Alt and the key above Tab) instead of ⌘ with the same key
+:::
 
 An app's own shortcuts are shown next to the commands in its menus.

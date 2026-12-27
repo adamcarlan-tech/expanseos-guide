@@ -28,4 +28,6 @@ To get the trackpad back, hold the button at the top center of your iPhone scree
 
 If your iPhone says **Game not focused**, another window is in front of the game. Tap **Bring Game Forward**.
 
+::: more
 See also: [Play cloud games](expanseos://guide/cloud-gaming)
+:::

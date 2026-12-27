@@ -6,6 +6,7 @@ tags: [bluetooth keyboard, typing, windows keyboard, language, spelling, dictati
 
 Pair a Bluetooth keyboard in your iPhone's Settings, or plug a USB keyboard into your hub. Whatever you type goes to the window in front.
 
+::: columns keyboard cable.connector
 ## Pair a Bluetooth keyboard
 
 1. Put the keyboard in pairing mode. On many keyboards, hold the Bluetooth key until the light flashes.
@@ -16,6 +17,7 @@ Pair a Bluetooth keyboard in your iPhone's Settings, or plug a USB keyboard into
 ## Plug in a USB keyboard
 
 Connect it to a USB port on your hub or dock. There's nothing to pair.
+:::
 
 ## Mac and Windows keyboards
 
@@ -37,4 +39,6 @@ ExpanseOS suggests corrections. It doesn't change your text by itself.
 
 Press **F5** to start dictation and press it again to stop. If F5 does something else on your keyboard, choose **Window › Start Dictation** in the menu bar.
 
+::: more
 If a key does nothing or types the wrong character, see [Keys missing or wrong](expanseos://guide/keys-missing-or-wrong).
+:::

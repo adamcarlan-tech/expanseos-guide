@@ -13,6 +13,7 @@ When you disconnect:
 
 ## Continue on your iPhone
 
+::: beside
 With no display connected, ExpanseOS on your iPhone shows **Continue on your iPhone**: your recent documents, browser tabs and whatever is playing.
 
 ![The iPhone Home screen with recent documents and tabs under Continue on your iPhone](welcome-continue.png)
@@ -22,6 +23,7 @@ With no display connected, ExpanseOS on your iPhone shows **Continue on your iPh
 - Swipe an item to remove it. It then also stops reopening on your desktop.
 
 If a document has unsaved edits on the desktop, the iPhone opens the last saved version. Save your work before you unplug if you want to continue with the newest version.
+:::
 
 ## Connect again
 
@@ -29,4 +31,6 @@ Open ExpanseOS and connect the display. Your desktop comes back. If you have mor
 
 If the iPhone says **Your desktop is put away** while the display is connected, tap **Reconnect**.
 
-See also: [Save and switch desktops](expanseos://guide/saved-desktops), [Back up and restore](expanseos://guide/backup-and-restore)
+::: more
+See also: [Use several desktops](expanseos://guide/saved-desktops), [Back up and restore](expanseos://guide/backup-and-restore)
+:::

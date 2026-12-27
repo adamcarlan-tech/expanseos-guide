@@ -17,9 +17,11 @@ app: com.pocketdesktop.web
 
 ## On a page
 
+::: cards 3 text.magnifyingglass plus.magnifyingglass arrow.clockwise
 - **Find a word:** **⌘F** (Win+F).
 - **Zoom:** **⌘+** and **⌘-** (Win+plus and Win+minus). **⌘0** (Win+0) goes back to the normal size.
 - **Reload:** **⌘R** (Win+R).
+:::
 
 ## Bookmarks
 
@@ -38,4 +40,6 @@ Files you download go to **Downloads** in Files. Press **⇧⌘J** (Shift+Win+J)
 
 Press **⌘,** (Win+comma) to choose your search engine, what new tabs open with, and whether pop-ups are blocked. To delete history and cookies, choose **History › Clear Browsing Data…**.
 
+::: more
 Next: [web apps](expanseos://guide/web-apps), [passwords](expanseos://guide/passwords) and [extensions](expanseos://guide/extensions).
+:::

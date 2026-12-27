@@ -6,6 +6,7 @@ tags: [click, tap, drag, scroll, right-click, type, tutorial, beginner]
 
 You control the desktop on your monitor from your iPhone screen, which works like a laptop's trackpad.
 
+::: beside
 ![The iPhone trackpad with the Click and Right-click buttons below it](welcome-trackpad.png)
 
 ## Point and click
@@ -25,6 +26,7 @@ If you have a mouse, see [Connect a mouse](expanseos://guide/connect-a-mouse).
 3. Type on your iPhone. The text appears on the monitor.
 
 With a keyboard connected, just type. The text goes to the window in front.
+:::
 
 ## Open and close an app
 
@@ -39,4 +41,6 @@ With a keyboard connected, just type. The text goes to the window in front.
 
 Right-click the desktop, an app in the Dock, a window's title bar or a file. The menu shows what you can do with it.
 
+::: more
 Next: [Find your way around](expanseos://guide/find-your-way-around)
+:::

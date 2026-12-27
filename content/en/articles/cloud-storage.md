@@ -34,4 +34,6 @@ You can't add these to Files, because their iPhone apps don't let other apps ope
 
 The ExpanseOS folder can live in iCloud Drive, so your documents are on your other devices too. Choose this in [Storage settings](expanseos://settings/storage).
 
+::: more
 Dropbox files missing? See [Dropbox files are missing or won't open](expanseos://guide/dropbox-files-missing).
+:::

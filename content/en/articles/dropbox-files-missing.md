@@ -30,4 +30,6 @@ Dropbox may change these names in its app.
 - In Files, choose **File › Add Location…** and pick your Dropbox folder again.
 - Open the same file in Apple's Files app on your iPhone. If it fails there too, the problem is with Dropbox. If it opens there, [contact us](expanseos://guide/contact-support) and include the message you see.
 
+::: more
 See also: [Cloud storage](expanseos://guide/cloud-storage)
+:::

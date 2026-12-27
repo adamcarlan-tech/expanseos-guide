@@ -19,6 +19,7 @@ Your other desktop is saved with its windows.
 - Press **⌃←** or **⌃→** (Ctrl+← or Ctrl+→) to go to the previous or next one.
 - Or press **⌃↑** (Ctrl+↑) and click the one you want. **LIVE** marks the desktop you're using now.
 
+::: columns pencil trash
 ## Rename a desktop
 
 1. Press **⌃↑** (Ctrl+↑).
@@ -31,5 +32,8 @@ Your other desktop is saved with its windows.
 3. Click **Delete** to confirm.
 
 Its windows and tabs are lost. Files you saved are not deleted. You can't delete your only desktop.
+:::
 
+::: more
 See also: [Move and arrange windows](expanseos://guide/move-and-arrange-windows)
+:::

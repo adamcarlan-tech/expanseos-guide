@@ -40,6 +40,25 @@ changes once published, because links in the app point to it.
 | `expanseos://launcher` | The Launcher |
 | `https://…` | A website |
 
+### Layouts
+
+A line `::: kind words` opens a layout and a line `:::` closes it. Layouts cannot stand inside each other.
+
+| Layout | What it does |
+|---|---|
+| `::: cards 3 globe folder` | A list as cards. The bold start of an item is the card's title; a link there makes the whole card a link. The number is how many stand in a row (2 without it). |
+| `::: columns display keyboard` | Side by side; every heading starts a column. |
+| `::: beside` | The picture stands at the right with the text around it. |
+| `::: flow iphone display` | A list as tiles joined by arrows. |
+| `::: more` | What to read next, under a line at the end. |
+| `::: hero`, `::: topics` | The first page's header, and a tile for every section. |
+
+The words after the kind are [SF Symbols](https://developer.apple.com/sf-symbols/), one per card, column or tile, in order.
+A word that starts with `com.` shows that app's icon. The icons of sections and articles are in `content/guide.json`.
+
 ## Languages
 
 Each language has its own folder in `content/`, with the same files as `en`.
+
+A translation has the same headings, lists, layouts, links and pictures as the English article; `tools/build.py` compares them.
+When an English article changes, change it in every language in the same commit.

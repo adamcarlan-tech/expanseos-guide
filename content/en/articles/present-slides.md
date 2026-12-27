@@ -32,4 +32,6 @@ To point at something on the slide, tap the pointer button on your iPhone. The i
 - In Keynote files, tables and charts that build in parts appear whole.
 - Keynote files with a password can't be opened. Remove the password in Keynote first.
 
+::: more
 To change a presentation, see [Open and edit Office documents](expanseos://guide/office-documents).
+:::

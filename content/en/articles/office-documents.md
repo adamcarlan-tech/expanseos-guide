@@ -36,4 +36,6 @@ To use a different editor or account, open **Settings** (**⌘,**, Win+comma) in
 - Google Slides removes videos and sounds from a presentation. ExpanseOS warns you first. To keep them, use PowerPoint.
 - To edit a CSV file as text, right-click it in Files and choose **Open With**, then **Documents**.
 
+::: more
 Giving a talk? See [Present slides](expanseos://guide/present-slides).
+:::

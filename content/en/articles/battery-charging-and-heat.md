@@ -6,8 +6,10 @@ tags: [battery, charging, charger, hot, heat, overheating, power, energy, USB-C 
 
 **Charge your iPhone while you work.** Running a whole display uses more power than everyday iPhone use, so the battery runs down faster and the iPhone can get warm.
 
+::: cards 2 cable.connector bolt
 - **iPhone with USB-C:** use a USB-C hub with HDMI and a charging port, often labeled "PD" or "power pass-through".
 - **iPhone with a Lightning port:** Apple's Lightning Digital AV Adapter has its own charging port.
+:::
 
 If ExpanseOS says **Charger Isn't Keeping Up**, use a 20 W or stronger charger.
 

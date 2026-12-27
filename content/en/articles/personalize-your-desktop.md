@@ -6,6 +6,7 @@ tags: [wallpaper, background, dark mode, light mode, accent color, theme, icons]
 
 Most of the look is in two places: [Display & Appearance](expanseos://settings/display) and [Desktop & Dock](expanseos://settings/desktopDock).
 
+::: columns photo circle.lefthalf.filled
 ## Change the background
 
 1. Right-click the desktop and choose **Change Background…**.
@@ -21,6 +22,7 @@ To use your own picture, click **Add from Photos…** or **Add from Files…**. 
 3. Choose an **Accent** color for buttons and selections.
 
 The background has its own **Appearance** setting in Desktop & Dock, so you can keep a dark picture with light windows.
+:::
 
 ## Arrange the desktop icons
 
@@ -37,4 +39,6 @@ Icon size, label size and spacing are in [Desktop & Dock](expanseos://settings/d
 
 Right-click an app in the Dock or Launcher, or a file in Files, and choose **Add to Desktop**. To take it off, right-click it and choose **Remove from Desktop**. The app or file itself isn't deleted.
 
+::: more
 See also: [Use the Launcher and Dock](expanseos://guide/launcher-and-dock), [Change the resolution and size](expanseos://guide/resolution-and-size)
+:::

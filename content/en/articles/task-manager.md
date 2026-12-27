@@ -23,4 +23,6 @@ If your iPhone is hot or the battery drains fast, look for the busiest window in
 
 You don't need Task Manager for this. Press **⌥⌘Esc** (Alt+Win+Esc), pick the app and force quit it.
 
+::: more
 For more ways to save power, see [Battery, charging and heat](expanseos://guide/battery-charging-and-heat).
+:::

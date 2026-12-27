@@ -1,0 +1,1177 @@
+{
+ "format": 1,
+ "language": "ja",
+ "articles": [
+  {
+   "id": "welcome",
+   "section": "get-started",
+   "title": "ExpanseOSへようこそ",
+   "summary": "ExpanseOSとは何か、まず試したいことを手短に紹介します。",
+   "tags": [
+    "はじめ方",
+    "使い方",
+    "チュートリアル",
+    "入門",
+    "概要",
+    "始める"
+   ],
+   "body": "::: hero\n![ブラウザ、メモ、“ファイル”のウインドウが表示された、ディスプレイ上のExpanseOSのデスクトップ](hero-desktop.jpg)\n![トラックパッドとして使っているiPhone](welcome-trackpad.png)\n\n## 電話の枠を、*飛び出そう。*\n\n[基本を覚える](expanseos://guide/learn-the-basics)\n:::\n\nExpanseOSは、iPhoneをデスクトップコンピュータに変えます。ディスプレイやテレビを接続すれば、ウインドウ、Dock、メニューバー、ファイル、本格的なデスクトップブラウザが使えます。すべてiPhone上で動いています。\n\n## まずはこれを試そう\n\n::: cards 3 hand.tap square.grid.3x3 rectangle.split.2x1 folder contextualmenu.and.cursorarrow paintbrush\n- **[ポイントとクリック](expanseos://guide/learn-the-basics):** iPhoneの上で指をスライドすると、ポインタが動きます。タップでクリックします。\n- **[Appを開く](expanseos://guide/launcher-and-dock):** LauncherにはすべてのAppが表示されます。**⌥スペース**（Alt+スペース）で開きます。\n- **[ウインドウを2つ並べる](expanseos://guide/move-and-arrange-windows):** それぞれのタイトルバーを、左右の端にドラッグします。\n- **[ファイルを見る](expanseos://guide/files):** “ファイル”には、書類、ダウンロード、クラウドのフォルダがあります。\n- **[何でも右クリック](expanseos://guide/learn-the-basics):** 2本の指でタップすると、できることが表示されます。\n- **[自分好みにする](expanseos://guide/personalize-your-desktop):** 背景、アクセントカラー、ダークかライトかを選びます。\n:::\n\n## トピックを探す\n\n::: topics\n:::\n\n## 知っておくと便利\n\n::: cards 3 iphone bolt square.grid.2x2\n- **ExpanseOSは開いたままに:** iPhoneのほかのAppに切り替えると、iOSはそのAppをディスプレイに表示します。\n- **作業中は充電を:** 充電ポート付きのアダプタやハブを使ってください。\n- **[iPhoneのApp](expanseos://guide/iphone-apps-on-the-monitor):** iOSでは、ExpanseOS内で動かすことはできません。理由と代わりの方法を紹介します。\n:::\n"
+  },
+  {
+   "id": "learn-the-basics",
+   "section": "get-started",
+   "symbol": "hand.tap",
+   "title": "基本を覚える",
+   "summary": "ポイント、クリック、入力、Appの起動、デスクトップへの戻り方。",
+   "tags": [
+    "クリック",
+    "タップ",
+    "ドラッグ",
+    "スクロール",
+    "右クリック",
+    "入力",
+    "文字入力",
+    "チュートリアル",
+    "初心者"
+   ],
+   "body": "ディスプレイ上のデスクトップは、iPhoneの画面で操作します。iPhoneの画面は、ノートパソコンのトラックパッドのように使えます。\n\n::: beside\n![下に“クリック”と“右クリック”のボタンがある、iPhoneのトラックパッド](welcome-trackpad.png)\n\n## ポイントとクリック\n\n- **ポインタの移動:** 1本の指でスライドします。\n- **クリック:** 1本の指でタップするか、トラックパッドの下の**クリック**を押します。\n- **右クリック:** 2本の指でタップするか、**右クリック**を押します。\n- **ドラッグ:** **クリック**を押し続けながら、別の指でトラックパッドの上をスライドします。\n- **スクロール:** 2本の指で上下にスライドします。\n\nマウスを使う場合は、[マウスを接続する](expanseos://guide/connect-a-mouse)を参照してください。\n\n## 文字を入力する\n\n1. メモやブラウザのアドレスバーなど、入力したい場所をクリックします。\n2. iPhoneのキーボードが表示されない場合は、トラックパッドの下の**キーボード**をタップします。\n3. iPhoneで入力します。文字はディスプレイに表示されます。\n\nキーボードを接続している場合は、そのまま入力できます。文字は最前面のウインドウに入力されます。\n:::\n\n## Appを開く、閉じる\n\n1. DockのAppをクリックするか、**⌥スペース**（Alt+スペース）で[Launcher](expanseos://launcher)を開いて、Appをクリックします。\n2. ウインドウをしまうには、タイトルバーの**–**をクリックします。ウインドウはDockに入ります。\n3. ウインドウを閉じるには、**⌘W**（Win+W）を押します。\n4. Appを終了するには、**⌥Q**（Alt+Q）を押します。\n\n> ⌘Q、つまりWin+Qは使わないでください。このショートカットはiPhone自体が使うため、ホーム画面に移動します。\n\n## 右クリックでメニューを表示\n\nデスクトップ、DockのApp、ウインドウのタイトルバー、ファイルを右クリックしてみてください。できることがメニューに表示されます。\n\n::: more\n次へ: [画面の見方](expanseos://guide/find-your-way-around)\n:::\n"
+  },
+  {
+   "id": "find-your-way-around",
+   "section": "get-started",
+   "symbol": "map",
+   "title": "画面の見方",
+   "summary": "メニューバー、Dock、Launcher、iPhoneの画面に表示されるもの。",
+   "tags": [
+    "メニューバー",
+    "ステータスアイコン",
+    "デスクトップ",
+    "Dock",
+    "ドック",
+    "クイック設定",
+    "画面構成"
+   ],
+   "body": "デスクトップは、主に3つの部分からできています。上部のメニューバー、Dock、その間のウインドウを表示する領域です。\n\n## メニューバー\n\n- **ExpanseOS（ロゴ）メニュー**（左上）: このユーザガイド、サポートを受ける、システム設定、今すぐロック、保存済みデスクトップ、強制終了、ディスプレイをスリープ。\n- その隣の**Appメニュー**: 最前面のAppのメニューと、ウインドウを整理する**ウインドウ**メニュー。\n- 一番後ろの**ヘルプ**メニュー: 単語を入力してこのガイドを検索したり、最前面のAppのヘルプを開いたり、サポートを受けたりできます。小さいディスプレイでは、**•••** の中にあることがあります。\n- **右側のアイコン:** Launcher、デスクトップ、マウスまたはトラックパッド、キーボード、サウンド、ネットワーク、バッテリー、クイック設定、時計、通知のベル。アイコンの上にポインタを置くと名前が表示され、クリックすると開きます。\n\n**クイック設定**では、ダークかライトか、アクセントカラー、インターフェイスサイズを変更できます。\n\n::: columns dock.rectangle square.grid.3x3 desktopcomputer\n## Dock\n\nDockには、お気に入りのApp、開いているApp、しまったウインドウ、ダウンロード、ゴミ箱があります。[LauncherとDockを使う](expanseos://guide/launcher-and-dock)を参照してください。\n\n## Launcher\n\n[Launcher](expanseos://launcher)にはすべてのAppが表示され、検索フィールドもあります。**⌥スペース**（Alt+スペース）で開閉します。\n\n## デスクトップ\n\nデスクトップには、App、ファイル、フォルダを置けます。何もない場所を右クリックすると、背景の変更やアイコンの整頓ができます。複数のアイコンは、ドラッグして囲むと選択できます。\n:::\n\n## iPhoneの画面\n\n- 大きな領域がトラックパッドで、下に**クリック**と**右クリック**があります。\n- **キーボード**で、iPhoneのキーボードを表示/非表示にします。その横のボタンでLauncherが開きます。\n- **歯車**を押すとクイック設定が開きます。映像がディスプレイに合わないときは、ここでディスプレイスケールやオーバースキャンを調整できます。\n\nすべての設定は、ディスプレイ上の[システム設定](expanseos://app/com.pocketdesktop.system)にあります。ExpanseOSメニューから**システム設定…**を選択します。\n"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "section": "get-started",
+   "symbol": "command",
+   "title": "キーボードショートカット",
+   "summary": "MacとWindowsのキーボードで使える、覚えておきたいショートカット。",
+   "tags": [
+    "キー",
+    "ショートカットキー",
+    "ホットキー",
+    "コマンド",
+    "Command",
+    "Alt",
+    "Windowsキー",
+    "スクリーンショット"
+   ],
+   "body": "Windowsのキーボードでは、**⌘** はWindowsキー、**⌥** はAlt、**⌃** はCtrl、**⇧** はShiftです。\n\n## Appとウインドウ\n\n| ショートカット | Windowsキーボード | 操作 |\n|---|---|---|\n| **⌥スペース** | Alt+スペース | Launcherを開く/閉じる |\n| **⌥Tab** | Alt+Tab | Appを切り替える |\n| **⌥`** | AltとTabの上のキー | 次のウインドウを前面に出す |\n| **⌘N** | Win+N | ほとんどのAppでは新規ウインドウ、メモでは新規メモ |\n| **⌘W** | Win+W | ウインドウを閉じる。ブラウザではタブを閉じる |\n| **⌥H** | Alt+H | ウインドウをしまう |\n| **⌥Q** | Alt+Q | Appを終了する |\n| **⌃F** | Ctrl+F | ディスプレイいっぱいに表示。もう一度押すと元に戻る |\n| **⌃⌘F** | Ctrl+Win+F | フルスクリーンにする/解除する |\n\n## デスクトップ\n\n| ショートカット | Windowsキーボード | 操作 |\n|---|---|---|\n| **⌃↑** | Ctrl+↑ | デスクトップの一覧を表示 |\n| **⌃←** と **⌃→** | Ctrl+← と Ctrl+→ | 前または次のデスクトップに移動 |\n| **⌥⌘N** | Alt+Win+N | 通知センターを開く |\n| **⌥⌘L** | Alt+Win+L | デスクトップをロック |\n| **⌥⌘Esc** | Alt+Win+Esc | 強制終了 |\n| **⌃⇧⌘3** | Ctrl+Shift+Win+3 | デスクトップのスクリーンショット |\n| **⌃⇧⌘4** | Ctrl+Shift+Win+4 | 選択範囲のスクリーンショット |\n| **F5** | F5 | 音声入力の開始/停止 |\n\n## テキストとファイル\n\n| ショートカット | Windowsキーボード | 操作 |\n|---|---|---|\n| **⌘C**、**⌘X**、**⌘V** | Win+C、Win+X、Win+V | コピー、カット、ペースト |\n| **⌘A** | Win+A | すべてを選択 |\n| **⌘Z** | Win+Z | 取り消す |\n| **スペース** | スペース | “ファイル”で選択したファイルをクイックルック |\n| **⌘⌫** | Win+Backspace | “ファイル”で選択したファイルをゴミ箱に入れる |\n\n## ブラウザ\n\n| ショートカット | Windowsキーボード | 操作 |\n|---|---|---|\n| **⌘T** | Win+T | 新規タブ |\n| **⇧⌘T** | Shift+Win+T | 最後に閉じたタブをもう一度開く |\n| **⌘L** | Win+L | アドレスバーに移動 |\n| **⌘F** | Win+F | ページ内を検索 |\n| **⌘R** | Win+R | 再読み込み |\n\n## iPhoneが使うショートカット\n\n次のショートカットは、Appに届く前にiOSが使います。代わりにこちらを使ってください。\n\n::: cards 3\n- **⌥Q**: ⌘Q の代わり\n- **⌥H**: ⌘H の代わり\n- **⌥Tab**: ⌘Tab の代わり\n- **⌥スペース**: ⌘スペース の代わり\n- **⌥`**（AltとTabの上のキー）: ⌘と同じキーの代わり\n:::\n\nApp独自のショートカットは、メニューのコマンドの横に表示されます。\n"
+  },
+  {
+   "id": "what-you-need",
+   "section": "displays",
+   "symbol": "checklist",
+   "title": "必要なもの",
+   "summary": "iPhone、ディスプレイまたはテレビ、そして接続する手段。",
+   "tags": [
+    "動作環境",
+    "対応機種",
+    "要件",
+    "iOS 26",
+    "iOSバージョン",
+    "対応iPhone",
+    "Lightning",
+    "ライトニング",
+    "USB-C",
+    "iPhone 15"
+   ],
+   "body": "必要なものは3つです。iOS 26以降のiPhone、ディスプレイかテレビかプロジェクタ、そして接続するためのケーブル、アダプタ、またはAirPlayです。マウスとキーボードは、なくても構いません。\n\n::: flow iphone cable.connector display\n- iPhone\n- ケーブル、ハブ、AirPlay\n- ディスプレイかテレビ\n:::\n\n## iPhoneの接続方法\n\nExpanseOSはiPhone 15以降に最適化されています。\n\n| お使いのiPhone | 接続方法 | 映像 |\n|---|---|---|\n| USB-C搭載のiPhone 15以降（下の機種を除く） | USB-Cケーブル、USB-C - HDMIアダプタ、またはAirPlay | ケーブル接続で最大4K、60 Hz |\n| iPhone Air、iPhone 17e、iPhone 16e | AirPlayのみ | テレビまたは受信機による |\n| Lightningポート搭載のiPhone | AppleのLightning - Digital AVアダプタ、またはAirPlay | アダプタ使用時で最大1080p |\n\niPhone Air、iPhone 17e、iPhone 16eにはUSB-Cポートがありますが、映像は出力されません。ディスプレイにケーブルで接続しても使えません。\n\n古いiPhoneでは、ウインドウをたくさん開くと動作が遅く感じることがあります。\n\n::: columns display keyboard bolt\n## ディスプレイ\n\nHDMIに対応したディスプレイ、テレビ、プロジェクタなら、適切なアダプタで使えます。多くのディスプレイにはUSB-C入力もあります。iPhoneで同時に使える外部ディスプレイは1台です。\n\n## マウスとキーボード\n\nどちらも必須ではありません。iPhoneがトラックパッドとキーボードになります。BluetoothやUSBのマウスとキーボードがあれば、それも使えます。\n\n## 電源\n\nディスプレイを動かすと、ふだんのiPhoneの使用よりバッテリーを多く消費します。長時間使うときは、充電ポート付きのアダプタやハブを選んでください。\n:::\n\n::: more\n次へ: [ディスプレイを接続する](expanseos://guide/connect-a-display)または[アダプタ、ハブ、ドックを選ぶ](expanseos://guide/adapters-hubs-and-docks)\n:::\n"
+  },
+  {
+   "id": "connect-a-display",
+   "section": "displays",
+   "symbol": "display",
+   "title": "ディスプレイを接続する",
+   "summary": "ディスプレイ、テレビ、プロジェクタをUSB-CまたはHDMIで接続します。",
+   "tags": [
+    "モニター",
+    "モニタ",
+    "ディスプレイ",
+    "テレビ",
+    "プロジェクター",
+    "ケーブル",
+    "HDMI",
+    "USB-C",
+    "外部画面",
+    "接続",
+    "つなぐ"
+   ],
+   "body": "iPhoneでExpanseOSを開いてから、ケーブルをつなぎます。ディスプレイにデスクトップが表示され、iPhoneはトラックパッドとキーボードになります。\n\niPhone Air、iPhone 17e、iPhone 16eは、ケーブルで映像を出力できません。代わりに[AirPlay](expanseos://guide/use-airplay)を使ってください。\n\n::: columns cable.connector tv\n## USB-Cで接続する\n\n1. 映像出力に対応したUSB-Cケーブル、またはディスプレイ出力のあるドックで、iPhoneをディスプレイに接続します。\n2. ディスプレイの電源を入れ、USB-Cまたはドックの入力を選択します。\n3. デスクトップが表示されるまで、iPhoneでExpanseOSを開いたままにします。\n\n> USB-Cケーブルの中には、充電専用のものがあります。何も表示されない場合は、映像出力に対応したケーブルを試してください。\n\n## HDMIで接続する\n\n1. iPhoneに[アダプタ](expanseos://guide/adapters-hubs-and-docks)を差し込みます。USB-C - HDMIアダプタ、LightningポートのiPhoneならAppleのLightning - Digital AVアダプタを使います。\n2. アダプタとディスプレイをHDMIケーブルでつなぎます。\n3. ディスプレイの電源を入れ、そのHDMI入力を選択します。\n4. デスクトップが表示されるまで、iPhoneでExpanseOSを開いたままにします。\n:::\n\n## 接続中の注意\n\n::: cards 3 iphone display powerplug\n- **iPhoneではExpanseOSを最前面に。** iPhoneのほかのAppが前面に来ると、iOSはディスプレイをそちらに使います。ExpanseOSをもう一度開くと、デスクトップに戻ります。\n- **ディスプレイは一度に1台。** iPhoneが対応する外部ディスプレイは1台です。\n- **いつでも取り外せます。** [取り外してiPhoneで続ける](expanseos://guide/unplug-and-continue)を参照してください。\n:::\n\n::: more\nディスプレイが黒いままの場合は、[ディスプレイに何も映らない](expanseos://guide/no-picture)を参照してください。映像が合わない場合は、[解像度とサイズを変更する](expanseos://guide/resolution-and-size)を参照してください。\n:::\n"
+  },
+  {
+   "id": "adapters-hubs-and-docks",
+   "section": "displays",
+   "symbol": "cable.connector",
+   "title": "アダプタ、ハブ、ドックを選ぶ",
+   "summary": "映像、給電、USBポートを使うために確認するポイント。",
+   "tags": [
+    "ドングル",
+    "変換アダプタ",
+    "DisplayPort",
+    "DisplayLink",
+    "Altモード",
+    "HDMI",
+    "充電",
+    "PD",
+    "USBハブ"
+   ],
+   "body": "USB-CのiPhoneには、**DisplayPort Alt Mode**に対応し、充電ポートがあるハブかドックを選びます。LightningポートのiPhoneには、AppleのLightning - Digital AVアダプタを使います。\n\n## USB-CのiPhone\n\nパッケージや仕様で、次の点を確認してください。\n\n- **DisplayPort Alt Mode**（“DP Alt Mode”と表記されることもあります）。iPhoneはこの方式でUSB-Cから映像を出力します。\n- 4K、60 Hzで使うなら、**HDMI 2.0**以降。\n- **USB-C充電ポート**（“PD”や“パススルー給電”と表示されていることが多い）。作業中にiPhoneを充電できます。\n- マウスやキーボードをつなぐなら、**USBポート**。\n\n充電やUSBポートが不要なら、シンプルなUSB-C - HDMIアダプタで十分です。\n\n> **DisplayLink**を使うドックは、iPhoneでは使えません。必要なドライバをiOSにインストールできないためです。\n\niPhone Air、iPhone 17e、iPhone 16eはUSB-Cから映像を出力できないため、どのアダプタやドックを使っても映りません。[AirPlayを使う](expanseos://guide/use-airplay)を参照してください。\n\n## LightningポートのiPhone\n\nAppleのLightning - Digital AVアダプタには、ディスプレイ用のHDMIポートと充電用のLightningポートがあります。映像はiOSにより1080pまでです。\n\n## ハブにマウスやキーボードをつなぐ\n\nUSBのマウスやキーボードは、ハブのUSBポートに差し込むだけです。ペアリングは不要です。ただし、マウスはAssistiveTouchをオンにする必要があります。[マウスを接続する](expanseos://guide/connect-a-mouse)を参照してください。\n\n::: more\n次へ: [ディスプレイを接続する](expanseos://guide/connect-a-display)\n:::\n"
+  },
+  {
+   "id": "use-airplay",
+   "section": "displays",
+   "symbol": "airplay.video",
+   "title": "AirPlayを使う",
+   "summary": "Apple TV、Mac、AirPlay対応テレビに、ケーブルなしで接続します。",
+   "tags": [
+    "ワイヤレス",
+    "無線",
+    "画面ミラーリング",
+    "ミラーリング",
+    "Apple TV",
+    "スマートテレビ",
+    "Chromecast",
+    "クロームキャスト",
+    "キャスト",
+    "エアプレイ"
+   ],
+   "body": "AirPlayを使うと、Apple TV、Mac、AirPlay対応テレビに、ケーブルなしでデスクトップを表示できます。\n\n1. iPhoneと、テレビまたはMacが、同じWi-Fiネットワークに接続されていることを確認します。\n2. iPhoneでExpanseOSを開きます。\n3. コントロールセンターを開きます。iPhoneの右上隅から下にスワイプします。\n4. **画面ミラーリング**をタップして、Apple TV、Mac、またはテレビを選択します。\n5. ディスプレイにコードが表示されたら、iPhoneに入力します。\n6. ExpanseOSに戻り、開いたままにします。\n\n## 接続を解除する\n\nコントロールセンターを開き、**画面ミラーリング**をタップして、**ミラーリングを停止**をタップします。\n\n## 使い心地について\n\n- 映像がWi-Fiを経由するため、**ケーブル接続よりポインタが遅く感じることがあります**。iPhoneが対応していれば、USB-C - HDMI接続がもっとも快適です。\n- **テレビによっては、映像の端が切れます。** [解像度とサイズを変更する](expanseos://guide/resolution-and-size)を参照してください。\n\n## Chromecastは使えますか？\n\n使えません。iPhoneの画面ミラーリングはAirPlayで行いますが、ChromecastはAirPlayを受信できません。ケーブル、Apple TV、またはAirPlay対応テレビを使ってください。\n"
+  },
+  {
+   "id": "resolution-and-size",
+   "section": "displays",
+   "symbol": "arrow.up.left.and.arrow.down.right",
+   "title": "解像度とサイズを変更する",
+   "summary": "文字を大きくしたり小さくしたり、合わない映像を直したりします。",
+   "tags": [
+    "スケール",
+    "拡大",
+    "縮小",
+    "文字サイズ",
+    "オーバースキャン",
+    "ウルトラワイド",
+    "4K",
+    "引き伸ばし",
+    "切れる",
+    "見切れる"
+   ],
+   "body": "メニュー、ボタン、文字の大きさを変えるには、[ディスプレイと外観](expanseos://settings/display)を開き、**インターフェイスサイズ**でサイズを選びます。\n\n## すべてを大きく、または小さくする\n\n**インターフェイスサイズ**で変わるのは、デスクトップのコントロールと文字だけです。Webページも含めてすべての大きさを変えるには、次の手順で操作します。\n\n1. [ディスプレイと外観](expanseos://settings/display)を開きます。\n2. **詳細設定**にある**ディスプレイスケール**を探します。\n3. **スケール**を変更します。この設定は、このディスプレイ用として記憶されます。\n\nどちらもiPhoneから変更できます。歯車をタップしてください。\n\n## 解像度を変更する\n\n1. [ディスプレイと外観](expanseos://settings/display)を開きます。\n2. **ディスプレイ**の**解像度**の横で、サイズを選びます。このメニューは、ディスプレイに複数のサイズがある場合に表示されます。\n3. 映像が正しく表示されたら、**保持**をクリックします。何もしないと、15秒後に元の解像度に戻ります。\n\niPhoneの出力は最大4Kです。LightningポートのiPhoneは最大1080pです。\n\n> iOSの一覧にあるサイズでも、ディスプレイが切り替わらないことがあります。何も変わらない場合は、別のサイズを選んでください。\n\n## 端が切れている\n\nテレビによっては、映像の端が切れます。**オーバースキャンのマージン**の**セーフインセット**を、デスクトップ全体が見えるまで大きくします。\n\n## ウルトラワイドディスプレイで映像が引き伸ばされる\n\niPhoneが出力する映像の横幅は、最大で16:9です。そのため、ウルトラワイドディスプレイでは引き伸ばされます。これはiOSの制限です。直し方は2つあります。\n\n- **ディスプレイの形状**で、お使いのディスプレイの形を選びます。デスクトップが正しい比率で画面いっぱいに表示されますが、文字や画像は少しぼやけます。\n- ディスプレイ本体のメニューで、アスペクト比を16:9にします。左右に黒い帯が出ますが、映像はより鮮明になります。\n"
+  },
+  {
+   "id": "iphone-trackpad-and-keyboard",
+   "section": "input",
+   "symbol": "iphone",
+   "title": "iPhoneをトラックパッドとキーボードにする",
+   "summary": "ジェスチャ、文字入力、ポインタの速さの変更。",
+   "tags": [
+    "ジェスチャー",
+    "スワイプ",
+    "ピンチ",
+    "ズーム",
+    "タッチパッド",
+    "画面キーボード",
+    "音声入力"
+   ],
+   "body": "::: beside\nディスプレイを接続すると、iPhoneの画面がトラックパッドになります。その下には、キーボードとLauncherのボタンがあります。\n\n![下に“クリック”と“右クリック”のボタンがある、iPhoneのトラックパッド](welcome-trackpad.png)\n\n## トラックパッドのジェスチャ\n\n| 目的 | 操作 |\n|---|---|\n| ポインタを動かす | 1本の指でスライド |\n| クリック | 1本の指でタップするか、**クリック**を押す |\n| 右クリック | 2本の指でタップするか、**右クリック**を押す |\n| ドラッグ | **クリック**を押し続けながら、別の指でスライド |\n| スクロール | 2本の指でスライド |\n| ズーム | 2本の指でピンチ |\n| Appを切り替える | 3本の指で左右にスワイプ |\n| デスクトップを表示 | 3本の指で上にスワイプ。もう一度上にスワイプするとウインドウが戻ります |\n:::\n\n## iPhoneのキーボードで入力する\n\n1. ディスプレイ上で、入力したい場所をクリックします。\n2. キーボードが表示されない場合は、iPhoneで**キーボード**をタップします。\n3. 入力が終わったら、**キーボードを非表示**をタップします。\n\nキーボードを接続している場合、ボタンには**キーボードを接続しました**と表示され、そのキーボードで入力します。\n\n## ポインタの速さを変える\n\n1. [入力とキーボード](expanseos://settings/input)を開きます。\n2. **トラックパッド**の**速度**を変更します。\n3. **加速**を変更して、指を速く動かしたときにポインタをどれだけ速くするかを選びます。\n\n**ナチュラルなスクロール**のオン/オフで、ページが動く向きを変えられます。\n\nメニューバーのトラックパッドのアイコンをクリックしても、同じ設定を開けます。\n"
+  },
+  {
+   "id": "connect-a-mouse",
+   "section": "input",
+   "symbol": "computermouse",
+   "title": "マウスを接続する",
+   "summary": "AssistiveTouchをオンにしてから、マウスをペアリングするか差し込みます。",
+   "tags": [
+    "Bluetoothマウス",
+    "ポインタ",
+    "カーソル",
+    "AssistiveTouch",
+    "アシスティブタッチ",
+    "軌跡の速さ",
+    "ホイール",
+    "Magic Mouse",
+    "マジックマウス"
+   ],
+   "body": "iPhoneでマウスを使うには、AssistiveTouchをオンにする必要があります。先にオンにしてから、AssistiveTouch内でマウスをペアリングします。\n\n## AssistiveTouchをオンにする\n\n1. iPhoneで、**設定 › アクセシビリティ › タッチ › AssistiveTouch**を開きます。\n2. **AssistiveTouch**をオンにします。\n\n## マウスを接続する\n\n**USBマウス:** ハブかドックに差し込みます。ペアリングは不要です。\n\n**Bluetoothマウス:**\n\n1. マウスをペアリングモードにします。多くの場合、底面にボタンがあります。\n2. iPhoneで、**設定 › アクセシビリティ › タッチ › AssistiveTouch › デバイス › Bluetoothデバイス**を開きます。\n3. お使いのマウスをタップします。\n\n> マウスは、設定 › BluetoothではなくAssistiveTouchでペアリングしてください。\n\n## おすすめの設定\n\n同じAssistiveTouchの画面で、次のように設定します。\n\n::: cards 2 hand.tap timer circle.circle tortoise\n- **タッチジェスチャを実行:** オフ。オンにすると、ウインドウが動かないことがあります。また、ドラッグでiPhoneのコントロールセンターやSiriが開くことがあります。\n- **滞留コントロール:** オフ。ポインタが勝手にクリックしないようにします。\n- **メニューを常に表示:** オフ。丸いボタンは、マウスの接続中だけ表示されます。\n- **軌跡の速さ:** いちばん遅くします。遅すぎる場合は、少し速くします。\n:::\n\n次に、[入力とキーボード](expanseos://settings/input)の**マウス**で、好みの速さを設定します。ホイールの速さとスクロール方向もここで変えられます。“マウス”のセクションは、マウスの接続中に表示されます。\n\n## 知っておきたいこと\n\n- iPhoneの画面にも、小さいカーソルが表示されます。\n- 丸いAssistiveTouchボタンがある場所では、右クリックが左クリックになります。邪魔にならないように、ボタンは右下隅にドラッグしてください。\n- マウスの接続中はホームバーが非表示になるため、マウスの操作でExpanseOSから出てしまうことはありません。\n\n## Apple Magic Mouse\n\n電池を交換できる初代のMagic Mouseは、移動とクリックはできますが、スクロールできません。新しいモデルはiPhoneに接続できません。ホイール付きのマウスがおすすめです。\n\n::: more\nうまくいかない場合は、[マウスが使えない](expanseos://guide/mouse-not-working)または[ウインドウが動かない](expanseos://guide/windows-wont-move)を参照してください。\n:::\n"
+  },
+  {
+   "id": "connect-a-keyboard",
+   "section": "input",
+   "symbol": "keyboard",
+   "title": "キーボードを接続する",
+   "summary": "Bluetoothキーボードをペアリングするか、USBキーボードを差し込みます。",
+   "tags": [
+    "Bluetoothキーボード",
+    "文字入力",
+    "タイピング",
+    "Windowsキーボード",
+    "言語",
+    "スペルチェック",
+    "音声入力"
+   ],
+   "body": "BluetoothキーボードはiPhoneの“設定”でペアリングし、USBキーボードはハブに差し込みます。入力した内容は、最前面のウインドウに入力されます。\n\n::: columns keyboard cable.connector\n## Bluetoothキーボードをペアリングする\n\n1. キーボードをペアリングモードにします。多くのキーボードでは、ランプが点滅するまでBluetoothキーを押し続けます。\n2. iPhoneで、**設定 › Bluetooth**を開きます。\n3. お使いのキーボードをタップします。\n4. コードの入力を求められたら、キーボードで入力してReturnキーを押します。\n\n## USBキーボードを差し込む\n\nハブかドックのUSBポートに接続します。ペアリングは不要です。\n:::\n\n## MacとWindowsのキーボード\n\nどちらも使えます。Windowsのキーボードでは、Windowsキーが **⌘**、Altが **⌥**、Ctrlが **⌃** です。そのため、コピー（⌘C）はWin+Cです。[キーボードショートカット](expanseos://guide/keyboard-shortcuts)を参照してください。\n\n## 入力中に言語を切り替える\n\niPhoneに複数の言語のキーボードがある場合は、**⌃スペース**（Ctrl+スペース）を押すと次の言語に切り替わります。\n\n## スペルを確認する\n\n1. [入力とキーボード](expanseos://settings/input)を開きます。\n2. **スペル**で、**入力中にスペルチェック**をオンにします。\n3. **スペルの言語**を選ぶか、iPhoneの設定に合わせます。\n\nExpanseOSは修正候補を示すだけで、文字を自動で書き換えることはありません。\n\n## 音声で入力する\n\n**F5**を押すと音声入力が始まり、もう一度押すと止まります。お使いのキーボードでF5に別の機能がある場合は、メニューバーの**ウインドウ › 音声入力を開始**を選択します。\n\n::: more\nキーが反応しない、または違う文字が入力される場合は、[キーが効かない、違う文字が出る](expanseos://guide/keys-missing-or-wrong)を参照してください。\n:::\n"
+  },
+  {
+   "id": "bluetooth-devices",
+   "section": "input",
+   "symbol": "antenna.radiowaves.left.and.right",
+   "title": "Bluetoothデバイスを接続する",
+   "summary": "キーボード、マウス、ゲームコントローラ、ヘッドフォンをペアリングする場所。",
+   "tags": [
+    "ペアリング",
+    "接続",
+    "ヘッドフォン",
+    "イヤホン",
+    "AirPods",
+    "ワイヤレス",
+    "無線",
+    "設定",
+    "ブルートゥース"
+   ],
+   "body": "BluetoothデバイスはiPhoneに接続するため、iPhoneの“設定”でペアリングします。ペアリングすれば、ExpanseOSで使えます。\n\n| デバイス | iPhoneでペアリングする場所 |\n|---|---|\n| キーボード | 設定 › Bluetooth |\n| マウス | 設定 › アクセシビリティ › タッチ › AssistiveTouch › デバイス › Bluetoothデバイス |\n| ゲームコントローラ | 設定 › Bluetooth |\n| ヘッドフォンとスピーカー | 設定 › Bluetooth |\n\n## デバイスをペアリングする\n\n1. デバイスをペアリングモードにします。方法がわからない場合は、デバイスの説明書を確認してください。\n2. iPhoneで、表に示した場所を開きます。\n3. デバイス名が表示されたら、タップします。\n\n> マウスだけは例外です。iPhoneはマウスをアクセシビリティ用のデバイスとして扱うため、AssistiveTouchの中でペアリングします。\n\n“設定”を開くと、iOSはデスクトップの代わりに“設定”をディスプレイに表示します。ExpanseOSをもう一度開くと、デスクトップに戻ります。\n\n## 接続を確認する\n\n[入力とキーボード](expanseos://settings/input)を開きます。**デバイス**に、マウスとキーボードが接続されているかが表示されます。\n\n::: more\n詳しくは、[マウスを接続する](expanseos://guide/connect-a-mouse)、[キーボードを接続する](expanseos://guide/connect-a-keyboard)、[ゲームコントローラを使う](expanseos://guide/game-controllers)を参照してください。\n:::\n"
+  },
+  {
+   "id": "game-controllers",
+   "section": "input",
+   "symbol": "gamecontroller",
+   "title": "ゲームコントローラを使う",
+   "summary": "ブラウザのゲームを本物のコントローラで遊ぶか、iPhoneをコントローラにします。",
+   "tags": [
+    "ゲームパッド",
+    "コントローラー",
+    "Xbox",
+    "PlayStation",
+    "プレステ",
+    "DualShock",
+    "ジョイスティック",
+    "ゲーム",
+    "タッチコントローラ"
+   ],
+   "body": "ブラウザのゲームは、Bluetoothコントローラで遊べます。iPhoneをコントローラとして使うこともできます。\n\n## Bluetoothコントローラを使う\n\n1. コントローラをペアリングモードにします。方法は説明書を確認してください。\n2. iPhoneで**設定 › Bluetooth**を開き、コントローラをタップします。\n3. ExpanseOSをもう一度開き、ゲームのウインドウをクリックして前面に出します。\n\nコントローラは、最前面のウインドウのゲームを操作します。コントローラに対応したWebページのゲームで使えます。デスクトップのポインタは動きません。\n\n## iPhoneをコントローラにする\n\n1. [Web](expanseos://app/com.pocketdesktop.web)でゲームを開きます。\n2. iPhoneで**コントローラ**をタップします。見当たらない場合は、**•••** をタップして、**コントローラとして使用**をタップします。\n3. iPhoneを横向きにします。\n\nボタンを変えるには、iPhoneの上部のバーをタップして、**レイアウト**をタップします。レース、シューティング、格闘、レトロゲーム用のレイアウトがあります。\n\nトラックパッドに戻るには、iPhoneの画面の上部中央にあるボタンを長押しします。\n\n> Amazon Luna、NVIDIA GeForce NOW、Xbox Cloud Gamingでは、**コントローラ**ボタンが自動的に表示されます。ほかのゲームでは、••• メニューを使ってください。\n\niPhoneに**ゲームにフォーカスされていません**と表示される場合は、別のウインドウがゲームの前にあります。**ゲームを前面に移動**をタップします。\n\n::: more\n関連: [クラウドゲームを遊ぶ](expanseos://guide/cloud-gaming)\n:::\n"
+  },
+  {
+   "id": "move-and-arrange-windows",
+   "section": "windows",
+   "symbol": "rectangle.split.2x1",
+   "title": "ウインドウを移動して並べる",
+   "summary": "移動、サイズ変更、並べて表示、しまう、フルスクリーン。",
+   "tags": [
+    "タイル表示",
+    "スナップ",
+    "画面分割",
+    "左右に並べる",
+    "最大化",
+    "全画面",
+    "フルスクリーン",
+    "サイズ変更",
+    "最小化"
+   ],
+   "body": "ウインドウは、タイトルバーをドラッグすると移動できます。どの端もドラッグしてサイズを変更できます。\n\nドラッグしてもウインドウが動かない場合は、[ウインドウが動かない](expanseos://guide/windows-wont-move)を参照してください。\n\n## ウインドウを2つ並べる\n\n::: beside\n1. ウインドウのタイトルバーを、ポインタがディスプレイの左端か右端に着くまでドラッグします。\n2. プレビューが表示されたら、離します。\n3. もう1つのウインドウも、反対側で同じように操作します。\n\n2つの間のハンドルをドラッグすると、両方のサイズを同時に変更できます。\n\n![左右に並べたブラウザのウインドウとメモのウインドウ](welcome-tiling.png)\n:::\n\n## ディスプレイいっぱいに表示する\n\nタイトルバーをダブルクリックするか、拡大ボタンをクリックするか、**⌃F**（Ctrl+F）を押します。もう一度行うと元に戻ります。\n\n## 用意されたレイアウトを使う\n\n1. **–** の横にある拡大ボタンの上にポインタを置きます。\n2. レイアウトをクリックします。左半分、右半分、上半分、下半分、または2つ、3つ、4つのウインドウの整列を選べます。\n\n同じ項目は、**ウインドウ**メニューや、タイトルバーの右クリックメニューにもあります。\n\n## フルスクリーンにする\n\n**⌃⌘F**（Ctrl+Win+F）を押すか、“ウインドウ”メニューから**フルスクリーンにする**を選択します。メニューバーとDockは隠れます。ポインタを上端に移動すると、メニューバーが表示されます。解除するには、もう一度ショートカットを押します。\n\n## しまう、閉じる、整頓する\n\n::: cards 2 minus.square xmark.square square.grid.2x2 rectangle.stack.badge.minus\n- **しまう:** **–** をクリックするか、**⌥H**（Alt+H）を押します。戻すには、Dockのウインドウをクリックします。\n- **閉じる:** **⌘W**（Win+W）を押します。\n- **すべて整頓:** **ウインドウ › ウインドウを整頓**を選択します。\n- **すべて閉じる:** **ウインドウ › すべてのウインドウを閉じる**を選択します。\n:::\n\n## 別のウインドウを探す\n\n- **⌥Tab**（Alt+Tab）でAppを切り替えます。⌥を押し続けながら、目的のAppまでTabを押して、手を離します。\n- **⌥`**（AltとTabの上のキー）で、次のウインドウが前面に出ます。\n- **ウインドウ**メニューに、開いているすべてのウインドウが表示されます。\n"
+  },
+  {
+   "id": "launcher-and-dock",
+   "section": "windows",
+   "symbol": "dock.rectangle",
+   "title": "LauncherとDockを使う",
+   "summary": "Appやファイルを探して開き、お気に入りを手元に置きます。",
+   "tags": [
+    "検索",
+    "Spotlight",
+    "スポットライト",
+    "スタートメニュー",
+    "タスクバー",
+    "ピン留め",
+    "アプリを開く",
+    "終了",
+    "強制終了",
+    "ランチャー"
+   ],
+   "body": "**⌥スペース**（Alt+スペース）を押すと、[Launcher](expanseos://launcher)が開きます。すべてのAppが表示され、デスクトップのほぼすべてを検索できます。よく使うAppは、Dockに入れておきましょう。\n\n## Launcherで探す\n\n::: beside\n1. **⌥スペース**（Alt+スペース）を押すか、DockのLauncherをクリックします。\n2. App、ファイル、フォルダ、連絡先、メモ、予定、リマインダー、設定の名前を入力し始めます。\n3. **↑** と **↓** で結果を選び、Returnキーで開きます。\n\nファイルをフォルダ内で表示するには、代わりに**⌘Return**（Win+Enter）を押します。**Esc**でLauncherを閉じます。\n\n![App、フォルダ、ファイルが表示されたLauncherの検索](welcome-launcher.png)\n\n18*24のような計算式を入力すると、答えが表示されます。Returnキーでコピーできます。\n\nディスプレイを共有している間は、連絡先やメモなどの個人的な結果は表示されません。\n:::\n\nAppはドラッグして順番を変えられます。下部の**Webアプリを追加…**で、WebサイトをAppにできます。[WebサイトをAppにする](expanseos://guide/web-apps)を参照してください。\n\n## AppをDockに入れておく\n\n- LauncherからDockにAppをドラッグするか、\n- Appを開き、Dockのアイコンを右クリックして**Dockに入れておく**を選択します。\n\n外すには、右クリックして**Dockから取り除く**を選択します。Appは削除されません。“ファイル”は常にDockに残ります。\n\n## DockのAppを右クリックする\n\nウインドウへの移動、新規ウインドウ、デスクトップへの追加、終了ができます。**⌥**（Alt）を押し続けると、“終了”が**強制終了**に変わります。固まったAppに使います。\n\n## Dockを変える\n\nDockの空いている部分を右クリックすると、次のことができます。\n\n- 下、左、右に移動する\n- ポインタが端に触れるまで隠す\n- **拡大**をオンにして、ポインタの下のアイコンを大きくする\n\nサイズは[デスクトップとDock](expanseos://settings/desktopDock)で設定します。\n"
+  },
+  {
+   "id": "saved-desktops",
+   "section": "windows",
+   "symbol": "rectangle.on.rectangle",
+   "title": "複数のデスクトップを使う",
+   "summary": "ウインドウのセットを分けて保存し、切り替えます。",
+   "tags": [
+    "操作スペース",
+    "仮想デスクトップ",
+    "ワークスペース",
+    "Mission Control",
+    "ミッションコントロール",
+    "デスクトップ切り替え"
+   ],
+   "body": "デスクトップとは、ExpanseOSが保存するウインドウのセットです。たとえば、仕事用と家庭用を作って切り替えられます。\n\n## 新しいデスクトップを作る\n\n1. **⌃↑**（Ctrl+↑）を押すか、ExpanseOSメニューから**保存済みデスクトップ…**を選択します。\n2. **新規デスクトップ**をクリックします。何もない状態で始まります。\n3. 使いたいAppを開きます。\n\nもう一方のデスクトップは、ウインドウごと保存されます。\n\n## デスクトップを切り替える\n\n- **⌃←** または **⌃→**（Ctrl+← または Ctrl+→）で、前または次に移動します。\n- または、**⌃↑**（Ctrl+↑）を押して、目的のデスクトップをクリックします。**LIVE**は、現在使っているデスクトップを示します。\n\n::: columns pencil trash\n## デスクトップの名前を変更する\n\n1. **⌃↑**（Ctrl+↑）を押します。\n2. デスクトップの名前をクリックし、新しい名前を入力してReturnキーを押します。\n\n## デスクトップを削除する\n\n1. **⌃↑**（Ctrl+↑）を押します。\n2. デスクトップの上にポインタを置き、削除ボタンをクリックします。\n3. **削除**をクリックして確定します。\n\nそのウインドウとタブは失われます。保存したファイルは削除されません。デスクトップが1つだけの場合は、削除できません。\n:::\n\n::: more\n関連: [ウインドウを移動して並べる](expanseos://guide/move-and-arrange-windows)\n:::\n"
+  },
+  {
+   "id": "personalize-your-desktop",
+   "section": "windows",
+   "symbol": "paintbrush",
+   "title": "デスクトップをカスタマイズする",
+   "summary": "背景、色、アイコン、Dockを変更します。",
+   "tags": [
+    "壁紙",
+    "背景",
+    "ダークモード",
+    "ライトモード",
+    "アクセントカラー",
+    "テーマ",
+    "アイコン",
+    "カスタマイズ"
+   ],
+   "body": "見た目の設定の多くは、[ディスプレイと外観](expanseos://settings/display)と[デスクトップとDock](expanseos://settings/desktopDock)の2か所にあります。\n\n::: columns photo circle.lefthalf.filled\n## 背景を変更する\n\n1. デスクトップを右クリックして、**背景を変更…**を選択します。\n2. ピクチャをクリックすると、ディスプレイでプレビューできます。\n3. **適用**をクリックして決定するか、**キャンセル**をクリックして元に戻します。\n\n自分の写真を使うには、**“写真”から追加…**または**“ファイル”から追加…**をクリックします。“写真”はiPhoneで開くので、そこで写真を選びます。**全体表示**と**フィット**で、表示のしかたを決めます。\n\n## ダークかライトかを選ぶ\n\n1. [ディスプレイと外観](expanseos://settings/display)を開きます。\n2. **モード**の横で、**ダーク**、**ライト**、**自動**を選びます。“自動”はiPhoneに合わせます。\n3. ボタンや選択部分に使う**アクセント**カラーを選びます。\n\n背景には、“デスクトップとDock”に専用の**外観**設定があります。ウインドウはライトのまま、暗いピクチャを使うこともできます。\n:::\n\n## デスクトップのアイコンを整える\n\nデスクトップを右クリックすると、次のことができます。\n\n- **クリーンアップ**でアイコンを整頓する\n- 名前順や種類順に並べる\n- **グリッドに合わせる**をオン/オフにする\n- **デスクトップのショートカットを非表示**で隠す\n\nアイコンの大きさ、ラベルの大きさ、間隔は、[デスクトップとDock](expanseos://settings/desktopDock)で設定します。\n\n## デスクトップに項目を追加する\n\nDockやLauncherのApp、または“ファイル”内のファイルを右クリックして、**デスクトップに追加**を選択します。外すには、右クリックして**デスクトップから取り除く**を選択します。Appやファイル自体は削除されません。\n\n::: more\n関連: [LauncherとDockを使う](expanseos://guide/launcher-and-dock)、[解像度とサイズを変更する](expanseos://guide/resolution-and-size)\n:::\n"
+  },
+  {
+   "id": "built-in-apps",
+   "section": "apps",
+   "symbol": "square.grid.2x2",
+   "title": "ExpanseOSに付属するApp",
+   "summary": "内蔵されている各Appでできること。",
+   "tags": [
+    "アプリ",
+    "計算機",
+    "時計",
+    "キャプチャ",
+    "スクリーンショット",
+    "ビューア",
+    "PDF",
+    "書類",
+    "スプレッドシート",
+    "プレゼンテーション",
+    "メディアプレーヤ",
+    "システム設定"
+   ],
+   "body": "次のAppは、何もインストールせずに使えます。[Launcher](expanseos://launcher)（**⌥スペース**、Alt+スペース）から開きます。\n\n## Webとファイル\n\n::: cards\n- **[Web](expanseos://app/com.pocketdesktop.web):** タブ、ブックマーク、パスワード、機能拡張が使えるデスクトップブラウザです。[Webを見る](expanseos://guide/browse-the-web)を参照してください。\n- **[ファイル](expanseos://app/com.pocketdesktop.files):** 書類、ダウンロード、クラウドのフォルダ。[ファイルを操作する](expanseos://guide/files)を参照してください。\n:::\n\n## 書類\n\n::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf\n- **[メモ](expanseos://app/com.pocketdesktop.text):** ディスプレイでもiPhoneでもメモを書けます。[メモを書く](expanseos://guide/notes)を参照してください。\n- **書類:** WordとPagesの書類を読み、テキストとRTFのファイルを編集します。\n- **スプレッドシート:** ExcelのブックとCSVファイルを読みます。\n- **プレゼンテーション:** PowerPointとKeynoteのファイルを表示して発表します。[Office書類を開いて編集する](expanseos://guide/office-documents)を参照してください。\n- **[ビューア](expanseos://app/com.pocketdesktop.pdf):** PDFと画像を開きます。マークアップ、PDFフォームへの入力、画像の切り取り、回転、サイズ変更ができます。\n:::\n\n## 毎日の予定と道具\n\n::: cards\n- **[カレンダー](expanseos://app/com.pocketdesktop.calendar):** iPhoneに登録済みのカレンダー。\n- **[リマインダー](expanseos://app/com.pocketdesktop.reminders):** iPhoneに登録済みのリマインダーリスト。\n- **[連絡先](expanseos://app/com.pocketdesktop.contacts):** iPhoneに登録済みの連絡先。[カレンダー、リマインダー、連絡先](expanseos://guide/calendar-reminders-contacts)を参照してください。\n- **[時計](expanseos://app/com.pocketdesktop.clock):** 世界時計、ストップウォッチ、タイマー。\n- **[計算機](expanseos://app/com.pocketdesktop.calculator):** 基本と関数の計算、単位変換、履歴。簡単な計算はLauncherに入力しても行えます。\n:::\n\n## 写真、ビデオ、録画\n\n::: cards\n- **[写真](expanseos://app/com.pocketdesktop.photos):** iPhoneの写真とビデオを見ます。\n- **[メディアプレーヤ](expanseos://app/com.pocketdesktop.media):** ビデオとオーディオのファイルを再生します。[写真、ビデオ、音楽](expanseos://guide/photos-and-media)を参照してください。\n- **[キャプチャ](expanseos://app/com.pocketdesktop.capture):** スクリーンショットを撮り、デスクトップ、カメラ、マイクを録画・録音します。デスクトップ全体は**⌃⇧⌘3**（Ctrl+Shift+Win+3）、範囲指定は**⌃⇧⌘4**（Ctrl+Shift+Win+4）です。\n:::\n\n## ツール\n\n::: cards\n- **[タスクマネージャ](expanseos://app/com.pocketdesktop.taskmanager):** iPhoneの電力を使っているものを確認します。[タスクマネージャで電力の使用状況を調べる](expanseos://guide/task-manager)を参照してください。\n- **[ターミナル](expanseos://app/com.pocketdesktop.terminal):** 自分のコンピュータに接続して、コマンドを入力します。[ターミナルでコンピュータに接続する](expanseos://guide/terminal)を参照してください。\n- **[システム設定](expanseos://app/com.pocketdesktop.system):** ディスプレイ、入力、サウンド、バックアップなど、ExpanseOSの設定。\n:::\n\n::: more\nほかに必要なものがありますか？ 多くのサービスは[Webアプリ](expanseos://guide/web-apps)として使えます。\n:::\n"
+  },
+  {
+   "id": "files",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.files",
+   "title": "ファイルを操作する",
+   "summary": "“ファイル”で書類を探し、プレビュー、移動、削除します。",
+   "tags": [
+    "ファイル",
+    "フォルダ",
+    "ゴミ箱",
+    "削除",
+    "名前変更",
+    "検索",
+    "クイックルック",
+    "プレビュー",
+    "ダウンロード",
+    "コピー",
+    "ペースト",
+    "貼り付け",
+    "取り消し"
+   ],
+   "app": "com.pocketdesktop.files",
+   "body": "書類は、iCloud DriveまたはiPhoneの**ExpanseOSフォルダ**にあります。[ファイル](expanseos://app/com.pocketdesktop.files)で表示できます。フォルダの保存場所を変えるには、[ストレージ設定](expanseos://settings/storage)を開きます。\n\n![サイドバーに“場所”セクションと+ボタンがある“ファイル”ウインドウ](welcome-files.png)\n\n## ファイルを開く、プレビューする\n\n::: cards 3 arrow.up.forward.app eye iphone\n- **開く:** ダブルクリックします。\n- **プレビュー:** ファイルを選択して**スペース**を押します。**←** と **→** でファイルを順に表示し、もう一度**スペース**で閉じます。\n- **iPhoneの画面で開く:** 右クリックして**iPhoneで開く**を選択します。\n:::\n\n## ファイルを整理する\n\n::: cards 2 folder.badge.plus pencil doc.on.doc plus.square.on.square rectangle.grid.2x2\n- **新規フォルダ:** **整理 › 新規フォルダ**を選択します（**⇧⌘N**、Shift+Win+N）。\n- **名前を変更:** ファイルを選択して**Return**キーを押します。\n- **コピーと移動:** **⌘C**、**⌘X**、**⌘V**（Win+C、Win+X、Win+V）を使います。右クリックして**移動先…**や**コピー先…**を選ぶこともできます。\n- **複製:** **⌘D**（Win+D）を押します。\n- **表示を変える:** **表示**メニューで、アイコン、リスト、カラムを選びます。並べ替えもできます。\n:::\n\n## 検索する\n\n検索フィールドに入力します。開いているフォルダと**すべてのファイル**のどちらを検索するかを選べます。検索対象はファイルとフォルダの名前で、ファイル内の文章は対象外です。\n\n## ファイルを削除する、元に戻す\n\n1. ファイルを右クリックして**ゴミ箱に入れる**を選択します（**⌘⌫**、Win+Backspace）。\n2. すぐに取り消すには、**⌘Z**（Win+Z）を押します。\n3. 後で戻すには、サイドバーの**ゴミ箱**を開き、ファイルを右クリックして**戻す**を選択します。\n\n**ゴミ箱を空にする…**を選ぶと、ゴミ箱の中のすべてが完全に削除されます。\n\n::: more\nDropboxなどのサービスを追加するには、[iCloud DriveやDropboxなどのクラウドストレージを使う](expanseos://guide/cloud-storage)を参照してください。\n:::\n"
+  },
+  {
+   "id": "cloud-storage",
+   "section": "apps",
+   "symbol": "icloud",
+   "title": "iCloud DriveやDropboxなどのクラウドストレージを使う",
+   "summary": "クラウドのフォルダを“ファイル”に追加するか、Webでサービスを開きます。",
+   "tags": [
+    "iCloud Drive",
+    "アイクラウド",
+    "Dropbox",
+    "ドロップボックス",
+    "Google Drive",
+    "グーグルドライブ",
+    "OneDrive",
+    "クラウド",
+    "場所を追加",
+    "同期",
+    "場所"
+   ],
+   "app": "com.pocketdesktop.files",
+   "body": "iCloud DriveやDropboxのフォルダを“ファイル”に追加すると、サイドバーに表示されます。Google DriveとOneDriveは、ブラウザで使ってください。\n\n## “ファイル”にフォルダを追加する\n\nそのサービスのAppがiPhoneにインストールされている必要があります。\n\n1. ディスプレイで[ファイル](expanseos://app/com.pocketdesktop.files)を開きます。\n2. サイドバーの**場所**の横の**+**をクリックするか、**ファイル › 場所を追加…**を選択します。\n3. iPhoneの画面にフォルダの選択画面が表示されます。そこでフォルダを選びます。\n\n追加したフォルダは**場所**に表示されます。サイドバーから外すには、右クリックして**場所を削除…**を選択します。\n\n場所に**再接続**と表示される場合は、アクセスが切れています。右クリックして**再接続…**を選択します。\n\n## クラウドにあるファイル\n\n開く前に、ファイルのダウンロードが必要な場合があります。ダウンロード中は“ファイル”に表示されます。先にダウンロードするには、右クリックして**ダウンロード**を選択します。\n\n## Google DriveとOneDrive\n\nこれらは“ファイル”に追加できません。これらのiPhone用Appが、ほかのAppにフォルダを開くことを許可していないためです。代わりに[Web](expanseos://app/com.pocketdesktop.web)で使ってください。\n\n- drive.google.comまたはonedrive.comを開いて、サインインします。\n- または、Launcher下部の**Webアプリを追加…**から**Google Drive**か**OneDrive**を追加すると、専用のウインドウで開けます。\n\n## 自分のファイルをiCloudに置く\n\nExpanseOSフォルダはiCloud Driveに置けるので、ほかのデバイスでも書類を使えます。[ストレージ設定](expanseos://settings/storage)で選択します。\n\n::: more\nDropboxのファイルが見つからない場合は、[Dropboxのファイルが表示されない、開けない](expanseos://guide/dropbox-files-missing)を参照してください。\n:::\n"
+  },
+  {
+   "id": "notes",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.text",
+   "title": "メモを書く",
+   "summary": "ディスプレイでもiPhoneでも書けて、ほかのデバイスでもメモを読めます。",
+   "tags": [
+    "メモ",
+    "ノート",
+    "Appleのメモ",
+    "文章",
+    "チェックリスト",
+    "ピン",
+    "フォルダ",
+    "自動保存",
+    "iCloud",
+    "テキスト"
+   ],
+   "app": "com.pocketdesktop.text",
+   "body": "[メモ](expanseos://app/com.pocketdesktop.text)を開き、**⌘N**（Win+N）を押して入力します。メモは自動的に保存されます。\n\n## メモの書式を設定する\n\nテキストを選択して、**フォーマット**メニューかショートカットを使います。\n\n- **太字**、*斜体*、下線: **⌘B**、**⌘I**、**⌘U**（Win+B、Win+I、Win+U）\n- 見出し: **⌘1**、**⌘2**、**⌘3**。本文に戻すには **⌘0**\n- チェックリスト: **⇧⌘L**（Shift+Win+L）\n- リンク: **⌘K**（Win+K）\n\n写真やファイルを追加するには、**画像/添付ファイルを挿入…**を選択します。\n\n## メモを整理する\n\nメモを右クリックすると、一番上にピンで固定したり、名前を変更、複製、削除したりできます。フォルダはサイドバーにあります。\n\n削除したメモは、取り除くまでゴミ箱に残ります。復元するには、メモのゴミ箱を開きます。\n\n::: columns iphone laptopcomputer\n## iPhoneでメモを使う\n\n- **ディスプレイなし:** iPhoneでExpanseOSを開くと、同じメモを読み書きできます。\n- **ディスプレイの接続中:** **iPhoneで編集**を選ぶと、iPhoneの画面でメモの続きを書けます。\n\n## Macでメモを使う\n\nExpanseOSフォルダをiCloud Driveに置きます（[ストレージ設定](expanseos://settings/storage)）。メモはiCloud Driveの**ExpanseOS › Notes**にある通常のテキストファイルになります。どのテキストエディタでも開けます。\n:::\n\n## Appleのメモ\n\niOSでは、ほかのAppがiPhoneのメモを読み取ることはできないため、ここには表示されません。使うには、Webで[icloud.com/notes](https://www.icloud.com/notes)を開き、Apple Accountでサインインします。そこで行った変更はiPhoneに同期されます。\n"
+  },
+  {
+   "id": "office-documents",
+   "section": "apps",
+   "symbol": "doc.text",
+   "title": "Office書類を開いて編集する",
+   "summary": "Word、Excel、PowerPointのファイルを読み、オンラインで編集します。",
+   "tags": [
+    "Word",
+    "ワード",
+    "Excel",
+    "エクセル",
+    "PowerPoint",
+    "パワポ",
+    "Office",
+    "docx",
+    "xlsx",
+    "pptx",
+    "Pages",
+    "CSV",
+    "Google ドキュメント",
+    "Google スプレッドシート",
+    "Google スライド",
+    "Microsoft 365",
+    "編集"
+   ],
+   "app": "com.pocketdesktop.office",
+   "body": "“ファイル”で書類をダブルクリックすると読めます。Word、Excel、PowerPointのファイルを変更するには、ウインドウ上部の**編集に使用…**をクリックします。\n\n## 開くApp\n\n| App | 開けるファイル |\n|---|---|\n| 書類 | Word、Pages、RTF、テキストのファイル |\n| スプレッドシート | ExcelとCSVのファイル |\n| プレゼンテーション | PowerPointとKeynoteのファイル |\n\nRTFとテキストのファイルは、そのまま編集できます。そのほかは読み取り専用で開きます。\n\n## Word、Excel、PowerPointのファイルを編集する\n\nExpanseOSは、ファイルのコピーをMicrosoft 365またはGoogleのアカウントに送り、オンラインエディタで開いて、変更内容を元のファイルに戻します。\n\n1. ファイルを開き、**編集に使用…**をクリックします。\n2. 初回は**Microsoft 365**か**Google**を選び、サインインします。サインインの最初の手順はiPhoneの画面で行います。\n3. 開いたウインドウで書類を編集します。\n4. バーの**同期**をクリックして変更を戻します。終わったら**同期して閉じる**をクリックします。\n\n以前のバージョンのバックアップは保存されます。2回目以降、ボタンには**Wordで編集**のようにエディタ名が表示されます。\n\n別のエディタやアカウントを使うには、書類、スプレッドシート、プレゼンテーションのいずれかで**設定**（**⌘,**、Win+,）を開きます。\n\n## 知っておきたいこと\n\n- この機能は、.docx、.xlsx、.pptxのファイルで使えます。Pages、Keynote、古い形式の.doc、.xls、.pptにはオンラインエディタがありません。\n- Googleスライドは、プレゼンテーションからビデオとサウンドを削除します。事前にExpanseOSがお知らせします。残すには、PowerPointを使ってください。\n- CSVファイルをテキストとして編集するには、“ファイル”で右クリックして**このアプリケーションで開く**から**書類**を選びます。\n\n::: more\n発表する場合は、[スライドを発表する](expanseos://guide/present-slides)を参照してください。\n:::\n"
+  },
+  {
+   "id": "present-slides",
+   "section": "apps",
+   "symbol": "play.rectangle",
+   "title": "スライドを発表する",
+   "summary": "PowerPoint、Keynote、PDFのスライドをディスプレイに映し、ノートはiPhoneで確認します。",
+   "tags": [
+    "発表",
+    "プレゼン",
+    "プレゼンテーション",
+    "スライドショー",
+    "PowerPoint",
+    "パワポ",
+    "Keynote",
+    "PDF",
+    "発表者ノート",
+    "発表者",
+    "クリッカー",
+    "プロジェクター"
+   ],
+   "app": "com.pocketdesktop.office",
+   "body": "スライドはディスプレイいっぱいに表示され、iPhoneの画面にはノートと次のスライドが表示されます。\n\n1. [ファイル](expanseos://app/com.pocketdesktop.files)でPowerPointかKeynoteのファイルを開きます。“プレゼンテーション”で開きます。\n2. **表示 › 最初からプレゼンテーション**を選択します（**⇧⌘Return**、Shift+Win+Enter）。表示中のスライドから始めるには、**⌥⌘Return**（Alt+Win+Enter）を押します。\n3. 終了するには、**Esc**を押すか、iPhoneで終了します。\n\nPDFも同じように発表できます。ビューアで開き、**最初からプレゼンテーション**を選択します。PDFには発表者ノートはありません。\n\n## スライドショーを操作する\n\n| 目的 | iPhoneの画面 | キーボード |\n|---|---|---|\n| 次のスライド | 左にスワイプ | **→** または **スペース** |\n| 前のスライド | 右にスワイプ | **←** |\n| 画面を黒くする | **ブラック**をタップ | **B** |\n| 指定のスライドに移動 | | 番号を入力して**Return** |\n\niPhoneにはタイマーも表示されます。ノートの文字は、2つの文字サイズボタンで大きくしたり小さくしたりできます。\n\nスライド上の何かを指し示すには、iPhoneのポインタボタンをタップします。発表者用の表示に戻るまで、iPhoneはトラックパッドになります。\n\n## 知っておきたいこと\n\n- 発表中は、通知の内容が隠されます。[通知](expanseos://settings/notifications)で変更できます。\n- Keynoteのファイルでは、順番に現れる表やグラフは、全体がまとめて表示されます。\n- パスワード付きのKeynoteファイルは開けません。先にKeynoteでパスワードを解除してください。\n\n::: more\nプレゼンテーションを変更するには、[Office書類を開いて編集する](expanseos://guide/office-documents)を参照してください。\n:::\n"
+  },
+  {
+   "id": "calendar-reminders-contacts",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calendar",
+   "title": "カレンダー、リマインダー、連絡先",
+   "summary": "iPhoneにあるデータを表示して、変更します。",
+   "tags": [
+    "カレンダー",
+    "リマインダー",
+    "連絡先",
+    "予定",
+    "スケジュール",
+    "ToDo",
+    "やることリスト",
+    "アドレス帳",
+    "Googleカレンダー",
+    "Exchange",
+    "アクセス許可",
+    "招待"
+   ],
+   "body": "この3つのAppは、iPhoneにすでにあるデータを表示します。ここで変更すると、iPhone側も変わります。\n\n各Appを初めて開くときは、**続ける**をクリックして、iPhoneの画面でアクセスを許可します。\n\n## カレンダー\n\n[カレンダー](expanseos://app/com.pocketdesktop.calendar)を開くと、iCloud、Google、Exchangeなどのカレンダーが表示されます。\n\n::: cards 2 calendar.badge.plus arrow.up.and.down.and.arrow.left.and.right calendar 1.square\n- **予定を追加:** 時刻をダブルクリックするか、**⌘N**（Win+N）を押します。\n- **予定を移動:** ドラッグします。\n- **表示を変える:** **⌘1**から**⌘4**（Win+1からWin+4）を押します。\n- **今日に移動:** **⌘T**（Win+T）を押します。\n:::\n\n招待はiPhoneで行います。ExpanseOSが先に予定を保存してから、iPhoneで相手を追加します。\n\n## リマインダー\n\n[リマインダー](expanseos://app/com.pocketdesktop.reminders)を開くと、リストが表示されます。\n\n- **リマインダーを追加:** **⌘N**（Win+N）を押します。\n- **日付、繰り返し、優先順位を追加:** リマインダーを選択して、**⌘I**（Win+I）で詳細を開きます。\n- **リマインダーを完了:** **⌘Return**（Win+Enter）を押します。\n\n## 連絡先\n\n[連絡先](expanseos://app/com.pocketdesktop.contacts)を開くと、連絡先の検索、追加、編集、削除、リストでの分類ができます。\n\n通話とメッセージはiPhoneで続けます。**発信**か**メッセージ**をクリックして、iPhoneの画面で操作します。\n\n連絡先を削除すると、iPhoneや同じアカウントを使うほかのデバイスからも削除されます。元に戻すことはできません。\n\n## Appに何も表示されない場合\n\nアクセスがオフになっている可能性があります。iPhoneで**設定 › ExpanseOS**を開き、カレンダー、リマインダー、連絡先へのフルアクセスを許可します。\n"
+  },
+  {
+   "id": "photos-and-media",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.photos",
+   "title": "写真、ビデオ、音楽",
+   "summary": "iPhoneの写真を見たり、ビデオやオーディオのファイルを再生したりします。",
+   "tags": [
+    "写真",
+    "画像",
+    "スライドショー",
+    "ビデオ",
+    "動画",
+    "音楽",
+    "メディアプレーヤ",
+    "MP4",
+    "MP3",
+    "字幕",
+    "Live Photos",
+    "アルバム"
+   ],
+   "body": "## 写真を見る\n\n1. [写真](expanseos://app/com.pocketdesktop.photos)を開き、**続ける**をクリックします。\n2. iPhoneの画面で、すべての写真を共有するか、一部だけにするかを選びます。\n3. 写真をダブルクリックすると大きく表示されます。**←** と **→** で次の写真に移動します。\n\n写真はコピーもアップロードもされません。新しく撮った写真は自動的に表示されます。\n\n::: cards 3 play.rectangle.on.rectangle info.circle photo.on.rectangle\n- **スライドショー:** **⌥⌘S**（Alt+Win+S）を押します。\n- **写真の詳細:** **⌘I**（Win+I）を押します。\n- **サムネールを拡大/縮小:** **⌘+** または **⌘-**（Win+プラスまたはWin+マイナス）を押します。\n:::\n\n“写真”はライブラリを表示するだけです。写真の編集や削除には、iPhoneの写真Appを使ってください。ここで写真のコピーを操作するには、写真を開いて、**ファイル**メニューの**ビューアで開く**を選択します。\n\n一部の写真だけを共有している場合は、**選択項目を管理…**で追加できます。アルバムは、すべての写真を共有すると表示されます。\n\n## ビデオやオーディオのファイルを再生する\n\n[ファイル](expanseos://app/com.pocketdesktop.files)でファイルをダブルクリックします。[メディアプレーヤ](expanseos://app/com.pocketdesktop.media)で開きます。MP4、MOV、M4V、MP3、M4A、WAV、AIFFを再生できます。\n\n::: cards 2 playpause arrow.up.left.and.arrow.down.right gauge.with.dots.needle.67percent captions.bubble\n- **再生/一時停止:** **スペース**を押します。\n- **フルスクリーン:** **⌃⌘F**（Ctrl+Win+F）を押します。\n- **速度を上げる/下げる:** **⌘]** または **⌘[**（Win+] または Win+[）を押します。\n- **字幕と言語:** ファイルに含まれていれば、**再生**メニューで選べます。\n:::\n\nストリーミングサービスは、[Web](expanseos://app/com.pocketdesktop.web)か[Webアプリ](expanseos://guide/web-apps)で利用してください。再生できない場合は、[ビデオと音声の問題](expanseos://guide/video-and-sound)を参照してください。\n"
+  },
+  {
+   "id": "terminal",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.terminal",
+   "title": "ターミナルでコンピュータに接続する",
+   "summary": "自分のMac、PC、Linuxコンピュータにサインインして、コマンドを入力します。",
+   "tags": [
+    "ターミナル",
+    "SSH",
+    "コマンドライン",
+    "リモートログイン",
+    "tmux",
+    "Tailscale",
+    "Claude Code",
+    "Codex",
+    "Raspberry Pi",
+    "ラズパイ",
+    "サーバ",
+    "鍵"
+   ],
+   "app": "com.pocketdesktop.terminal",
+   "body": "“ターミナル”は、SSHで自分のコンピュータに接続します。SSHは、離れた場所からサインインしてコマンドを入力する標準的な方法です。コマンドはiPhoneではなく、そのコンピュータで実行されます。\n\n## コンピュータを準備する\n\nMacの場合:\n\n1. Macで、**システム設定 › 一般 › 共有**を開きます。\n2. **リモートログイン**をオンにします。\n3. 表示されるユーザ名とアドレスをメモします。\n\nLinuxやWindowsの場合は、[ターミナル](expanseos://app/com.pocketdesktop.terminal)を開き、**接続先**メニューで設定ガイドを選びます。\n\n## 接続する\n\n1. “ターミナル”で**コンピュータを追加…**をクリックします（**⌘N**、Win+N）。\n2. アドレスと、そのコンピュータのユーザ名を入力します。\n3. 接続して、そのコンピュータのパスワードでサインインします。\n\nコンピュータはスリープしておらず、iPhoneと同じネットワークにある必要があります。別の場所から接続する手順は、**接続先 › 外出先から接続**を選択してください。\n\n## パスワードなしでサインインする\n\n代わりに鍵を使います。“ターミナル”の設定を開き、**鍵**を選んで作成してから、**コンピュータに追加…**を選択します。秘密鍵はiPhoneに残ります。\n\n## プログラムを実行し続ける\n\niPhoneはロックすると接続を閉じます。コンピュータ上でプログラムを実行し続けるには、**コンピュータ上にセッションを保持**をオンにします。これには、コンピュータ側にtmuxという無料のプログラムが必要です。ない場合は、接続中にそのコンピュータの **⋯** メニューで**tmuxをインストール…**を選択します。\n\n## iPhoneで“ターミナル”を使う\n\nディスプレイを接続していないときは、iPhoneでExpanseOSを開くと、iPhoneの画面でセッションを開けます。コンピュータは、先にディスプレイ上で追加しておいてください。\n\n::: more\nコンピュータのデスクトップ全体を表示して操作するには、[ほかのコンピュータを操作する](expanseos://guide/remote-desktop)を参照してください。\n:::\n"
+  },
+  {
+   "id": "task-manager",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.taskmanager",
+   "title": "タスクマネージャで電力の使用状況を調べる",
+   "summary": "エネルギーをもっとも使うウインドウを見つけて、再読み込みするか閉じます。",
+   "tags": [
+    "タスクマネージャ",
+    "バッテリー",
+    "発熱",
+    "熱い",
+    "遅い",
+    "重い",
+    "エネルギー",
+    "強制終了",
+    "固まる",
+    "フリーズ",
+    "ネットワーク",
+    "速度"
+   ],
+   "app": "com.pocketdesktop.taskmanager",
+   "body": "iPhoneが熱い、またはバッテリーの減りが速い場合は、[タスクマネージャ](expanseos://app/com.pocketdesktop.taskmanager)で負荷の高いウインドウを探し、閉じるか再読み込みします。\n\n1. “タスクマネージャ”を開きます。\n2. **表示 › エネルギー消費量順に並べ替え**を選択します。負荷の高いウインドウが上に表示されます。\n3. ウインドウを右クリックして**再読み込み**を選択します。重いWebページは、これで直ることがよくあります。\n4. まだ重い場合は、もう一度右クリックして**ウインドウを閉じる**を選択します。反応しないときは**強制終了…**を選択します。\n\n## 数値の意味\n\n- **熱、バッテリー、iPhoneのプロセッサ**は正確な値です。\n- 各ウインドウの**エネルギー消費量**は推定値です。iOSがページごとの正確な消費量を公開していないためです。\n- **ダウンロードとアップロード**は、ExpanseOSだけでなく、iPhone全体のネットワーク速度です。\n- **スリープ中**は、メモリ節約のためにWebページが休止していることを示します。ウインドウを開くと再開します。\n\n## Appが固まった場合\n\nこの場合、“タスクマネージャ”は必要ありません。**⌥⌘Esc**（Alt+Win+Esc）を押し、Appを選んで強制終了します。\n\n::: more\n節電の方法は、[バッテリー、充電、発熱](expanseos://guide/battery-charging-and-heat)を参照してください。\n:::\n"
+  },
+  {
+   "id": "browse-the-web",
+   "section": "web",
+   "symbol": "com.pocketdesktop.web",
+   "title": "Webを見る",
+   "summary": "Webのタブ、ブックマーク、ダウンロード、シークレットウインドウ。",
+   "tags": [
+    "ブラウザ",
+    "Web",
+    "ウェブ",
+    "タブ",
+    "ブックマーク",
+    "お気に入り",
+    "履歴",
+    "シークレット",
+    "プライベート",
+    "ダウンロード",
+    "ズーム",
+    "検索エンジン",
+    "Safari",
+    "Chrome",
+    "読み込み"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "[Web](expanseos://app/com.pocketdesktop.web)は、本格的なデスクトップブラウザです。上部のフィールドにアドレスか検索語句を入力して、**Return**キーを押します。\n\n## タブとウインドウ\n\n- **新規タブ:** **⌘T**（Win+T）。**閉じる:** **⌘W**（Win+W）、またはタブを中クリック。\n- **最後に閉じたタブをもう一度開く:** **⇧⌘T**（Shift+Win+T）。\n- **次のタブ:** **⌃Tab**（Ctrl+Tab）。\n- **タブを別のウインドウにする:** タブバーの外にドラッグします。別のウインドウにドラッグすると統合されます。\n- **シークレット（プライベート）ウインドウ:** **⇧⌘N**（Shift+Win+N）。閉じると、履歴とCookieは残りません。追加したブックマークとダウンロードしたファイルは保存されます。\n\n## ページ上の操作\n\n::: cards 3 text.magnifyingglass plus.magnifyingglass arrow.clockwise\n- **単語を検索:** **⌘F**（Win+F）。\n- **ズーム:** **⌘+** と **⌘-**（Win+プラスとWin+マイナス）。**⌘0**（Win+0）で標準サイズに戻ります。\n- **再読み込み:** **⌘R**（Win+R）。\n:::\n\n## ブックマーク\n\n**⌘D**（Win+D）でページをブックマークに追加します。**⇧⌘L**（Shift+Win+L）で、サイドバーにブックマークを表示します。\n\n別のブラウザからブックマークを移すには:\n\n1. そのブラウザで.htmlファイルとして書き出し、iCloud Driveに保存します。iPhoneのSafariでは、**設定 › App › Safari › 書き出す**で“ファイル”に保存します。\n2. Webで**ブックマーク › ブックマークを読み込む…**を選択し、ファイルを選びます。\n\n## ダウンロード\n\nダウンロードしたファイルは、“ファイル”の**ダウンロード**に保存されます。**⇧⌘J**（Shift+Win+J）でそのフォルダを開きます。\n\n## 設定\n\n**⌘,**（Win+,）を押すと、検索エンジン、新規タブで開くもの、ポップアップをブロックするかを設定できます。履歴とCookieを削除するには、**履歴 › 閲覧データを消去…**を選択します。\n\n::: more\n次へ: [Webアプリ](expanseos://guide/web-apps)、[パスワード](expanseos://guide/passwords)、[機能拡張](expanseos://guide/extensions)\n:::\n"
+  },
+  {
+   "id": "web-apps",
+   "section": "web",
+   "symbol": "macwindow.badge.plus",
+   "title": "WebサイトをAppにする",
+   "summary": "サイトに専用のウインドウ、アイコン、Dockの場所を与えます。",
+   "tags": [
+    "Webアプリ",
+    "ウェブアプリ",
+    "インストール",
+    "Gmail",
+    "Spotify",
+    "ChatGPT",
+    "WhatsApp",
+    "Outlook",
+    "アイコン",
+    "実行を続ける",
+    "アンインストール"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "Webアプリは、専用のウインドウで開き、LauncherとDockに専用のアイコンを持つWebサイトです。\n\n## 一覧から追加する\n\n::: beside\n1. [Launcher](expanseos://launcher)を開きます（**⌥スペース**、Alt+スペース）。\n2. 下部の**Webアプリを追加…**をクリックします。\n3. サイトを探して、**追加**をクリックします。\n\n![Webアプリのウインドウ: ChatGPTやGoogle Docsなどのおすすめのサイト、自分のサイトを追加する場所、カテゴリ別の完全なリスト](welcome-web-apps.png)\n\n一覧にないサイトは、**独自に追加**にアドレスを入力します。\n:::\n\n## 表示中のサイトを追加する\n\n[Web](expanseos://app/com.pocketdesktop.web)で、**ブックマーク ›（サイト名）をインストール**を選択します（**⇧⌘A**、Shift+Win+A）。Dockとデスクトップにも同時に追加できます。\n\n## 実行を続ける\n\nExpanseOSメニューの隣にある、Webアプリ自身のメニューで**閉じても実行を続ける**をオンにします。ウインドウを閉じても、音楽は再生され続け、通知も届き続けます。\n\n## 変更、削除する\n\nWebアプリのアイコンを右クリックすると、次のことができます。\n\n- **名前を変更…**または**アイコンを変更…**を選ぶ\n- 名前の付いた**アンインストール**で削除する\n\nWebアプリはあくまでWebサイトなので、インターネット接続が必要です。iPhoneで使っているAppが見つからない場合は、[iPhoneのAppはディスプレイで使える？](expanseos://guide/iphone-apps-on-the-monitor)を参照してください。\n"
+  },
+  {
+   "id": "passwords",
+   "section": "web",
+   "symbol": "key",
+   "title": "パスワードを使う",
+   "summary": "Appleの“パスワード”Appから読み込んで、Webサイトで入力します。",
+   "tags": [
+    "パスワード",
+    "ログイン",
+    "サインイン",
+    "Appleパスワード",
+    "iCloudキーチェーン",
+    "読み込み",
+    "インポート",
+    "1Password",
+    "Bitwarden",
+    "パスワードマネージャ",
+    "パスキー",
+    "自動入力"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "ExpanseOSは、独自の保存済みパスワードを持っています。Appleの“パスワード”Appから一度コピーできます。\n\n## パスワードを持ってくる\n\n1. iPhoneで**パスワード**Appを開きます。\n2. 上部の3点メニューをタップして、**データを別のアプリに書き出す**を選択します。\n3. 書き出すパスワードを選んで、**続ける**をタップします。\n4. **ExpanseOS**を選んで確認します。\n\nこの手順は、Webの**設定 › パスワード › “パスワード”から読み込む**でも確認できます。\n\nこれはコピーです。同期はされないため、片方でパスワードを変更しても、もう片方は変わりません。更新するには、もう一度読み込みます。パスキーは移せません。\n\n## Webサイトにサインインする\n\nユーザ名かパスワードのフィールドをクリックして、一覧からログイン情報を選びます。新しいパスワードでサインインすると、**パスワードを保存しますか？**と表示されます。\n\nサイトのすべてのログイン情報を見るには、アドレスバーの鍵をクリックします。\n\n## パスワードを表示、変更、削除する\n\n1. [Web](expanseos://app/com.pocketdesktop.web)で**⌘,**（Win+,）を押して、**パスワード**を選択します。\n2. ログイン情報を探します。ボタンで、パスワードの表示やコピー、編集、削除ができます。\n\n## 本人確認のタイミングを選ぶ\n\n**保存済みパスワードを入力**で、**ロック解除ごとに1回確認**、**毎回確認**、**確認しない**のいずれかを選びます。[パスコードとセキュリティ](expanseos://settings/security)でデスクトップのパスコードを設定している場合は、それが使われます。\n\n## ほかのパスワードマネージャを使う\n\nBitwarden、Proton Pass、NordPassは[機能拡張](expanseos://guide/extensions)として使えます。同じ設定の**パスワードマネージャ**で、パスワードを入力するものを選びます。一度に使えるのは1つです。\n\nパスワードは、ExpanseOSのバックアップには含まれません。\n"
+  },
+  {
+   "id": "extensions",
+   "section": "web",
+   "symbol": "puzzlepiece.extension",
+   "title": "ブラウザの機能拡張を追加する",
+   "summary": "Webで広告をブロックしたり、パスワードマネージャを使ったり、ページを暗くしたりします。",
+   "tags": [
+    "機能拡張",
+    "拡張機能",
+    "アドオン",
+    "広告ブロック",
+    "uBlock",
+    "AdGuard",
+    "Bitwarden",
+    "Dark Reader",
+    "パズルピース",
+    "Chromeウェブストア",
+    "Firefox"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "1. [Web](expanseos://app/com.pocketdesktop.web)で、ツールバーのパズルピースのボタンをクリックします。\n2. **機能拡張を入手…**をクリックします。\n3. 機能拡張をクリックして、できることとアクセスする内容を確認します。\n4. 追加して、確認します。\n\n機能拡張は、ブラウザのウインドウとWebアプリで動作します。シークレットウインドウでは動作しません。\n\n## 機能拡張を使う\n\nパズルピースのボタンをクリックして、機能拡張を選びます。ボタンをツールバーに残すには、そのメニューで固定します。\n\n機能拡張を右クリックすると、オプションや詳細の表示、削除ができます。\n\n広告ブロッカーを追加してページの表示がおかしくなった場合は、そのページでブロッカーを開き、そのサイトではオフにします。\n\n## 機能拡張をアップデートする\n\nパズルピースのボタンに点が付いていると、アップデートがあることがあります。機能拡張を右クリックして**アップデート**を選択します。\n\n## 一覧にない機能拡張を追加する\n\n1. Webで、開発元から機能拡張の.zipファイルをダウンロードするか、Firefox Add-onsから.xpiファイルをダウンロードします。\n2. パズルピースのボタンをクリックして、**機能拡張を入手…**をクリックします。\n3. **ファイルからインストール…**を選択して、“ダウンロード”からファイルを選びます。\n\n使えない機能がある場合は、追加する前にExpanseOSがお知らせします。Safari版もある機能拡張が、もっともよく動作します。専用のApp、ファイルのダウンロード、サイドパネルが必要なものは、iPhoneでは動作しません。信頼できる開発元の機能拡張だけを追加してください。\n\n::: more\nログイン情報に機能拡張を使うには、[パスワードを使う](expanseos://guide/passwords)を参照してください。\n:::\n"
+  },
+  {
+   "id": "cloud-gaming",
+   "section": "web",
+   "symbol": "gamecontroller",
+   "title": "クラウドゲームを遊ぶ",
+   "summary": "GeForce NOW、Xbox Cloud Gaming、Amazon Lunaのゲームをストリーミングで遊びます。",
+   "tags": [
+    "ゲーム",
+    "ゲーミング",
+    "GeForce NOW",
+    "Xbox",
+    "Game Pass",
+    "Amazon Luna",
+    "Boosteroid",
+    "コントローラー",
+    "ストリーミング",
+    "全画面",
+    "フルスクリーン"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "クラウドゲームは、遠くのコンピュータで動作し、映像がディスプレイに配信されます。ゲームサービスのアカウントと、良好なインターネット接続が必要です。\n\n1. [Launcher](expanseos://launcher)を開き、**Webアプリを追加…**をクリックします。\n2. **ゲーム**で、**GeForce NOW**、**Xbox Cloud Gaming**、**Amazon Luna**、**Boosteroid**を追加します。\n3. 開いてサインインします。\n4. ゲームを始めます。\n\nフルスクリーンを解除するには、**Esc**を押します。\n\n## コントローラで遊ぶ\n\niPhoneにコントローラを接続すると、ゲームで使えます。[ゲームコントローラを使う](expanseos://guide/game-controllers)を参照してください。\n\nコントローラがない場合は、iPhoneを使います。\n\n1. ゲームのウインドウをクリックして前面に出します。\n2. iPhoneの画面で、トラックパッドの下の**コントローラ**をタップします。見当たらない場合は、**•••** をタップして**コントローラとして使用**を選択します。\n3. iPhoneを横向きにして、**プレイ開始**をタップします。\n\n**レイアウト**で、レースやシューティングなど、ゲームに合ったレイアウトを選びます。トラックパッドに戻るには、上部中央のボタンを長押しします。\n\nゲームが対応していれば、キーボードとマウスでも遊べます。\n\n## ゲームがカクつく場合\n\n- Wi-Fiルーターに近づいてください。接続の不安定さがよくある原因です。\n- iPhoneを冷ましてください。熱くなると、iOSが動作を遅くすることがあります。\n- AirPlayでは、操作が遅れて感じることがあります。ケーブル接続のほうが快適です。\n\n::: more\n関連: [バッテリー、充電、発熱](expanseos://guide/battery-charging-and-heat)\n:::\n"
+  },
+  {
+   "id": "remote-desktop",
+   "section": "web",
+   "symbol": "desktopcomputer",
+   "title": "ほかのコンピュータを操作する",
+   "summary": "Chromeリモートデスクトップで、Mac、Windows、LinuxのコンピュータをExpanseOSから使います。",
+   "tags": [
+    "リモートデスクトップ",
+    "Chromeリモートデスクトップ",
+    "遠隔操作",
+    "Mac",
+    "Windows",
+    "PC",
+    "Linux",
+    "操作",
+    "画面",
+    "仕事用パソコン"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "GoogleのChromeリモートデスクトップを使うと、コンピュータのデスクトップがウインドウに表示され、マウスとキーボードで操作できます。\n\n## コンピュータを一度だけ設定する\n\n1. 操作したいコンピュータでChromeを開き、[remotedesktop.google.com/access](https://remotedesktop.google.com/access)にアクセスします。\n2. Googleアカウントでサインインして、手順に沿ってリモートアクセスを設定します。\n\nコンピュータは、電源が入ったままで、スリープせず、インターネットに接続している必要があります。\n\n## ExpanseOSから接続する\n\n1. [Launcher](expanseos://launcher)を開き、**Webアプリを追加…**をクリックします。\n2. **仕事**で**Chrome Remote Desktop**を追加して、開きます。\n3. 同じGoogleアカウントでサインインします。\n4. 一覧から自分のコンピュータをクリックします。\n\nGoogleのページで、最新のWeb機能が必要だと表示された場合は、**Continue Anyway**をクリックします。\n\n## 知っておきたいこと\n\n- フルスクリーンでは、ホイール、マウス、iPhoneのキーボードのすべてが、相手のコンピュータで使えます。\n- **⌘Q**、**⌘H**、**⌘Tab**、**⌘スペース**などは、iPhoneが使います。相手のコンピュータには届きません。\n- 仕事用のコンピュータで設定できない場合は、管理者に確認してください。\n\n::: more\n代わりにコンピュータにコマンドを入力するには、[ターミナルでコンピュータに接続する](expanseos://guide/terminal)を参照してください。\n:::\n"
+  },
+  {
+   "id": "using-your-iphone-while-connected",
+   "section": "iphone",
+   "symbol": "iphone",
+   "title": "接続中にiPhoneを使う",
+   "summary": "デスクトップの表示中のiPhoneの画面と、ほかのAppを開いたときの動作。",
+   "tags": [
+    "iPhone",
+    "トラックパッド",
+    "キーボード",
+    "クイック設定",
+    "ほかのアプリ",
+    "通話",
+    "電話",
+    "iPhoneで続ける",
+    "おやすみモード",
+    "集中モード"
+   ],
+   "body": "デスクトップがディスプレイに表示されている間、iPhoneの画面はトラックパッドとキーボードになります。iPhoneでは、ExpanseOSをずっと開いたままにしてください。\n\n::: beside\n![パッドの下に“クリック”と“右クリック”のボタンがある、iPhoneのトラックパッド](welcome-trackpad.png)\n\n- **キーボード**で、デスクトップに入力するためのiPhoneのキーボードが開きます。\n- **Launcher**で、ディスプレイにLauncherが開きます。\n- **歯車**で、ダークかライトか、アクセントカラー、インターフェイスサイズ、画面の合わせ方などのクイック設定が開きます。\n- ディスプレイでビデオがフルスクリーンのとき、iPhoneには再生コントロールが表示されます。\n\n1分間触れないと、iPhoneの画面は暗くなります。節電のためで、デスクトップは表示されたままです。iPhoneの画面に触れると明るくなります。暗くなるまでの時間は[省エネルギー設定](expanseos://settings/energy)で変更できます。\n:::\n\n## iPhoneのほかのAppを開く\n\niOSがディスプレイをExpanseOSに使わせるのは、ExpanseOSが前面にある間だけです。ほかのAppを開くと、ディスプレイにはiPhone自身の画面が表示されます。\n\nExpanseOSをもう一度開くと、デスクトップに戻ります。\n\n## iPhoneでの操作が必要なとき\n\nFace IDやカメラの使用許可など、一部の確認は常にiPhoneで答えます。その間、ディスプレイにはiPhoneで続けるように表示されます。\n\n## 通知などに邪魔されないようにする\n\n1. iPhoneでコントロールセンターを開きます。\n2. **集中モード**をタップして、**おやすみモード**をタップします。\n\n“集中モード”が表示されない場合は、設定 › コントロールセンターで追加します。\n\n::: more\n関連: [iPhoneをトラックパッドとキーボードにする](expanseos://guide/iphone-trackpad-and-keyboard)、[取り外してiPhoneで続ける](expanseos://guide/unplug-and-continue)\n:::\n"
+  },
+  {
+   "id": "iphone-notifications",
+   "section": "iphone",
+   "symbol": "bell.badge",
+   "title": "iPhoneの通知をディスプレイに表示する",
+   "summary": "Appleのショートカットで、メッセージや確認コードなどの通知をデスクトップに表示します。",
+   "tags": [
+    "通知",
+    "メッセージ",
+    "SMS",
+    "確認コード",
+    "認証コード",
+    "二要素認証",
+    "2FA",
+    "ショートカット",
+    "オートメーション",
+    "WhatsApp",
+    "ディスプレイに表示"
+   ],
+   "body": "ExpanseOSは、新しいメッセージや確認コードなど、iPhoneに届く通知を表示できます。AppleのショートカットAppで、一度だけオートメーションを設定します。iOS 27以降が必要です。\n\n## メッセージを設定する\n\n1. ディスプレイで[通知設定](expanseos://settings/notifications)を開きます。**iPhoneのApp**の**設定方法**をクリックします。**ビデオを見る**で手順を確認できます。\n2. **ショートカットを入手**をクリックします。iPhoneで**ショートカットを追加**をタップします。\n3. ショートカットで**ライブラリ**に戻り、**オートメーション**をタップします。\n4. 新しいオートメーションのスイッチをオンにします。\n\nショートカットがメッセージへのアクセスを求めた場合は、**常に許可**をタップします。\n\n## ほかのAppを設定する\n\nAppごとにオートメーションを1つ作ります。\n\n1. iPhoneのショートカットで**オートメーション**を開き、追加ボタンをタップします。\n2. **通知**を選択して、Appを1つ選びます。\n3. **すぐに実行**をオンにして、**次へ**をタップします。\n4. **新規の空のオートメーション**を選択します。\n5. **ディスプレイに表示**アクションを追加します。\n6. **App**、**タイトル**、**本文**、**送信者**、**受信者**に、通知の対応する値を設定します。\n7. **完了**をタップします。\n\nそのAppは、最初の通知が届くと**iPhoneのApp**に表示されます。クリックすると、通知の表示方法を変えたり、オフにしたりできます。\n\n## 通知を読む、開く\n\n通知をクリックすると展開され、全文が読めます。**コピー**でテキストをコピーします。App名の付いた**開く**で、そのAppを開きます。\n\n- 同じサービスをExpanseOSにWebアプリとしてインストールしている場合は、ディスプレイでそれが開きます。それ以外の場合はiPhoneでAppが開き、ExpanseOSに戻るまでディスプレイにはiPhoneの画面が表示されます。\n- 用意されたメッセージのショートカットを使うと、SMSはその会話が開きます。ExpanseOSが送信者を調べる必要がある場合は、iPhoneが一度だけ連絡先へのアクセスを求めます。\n- 同じサービスがExpanseOSで開いていて通知が許可されている間は、そのサービスの通知だけが表示され、iPhoneからの通知は重複して表示されません。\n\nメッセージ以外のAppでは、iOSが渡すのは最初の256文字だけです。残りはAppを開いて読んでください。\n\n## 確認コードを使う\n\nWebページでコードの入力欄を選択していると、コード付きの通知に**入力**ボタンが表示されます。それ以外の場合は**コードをコピー**が表示されます。通知は3分後に削除されます。\n\n## ディスプレイに何も表示されない場合\n\n- ショートカットでオートメーションがオンになっていて、**すぐに実行**に設定されていることを確認します。\n- **ディスプレイに表示**の各項目が入力されていることを確認します。\n- [通知設定](expanseos://settings/notifications)で、**サイレント**がオフで、Appがオフになっていないことを確認します。\n- デスクトップをディスプレイに表示したままにします。表示されていない間に届いた通知は、後から表示されません。\n\nExpanseOSはiPhoneの通知を保存しません。ExpanseOSを閉じると消えます。\n"
+  },
+  {
+   "id": "battery-charging-and-heat",
+   "section": "iphone",
+   "symbol": "battery.75percent",
+   "title": "バッテリー、充電、発熱",
+   "summary": "作業中に充電し、iPhoneを冷まし、電力を使っているものを確認します。",
+   "tags": [
+    "バッテリー",
+    "電池",
+    "充電",
+    "充電器",
+    "熱い",
+    "発熱",
+    "熱",
+    "オーバーヒート",
+    "電力",
+    "エネルギー",
+    "USB-Cハブ",
+    "20 W",
+    "低電力モード"
+   ],
+   "body": "**作業中はiPhoneを充電してください。** ディスプレイ全体を動かすと、ふだんのiPhoneの使用より電力を消費するため、バッテリーが早く減り、iPhoneが温かくなることがあります。\n\n::: cards 2 cable.connector bolt\n- **USB-CのiPhone:** HDMIと充電ポートのあるUSB-Cハブを使います（“PD”や“パススルー給電”と表示されていることが多い）。\n- **LightningポートのiPhone:** AppleのLightning - Digital AVアダプタには、独自の充電ポートがあります。\n:::\n\n**充電が追いついていません**と表示される場合は、20 W以上の充電器を使ってください。\n\n## iPhoneを冷ます\n\n- 風通しを良くします。厚いケース、柔らかい面、直射日光は温度を上げます。スタンドが役立ちます。\n- カメラをオンにしたビデオ通話は、もっとも発熱します。長い通話では、カメラをオフにするか、充電器を外してみてください。\n- iPhoneが熱くなると、iOSが動作を遅くしたり、充電を一時停止したりすることがあります。これは正常で、冷めると回復します。\n- **iPhoneが過熱しています**と表示された場合は、ディスプレイを外してiPhoneを冷まします。\n\n## 電力を節約する\n\n- [タスクマネージャ](expanseos://app/com.pocketdesktop.taskmanager)でエネルギーを使っているものを確認し、不要なものは閉じます。\n- [省エネルギー設定](expanseos://settings/energy)で、iPhoneの画面を暗くするタイミングと、ディスプレイがスリープするタイミングを選びます。バッテリー駆動時と電源接続時で別々に設定できます。\n- あるAppが多くのエネルギーを使っていると表示されたら、**再読み込み**をクリックします。\n\niOSは、HDMIやAirPlayのディスプレイをスタンバイにできません。ディスプレイがスリープすると映像は黒くなりますが、ディスプレイの電源は入ったままです。しばらく離れるときは、ディスプレイの電源を手動で切ってください。\n"
+  },
+  {
+   "id": "lock-and-passcode",
+   "section": "iphone",
+   "symbol": "lock",
+   "title": "デスクトップのロックとパスコード",
+   "summary": "席を離れるときはロックして、パスコードかiPhoneで解除します。",
+   "tags": [
+    "ロック",
+    "パスコード",
+    "パスワード",
+    "セキュリティ",
+    "Face ID",
+    "プライバシー",
+    "自動ロック",
+    "パスコードを忘れた",
+    "離席"
+   ],
+   "body": "**⌥⌘L**（Alt+Win+L）を押すか、メニューバー左上のExpanseOSメニューから**今すぐロック**を選択します。\n\n解除するには、ディスプレイでデスクトップのパスコードを入力します。設定していない場合は、**iPhoneでロックを解除**を選択し、Face IDかiPhoneのパスコードで確認します。\n\n## パスコードを設定する\n\nデスクトップのパスコードは6桁です。iPhoneのパスコードとは別ですが、先にiPhoneにパスコードを設定しておく必要があります。\n\n1. [パスコードとセキュリティ設定](expanseos://settings/security)を開きます。\n2. **パスコードを設定…**をクリックして、iPhoneで確認します。\n3. 6桁の数字を入力し、もう一度入力します。\n\nディスプレイで保存済みパスワードを表示、入力するときも、同じパスコードを使います。\n\n## 自動的にロックする\n\n自動ロックは、設定時か[パスコードとセキュリティ設定](expanseos://settings/security)で選ぶまでオフです。\n\n- **操作がないときにロック**は、1分、5分、15分、または1時間後にロックします。フルスクリーンのビデオ、プレゼンテーション、録画中はロックしません。\n- **スクリーンセーバの開始時またはディスプレイのスリープ時にロック**。\n- **ディスプレイの接続時にロック**。\n\nロック中にディスプレイを外した場合、次に接続したときもロックされたままです。\n\nロック中のデスクトップに何を表示するかも選べます。アラーム、タイマー、バッテリーの警告は常に表示されます。\n\n## パスコードを忘れた場合\n\nロック中のデスクトップで**パスコードをリセット…**を選択します。iPhoneで本人確認をしてから、新しいパスコードを決めます。\n"
+  },
+  {
+   "id": "unplug-and-continue",
+   "section": "iphone",
+   "symbol": "powerplug",
+   "title": "取り外してiPhoneで続ける",
+   "summary": "接続を外してもデスクトップは保たれ、最近の項目はiPhoneで開けます。",
+   "tags": [
+    "取り外す",
+    "抜く",
+    "接続解除",
+    "再接続",
+    "続き",
+    "保存",
+    "ウインドウ",
+    "再開",
+    "Handoff",
+    "作業が消えた"
+   ],
+   "body": "ディスプレイは、いつでも取り外せます。デスクトップは保存され、次に接続するとウインドウが元どおりになります。\n\n接続を外すと:\n\n- 音声は再生され続けます。ビデオは一時停止します。\n- プレゼンテーション、画面収録、画面共有は終了します。\n\n## iPhoneで続ける\n\n::: beside\nディスプレイを接続していないとき、iPhoneのExpanseOSには**iPhoneで続ける**が表示されます。最近の書類、ブラウザのタブ、再生中のものが並びます。\n\n![“iPhoneで続ける”の下に最近の書類とタブが表示されたiPhoneのホーム画面](welcome-continue.png)\n\n- 書類をタップすると、iPhoneで開きます。\n- ブラウザのタブをタップすると、そのページが専用のAppかSafariで開きます。\n- 項目をスワイプすると削除できます。その項目は、デスクトップでも再び開かなくなります。\n\nデスクトップで未保存の変更がある書類は、iPhoneでは最後に保存されたバージョンが開きます。最新版で続けたい場合は、取り外す前に保存してください。\n:::\n\n## もう一度接続する\n\nExpanseOSを開いて、ディスプレイを接続します。デスクトップが戻ります。保存済みデスクトップが複数ある場合は、開くものを選べます。\n\nディスプレイの接続中にiPhoneに**デスクトップはしまわれています。**と表示される場合は、**再接続**をタップします。\n\n::: more\n関連: [複数のデスクトップを使う](expanseos://guide/saved-desktops)、[バックアップと復元](expanseos://guide/backup-and-restore)\n:::\n"
+  },
+  {
+   "id": "backup-and-restore",
+   "section": "iphone",
+   "symbol": "arrow.counterclockwise.icloud",
+   "title": "バックアップと復元",
+   "summary": "自動バックアップに含まれるものと、このiPhoneや新しいiPhoneでの復元方法。",
+   "tags": [
+    "バックアップ",
+    "復元",
+    "リストア",
+    "iCloud",
+    "機種変更",
+    "新しいiPhone",
+    "再インストール",
+    "設定が消えた",
+    "メモ",
+    "移行",
+    "引き継ぎ"
+   ],
+   "body": "ExpanseOSは、変更があった場合、使用後に設定、デスクトップ、メモをiCloudにバックアップします。直近の5回分が保存されます。iPhoneでiCloudにサインインしている必要があります。\n\n次の2つは、バックアップに含まれません。\n\n::: cards 2 key folder\n- **パスワードとサインイン状態。** 復元後は、Webサイトにもう一度サインインします。\n- **そのほかのファイル。** ExpanseOSフォルダがiCloud Driveにあれば、すでにそこにあります。このiPhoneにある場合は、Appを削除するとファイルも削除されます。フォルダを移すには、[ストレージ設定](expanseos://settings/storage)を開いて**iCloudに移動…**を選択します。\n:::\n\n## 今すぐバックアップする\n\n1. [バックアップ設定](expanseos://settings/backup)を開きます。\n2. **今すぐバックアップ**をクリックします。\n\niCloudの代わりにフォルダに保存するには、同じ場所で**変更…**をクリックします。\n\n## バックアップから復元する\n\n1. [バックアップ設定](expanseos://settings/backup)を開きます。\n2. **戻す**で目的のバックアップを探し、**復元…**をクリックします。\n3. 内容を確認して、**戻す**をクリックします。\n4. ExpanseOSを閉じて、もう一度開くと完了します。\n\n復元の前に、ExpanseOSはiPhoneの現在の内容をバックアップするので、元に戻せます。\n\n## 新しいiPhoneに移行する\n\n同じiCloudアカウントにサインインし、ExpanseOSをインストールして開きます。設定時に最新のiCloudバックアップが提示されるので、**戻す**を選択します。\n\nAppを再インストールした場合などに提示されないときは、設定を終えてから[バックアップ設定](expanseos://settings/backup)で復元します。バックアップは残っています。\n"
+  },
+  {
+   "id": "windows-wont-move",
+   "section": "troubleshooting",
+   "symbol": "macwindow",
+   "title": "ウインドウが動かない",
+   "summary": "マウスでは“タッチジェスチャを実行”をオフに。トラックパッドではクリックを押したままドラッグします。",
+   "tags": [
+    "ドラッグ",
+    "ウインドウを移動",
+    "サイズ変更",
+    "動かない",
+    "固まる",
+    "マウス",
+    "AssistiveTouch",
+    "タッチジェスチャを実行",
+    "トラックパッド",
+    "タイトルバー"
+   ],
+   "body": "::: columns computermouse iphone\n## マウスの場合\n\niPhoneで“タッチジェスチャを実行”をオフにします。\n\n1. 設定 › アクセシビリティ › タッチ › AssistiveTouchを開きます。\n2. **タッチジェスチャを実行**をオフにします。\n3. ExpanseOSに戻り、タイトルバーをドラッグしてウインドウを動かします。\n\nAssistiveTouch自体はオンのままにしてください。マウスを使うために必要です。\n\n## iPhoneのトラックパッドの場合\n\n1本の指でスライドするだけでは、ポインタが動くだけです。ドラッグするには:\n\n1. ポインタをウインドウのタイトルバーに移動します。\n2. パッドの下の**クリック**を1本の指で押し続けます。\n3. 別の指でパッドの上をスライドします。\n4. 両方の指を離します。\n\nウインドウのサイズを変えるには、ポインタをウインドウの端に置いて、同じように操作します。\n:::\n\n## それでも動かない場合\n\n- ボタンやブラウザのタブではなく、タイトルバーの空いている部分をドラッグします。\n- ウインドウがフルスクリーンの場合は、先に**⌃⌘F**（Ctrl+Win+F）で解除します。\n- ウインドウの上にダイアログが開いている場合は、閉じます。\n\n::: more\n関連: [ウインドウを移動して並べる](expanseos://guide/move-and-arrange-windows)、[マウスを接続する](expanseos://guide/connect-a-mouse)\n:::\n"
+  },
+  {
+   "id": "pointer-slow-or-laggy",
+   "section": "troubleshooting",
+   "symbol": "cursorarrow.motionlines",
+   "title": "ポインタが遅い、速い、遅れる",
+   "summary": "ポインタの速さを設定し、ケーブルとゲームモードで遅延をなくします。",
+   "tags": [
+    "ポインタ",
+    "ポインター",
+    "カーソル",
+    "ラグ",
+    "遅延",
+    "遅い",
+    "速い",
+    "速度",
+    "軌跡の速さ",
+    "加速",
+    "AirPlay",
+    "ゲームモード",
+    "レイテンシ"
+   ],
+   "body": "ポインタの動きが滑らかでも遅すぎる、または速すぎる場合は、速さを変更します。手の動きに遅れてついてくる場合、原因は多くの場合AirPlayかテレビです。\n\n## ポインタが遅れる\n\n1. **ケーブルを使います。** AirPlayでは遅延が生じます。USB-CまたはHDMIケーブルがもっとも快適です。\n2. **テレビのゲームモードかPCモードをオンにします。** 多くのテレビは映像を処理してから表示するため、遅延が生じます。テレビの映像設定を確認してください。\n3. **不要なものを閉じます。** [タスクマネージャ](expanseos://app/com.pocketdesktop.taskmanager)で負荷の高いものを確認します。iPhoneが熱い場合は冷ましてください。\n\n## マウスが速すぎる、遅すぎる\n\nマウスの動きはExpanseOSに届く前にiPhoneで加速されるので、先にiPhoneを設定します。\n\n1. iPhoneで、設定 › アクセシビリティ › タッチ › AssistiveTouchを開きます。\n2. **軌跡の速さ**をいちばん遅くします。ポインタが遅すぎる場合は、少し速くします。\n3. デスクトップで[入力とキーボード設定](expanseos://settings/input)を開き、**マウス**の**速度**を設定します。\n\n## iPhoneのトラックパッドが速すぎる、遅すぎる\n\n[入力とキーボード設定](expanseos://settings/input)を開き、**トラックパッド**の**速度**と**加速**を変更します。加速を大きくすると、すばやいスワイプでポインタがより遠くまで動きます。\n\nメニューバーのマウスかキーボードのアイコンをクリックしても、このスライダを開けます。\n\n::: more\n関連: [AirPlayを使う](expanseos://guide/use-airplay)、[マウスが使えない](expanseos://guide/mouse-not-working)\n:::\n"
+  },
+  {
+   "id": "mouse-not-working",
+   "section": "troubleshooting",
+   "symbol": "computermouse",
+   "title": "マウスが使えない",
+   "summary": "AssistiveTouchをオンにして、通常のBluetooth設定ではなく、そこでペアリングします。",
+   "tags": [
+    "マウス",
+    "Bluetooth",
+    "USB",
+    "ペアリング",
+    "AssistiveTouch",
+    "スクロール",
+    "ホイール",
+    "右クリック",
+    "Magic Mouse",
+    "マジックマウス",
+    "認識しない",
+    "反応しない"
+   ],
+   "body": "## ポインタが動かない\n\niPhoneでマウスを使うには、AssistiveTouchをオンにする必要があります。\n\n1. iPhoneで、設定 › アクセシビリティ › タッチ › AssistiveTouchを開きます。\n2. **AssistiveTouch**をオンにします。\n3. USBマウスはハブに差し込みます。ペアリングは不要です。\n4. Bluetoothマウスはペアリングモードにします。iPhoneの同じ場所で**デバイス**、**Bluetoothデバイス**の順にタップし、マウスを選びます。\n\nマウスは、設定 › Bluetoothには表示されません。Appleはマウスのペアリングを、AssistiveTouchの中にまとめています。\n\n以前は使えていた場合は、マウスの電源を入れ直すか、抜いて差し直してください。\n\n## 勝手にクリックする、何かが開く\n\nAssistiveTouchの設定で、**滞留コントロール**と**タッチジェスチャを実行**をオフにします。“滞留コントロール”は、ポインタが止まるとクリックします。“タッチジェスチャを実行”がオンだと、ドラッグでiPhoneのコントロールセンターやSiriが開くことがあります。\n\n## 右クリックが普通のクリックになる\n\nこれは、iPhoneの画面で丸いAssistiveTouchボタンがある場所でだけ起こります。ボタンが非表示でも同じです。iOSはそこでは右ボタンを渡しません。ボタンを表示する必要がある場合は**メニューを常に表示**をオンにして、iPhoneの画面の右下隅にドラッグします。\n\n## ホイールでスクロールできない、スクロールしすぎる\n\n- [入力とキーボード設定](expanseos://settings/input)の**マウス**で、**ホイールの速さ**を変更します。\n- 初代のMagic Mouseは、iPhoneでは移動とクリックはできますが、スクロールできません。新しいMagic MouseはiPhoneに接続できません。ホイール付きのマウスを使ってください。\n- 別のマウスで同じ問題が起きる場合は、何度かスクロールしてから、すぐに[フィードバックを送って](expanseos://guide/contact-support)ください。\n\n## 次の動作は正常です\n\n- iPhoneの画面にも小さいカーソルが表示される\n- マウスの接続中は、iPhoneのホームバーが非表示になる\n\n::: more\n関連: [マウスを接続する](expanseos://guide/connect-a-mouse)、[ウインドウが動かない](expanseos://guide/windows-wont-move)\n:::\n"
+  },
+  {
+   "id": "keys-missing-or-wrong",
+   "section": "troubleshooting",
+   "symbol": "keyboard.badge.ellipsis",
+   "title": "キーが効かない、違う文字が出る",
+   "summary": "iPhoneのハードウェアキーボードの配列と、マウスキーを確認します。",
+   "tags": [
+    "キーボード",
+    "配列",
+    "レイアウト",
+    "言語",
+    "違う文字",
+    "キーが反応しない",
+    "マウスキー",
+    "記号",
+    "アットマーク",
+    "JIS配列",
+    "US配列",
+    "ショートカット"
+   ],
+   "body": "## 違う文字が入力される\n\n接続したキーボードの配列は、iPhoneが決めます。お使いのキーボードに合わせてください。\n\n1. キーボードを接続します。\n2. iPhoneで、設定 › 一般 › キーボード › ハードウェアキーボードを開きます。\n3. キーボードに印字されている言語と配列を選びます。\n\n## 一部の文字や数字がまったく入力できない\n\n7、8、9、U、I、O、J、K、L、Mが反応しない場合は、マウスキーがオンになっています。マウスキーはこれらのキーをポインタの移動に使います。配列によっては、6やHなど、隣のキーが影響を受けます。\n\n1. iPhoneで、設定 › アクセシビリティ › タッチ › AssistiveTouch › マウスキーを開きます。\n2. **マウスキー**をオフにします。\n3. **Optionキーの切り替え**もオフにします。オンのままだと、Option（Alt）キーを5回押すと、マウスキーが再びオンになります。\n\n## ショートカットが効かない\n\n- Windowsのキーボードでは、**⌘** はWindowsキー、**⌥** はAlt、**⌃** はCtrlです。\n- **⌘Q**（Win+Q）はiPhoneが使うため、ホーム画面に移動します。Appの終了には**⌥Q**（Alt+Q）を使います。\n\n## キーボードで何も入力できない\n\n- 入力したいウインドウかテキストフィールドをクリックします。\n- Bluetoothキーボードは、設定 › Bluetoothで接続されていることを確認します。\n- USBキーボードは、ハブから抜いて差し直します。\n\n::: more\n関連: [キーボードを接続する](expanseos://guide/connect-a-keyboard)、[キーボードショートカット](expanseos://guide/keyboard-shortcuts)\n:::\n"
+  },
+  {
+   "id": "no-picture",
+   "section": "troubleshooting",
+   "symbol": "display.trianglebadge.exclamationmark",
+   "title": "ディスプレイに何も映らない",
+   "summary": "ケーブルと入力、iPhoneでExpanseOSを開いているかを確認します。",
+   "tags": [
+    "信号なし",
+    "黒い画面",
+    "真っ暗",
+    "映らない",
+    "認識しない",
+    "ケーブル",
+    "アダプタ",
+    "HDMI",
+    "USB-C",
+    "AirPlay",
+    "ミラーリング",
+    "ドック",
+    "DisplayLink"
+   ],
+   "body": "もっとも多い原因は、充電専用のUSB-Cケーブルです。次の順に試してください。\n\n1. **映像に対応したケーブルを使います。** 充電器に付属するものを含め、多くのUSB-Cケーブルは対応していません。\n2. ディスプレイやテレビで、**正しい入力を選びます**。\n3. **iPhoneでExpanseOSを開き**、前面に表示したままにします。\n4. **ケーブルかアダプタをiPhoneから抜き**、数秒待ってから差し直します。\n5. **直接接続します。** ドック、延長ケーブル、切替器を外して、問題の原因を特定します。\n\n## iPhoneとアダプタが映像を出力できるか確認する\n\n- iPhone Air、iPhone 17e、iPhone 16eは、USB-Cポートから映像を出力できません。代わりに[AirPlayを使う](expanseos://guide/use-airplay)を参照してください。\n- LightningポートのiPhoneには、AppleのLightning - Digital AVアダプタかAirPlayが必要です。\n- USB-Cのドックやハブは、DisplayPort Alt Modeに対応している必要があります。DisplayLinkのドックはiPhoneで使えません。\n\n## デスクトップではなくiPhoneの画面が映る\n\n接続はできていますが、ExpanseOSが前面にありません。iPhoneでExpanseOSを開きます。**デスクトップはしまわれています。**と表示される場合は、**再接続**をタップします。\n\n## 作業中に画面が黒くなった\n\nディスプレイがスリープしている可能性があります。ポインタを動かすか、キーを押してください。スリープするまでの時間は[省エネルギー設定](expanseos://settings/energy)で変更できます。\n\n## それでも映らない場合\n\niPhoneでExpanseOSを開き、**ヘルプ**をタップします。接続方法を選ぶと手順が表示されます。**サポートに問い合わせ**をタップして連絡することもできます。ディスプレイがなくても使えます。\n\n::: more\n関連: [必要なもの](expanseos://guide/what-you-need)、[アダプタ、ハブ、ドックを選ぶ](expanseos://guide/adapters-hubs-and-docks)\n:::\n"
+  },
+  {
+   "id": "picture-dim-flickers-or-wrong-size",
+   "section": "troubleshooting",
+   "symbol": "sun.min",
+   "title": "映像が暗い、ちらつく、サイズが合わない",
+   "summary": "一瞬の暗転、くすんだ色、端の切れ、引き伸ばされたデスクトップを直します。",
+   "tags": [
+    "ちらつき",
+    "暗転",
+    "暗い",
+    "色が薄い",
+    "HDR",
+    "ぼやける",
+    "引き伸ばし",
+    "ウルトラワイド",
+    "オーバースキャン",
+    "切れる",
+    "解像度",
+    "1080p",
+    "4K"
+   ],
+   "body": "## 一瞬画面が黒くなる\n\n原因は多くの場合、アダプタかケーブルです。\n\n1. アダプタやハブに充電ポートがある場合は、充電器をつなぎます。追加の電力が必要なものがあります。\n2. 別のHDMIケーブルを試します。4Kでは、認証済みのPremium High SpeedまたはUltra High Speedケーブルを使ってください。\n3. [ディスプレイと外観の設定](expanseos://settings/display)を開き、**解像度**を選べる場合は1080p（1920 × 1080）を選びます。暗転が止まる場合は、ケーブルかアダプタが高い解像度に対応できていません。\n\n新しい解像度の表示がおかしい場合は、そのまま待ってください。保持を選ばなければ、自動的に前の解像度に戻ります。\n\n## 映像が暗い、色がくすんで見える\n\n多くの場合、ディスプレイやテレビの設定が原因です。\n\n- 映像モードを変更します。省エネや映画のモードは暗いことがあります。\n- 明るさを上げ、明るさの自動調節をオフにします。\n- その入力にHDR設定がある場合は、オフにして比べます。\n\niPhoneの画面が暗くなるのは正常で、ディスプレイには影響しません。\n\n## 端が切れている\n\n多くのテレビは映像を拡大して表示します。テレビの映像設定で“Just Scan”、“Screen Fit”などの項目を探してください。直らない場合は、[ディスプレイと外観の設定](expanseos://settings/display)の**詳細設定**で、**セーフインセット**を大きくします。\n\n## ウルトラワイドディスプレイで引き伸ばされる\n\niPhoneは16:9の映像しか出力できないため、横に長いディスプレイでは引き伸ばされます。[ディスプレイと外観の設定](expanseos://settings/display)で**詳細設定**を開き、**ディスプレイの形状**でディスプレイの形を選びます。文字は少しぼやけます。左右に黒い帯が出ても鮮明にしたい場合は、代わりにディスプレイ側のアスペクト比を16:9にします。\n\n## 文字やボタンが小さすぎる、大きすぎる\n\n同じ設定で**インターフェイスサイズ**を変更します。Webページも含めてすべての大きさを変えるには、**詳細設定**の**ディスプレイスケール**を使います。\n\n::: more\n関連: [解像度とサイズを変更する](expanseos://guide/resolution-and-size)、[ディスプレイに何も映らない](expanseos://guide/no-picture)\n:::\n"
+  },
+  {
+   "id": "video-and-sound",
+   "section": "troubleshooting",
+   "symbol": "speaker.wave.2",
+   "title": "ビデオと音声の問題",
+   "summary": "音の出力先の選択、音量の変更、止まったページの再読み込み。",
+   "tags": [
+    "サウンド",
+    "音声",
+    "音が出ない",
+    "音量",
+    "消音",
+    "ミュート",
+    "スピーカー",
+    "ヘッドフォン",
+    "HDMI",
+    "AirPods",
+    "出力",
+    "ビデオ",
+    "動画",
+    "このページは動作しなくなりました",
+    "メモリ"
+   ],
+   "body": "## 違う場所から音が出る\n\n1. メニューバーのサウンドのアイコンをクリックします。\n2. **出力先を選択…**をクリックします。\n3. iPhoneで、音を出す場所を選びます。\n\nBluetoothヘッドフォンは、iPhoneの設定 › Bluetoothでペアリングすると表示されます。\n\niPhone本体のスピーカーを選んでディスプレイが真っ黒になった場合は、代わりにディスプレイかヘッドフォンを出力先に選び、[フィードバックを送って](expanseos://guide/contact-support)ください。\n\n## 音量が変わらない\n\nサウンドメニューに、音量はディスプレイで設定すると表示される場合は、ディスプレイやテレビのボタンかリモコンを使ってください。HDMI接続では音量はディスプレイ側で調整し、iPhoneのボタンでは変わりません。\n\n## 音がまったく出ない\n\n- ディスプレイにスピーカーがあるか確認してください。多くのディスプレイにはありません。ない場合は、ヘッドフォンを使うか、スピーカーをつないでください。\n- ディスプレイやテレビが消音になっていないか確認してください。\n- ビデオやWebサイト自体が消音になっていないか確認してください。\n\n## “このページは動作しなくなりました”\n\nページがメモリを使いすぎたか、問題が起きました。iOSは各Webページが使えるメモリ量を制限しており、超えたページを停止します。\n\n1. **再読み込み**をクリックします。\n2. 再び起きる場合は、不要なタブやウインドウを閉じて、ページを再読み込みします。\n3. それでも重い場合は、不要な機能拡張をオフにします。\n\n## ビデオがカクつく\n\n- ビデオプレーヤで画質を下げます。\n- AirPlayを使っている場合は、ケーブルを試します。\n- iPhoneが熱い場合は冷ましてください。温度が高すぎると、iOSが動作を遅くします。\n\n::: more\n関連: [Webを見る](expanseos://guide/browse-the-web)、[バッテリー、充電、発熱](expanseos://guide/battery-charging-and-heat)\n:::\n"
+  },
+  {
+   "id": "dropbox-files-missing",
+   "section": "troubleshooting",
+   "symbol": "questionmark.folder",
+   "title": "Dropboxのファイルが表示されない、開けない",
+   "summary": "Dropbox Appを開いてファイルを更新するか、キャッシュを消去します。",
+   "tags": [
+    "Dropbox",
+    "ドロップボックス",
+    "クラウド",
+    "ファイル",
+    "見つからない",
+    "消えた",
+    "ダウンロード",
+    "キャッシュ",
+    "同期"
+   ],
+   "body": "Dropboxのファイルを開くと、次のメッセージが表示され、ファイルが一覧から消えることがあります。\n\n> “photo.png”は、クラウドサービスで見つからないため、ダウンロードできませんでした。そのサービスのAppを開くと、このフォルダが更新される場合があります。\n\n**この操作でDropboxからファイルが削除されることはありません。** ExpanseOSは、iPhoneのDropbox Appを通じてファイルを取得します。このメッセージは、そのAppに保存されたファイル一覧が古い場合に表示されることがあります。\n\n## 直し方\n\n1. iPhoneでDropbox Appを開き、ファイルがあることを確認します。ない場合は、dropbox.comの削除したファイルを確認してください。\n2. ExpanseOSに戻って、もう一度ファイルを開きます。\n\nそれでも直らない場合は、Dropbox Appのキャッシュを消去します。\n\n1. iPhoneでDropboxのファイルを変更した場合は、アップロードが終わるまで待ちます。\n2. Dropbox Appで、**Personal**をタップして、設定の歯車をタップします。\n3. **Native Files Integration**、**Clear Cache**の順にタップします。\n4. ExpanseOSで[ファイル](expanseos://app/com.pocketdesktop.files)を開き、サイドバーの**Dropbox**を選択して、もう一度ファイルを開きます。\n\nこれらの名前は、Dropbox側で変更される場合があります。\n\n## それでも直らない場合\n\n- Dropbox Appからサインアウトして、もう一度サインインします。\n- “ファイル”で**ファイル › 場所を追加…**を選択して、Dropboxのフォルダをもう一度選びます。\n- iPhoneのAppleの“ファイル”Appで同じファイルを開きます。そこでも失敗する場合は、Dropbox側の問題です。そこで開ける場合は、表示されるメッセージを添えて[お問い合わせ](expanseos://guide/contact-support)ください。\n\n::: more\n関連: [クラウドストレージ](expanseos://guide/cloud-storage)\n:::\n"
+  },
+  {
+   "id": "iphone-apps-on-the-monitor",
+   "section": "limits",
+   "symbol": "apps.iphone",
+   "title": "iPhoneのAppはディスプレイで使える？",
+   "summary": "iOSではAppがほかのAppを表示できませんが、多くのサービスはブラウザやWebアプリで使えます。",
+   "tags": [
+    "iPhoneアプリ",
+    "App Store",
+    "アプリを実行",
+    "WhatsApp",
+    "Instagram",
+    "LINE",
+    "ミラーリング",
+    "制限",
+    "Webアプリ"
+   ],
+   "body": "ExpanseOSの中では使えません。iOSでは、AppがiPhoneのほかのAppを自分のウインドウに表示することはできません。代わりにExpanseOSには独自のデスクトップAppがあり、よく使うサービスの多くにはWebサイトもあります。\n\n## サービスをWebアプリとして使う\n\nWebアプリには専用のウインドウとDockのアイコンがあり、デスクトップAppのように使えます。\n\n::: beside\n1. [Launcher](expanseos://launcher)の下部の**Webアプリを追加…**をクリックします。\n2. 一覧からサービスを選ぶか、好きなWebサイトを追加します。\n\n![おすすめのサイトとカテゴリ別の完全なリストがある、Webアプリのウインドウ](welcome-web-apps.png)\n:::\n\n## iPhoneにあるものを使う\n\n- カレンダー、リマインダー、連絡先、写真は、iPhoneの内容を表示します。\n- [ファイル](expanseos://guide/files)は、iCloud DriveやDropboxなどのサービスの書類を開きます。\n- [メッセージなどの通知](expanseos://guide/iphone-notifications)は、デスクトップに表示できます。\n- ファイルを右クリックして**iPhoneで開く**を選ぶと、iPhoneに渡せます。\n\n## iPhoneのAppそのものを使う\n\nディスプレイの接続中でも、iPhoneのどのAppも開けます。そのとき、iOSはiPhone自身の画面を、iPhoneの形のままディスプレイに表示します。ExpanseOSをもう一度開くと、デスクトップに戻ります。\n\n::: more\n関連: [Webアプリ](expanseos://guide/web-apps)、[iPhoneの制限](expanseos://guide/known-limits)\n:::\n"
+  },
+  {
+   "id": "known-limits",
+   "section": "limits",
+   "symbol": "hand.raised",
+   "title": "iPhoneの制限",
+   "summary": "iPhoneとiOSによる制限と、代わりにできること。",
+   "tags": [
+    "制限",
+    "できないこと",
+    "2画面",
+    "デュアルモニター",
+    "拡張表示",
+    "16:9",
+    "ウルトラワイド",
+    "Google Drive",
+    "OneDrive",
+    "Appleのメモ",
+    "Chromecast",
+    "DisplayLink"
+   ],
+   "body": "ExpanseOSは、iOSがすべてのAppに定めているルールの範囲で動作します。よくお問い合わせのある制限をまとめます。\n\n## ディスプレイ\n\n- **ディスプレイは一度に1台。** iOSがAppに提供する外部ディスプレイは1台です。出力が2つあるドックでは、両方に同じ映像が表示されます。\n- **映像は16:9。** 横に長いディスプレイでは引き伸ばされます。[形状を補正](expanseos://guide/picture-dim-flickers-or-wrong-size)できます。\n- **LightningポートのiPhoneは1080p。**\n- **スタンバイ不可。** Appは映像を黒くできますが、ディスプレイの電源は切れません。\n- **ChromecastとDisplayLinkドックは使えません。** ケーブルかAirPlayを使ってください。\n\n## iPhoneのApp\n\n- iOSでは、ExpanseOSのウインドウに[iPhoneのほかのApp](expanseos://guide/iphone-apps-on-the-monitor)を表示できません。\n- iPhoneのほかのAppが前面に来ると、ExpanseOSに戻るまで、iOSはiPhoneの画面をディスプレイに表示します。\n\n## マウス、キーボード、サウンド\n\n- マウスにはAssistiveTouchが必要です。\n- AssistiveTouchボタンがある場所では、右クリックが普通のクリックになります。\n- **⌘Q**（Win+Q）はiPhoneのホーム画面に移動します。**⌥Q**（Alt+Q）を使ってください。\n- HDMI接続では、音量はディスプレイで変更します。\n\n## ファイル、メモ、パスワード\n\n- Google DriveとOneDriveのAppは、ほかのAppにフォルダを開かせません。[Web](expanseos://app/com.pocketdesktop.web)で使ってください。\n- AppはAppleのメモを読み取れません。代わりにWebで[icloud.com/notes](https://www.icloud.com/notes)を開いてください。\n- Appleの“パスワード”から読み込んだパスワードはコピーです。その後“パスワード”で行った変更は、ExpanseOSには反映されません。\n\n## 通知\n\n- iPhoneの通知には、iOS 27と[ショートカットでの一度だけの設定](expanseos://guide/iphone-notifications)が必要です。\n- メッセージ以外のAppでは、iOSが渡すのは最初の256文字だけです。\n"
+  },
+  {
+   "id": "privacy",
+   "section": "support",
+   "symbol": "hand.raised.fill",
+   "title": "ExpanseOSのプライバシー",
+   "summary": "iPhoneに残るもの、オンラインに送られるもの、私たちに送るかどうかを選べるもの。",
+   "tags": [
+    "プライバシー",
+    "個人情報",
+    "データ",
+    "トラッキング",
+    "解析",
+    "広告",
+    "アクセス許可",
+    "セキュリティ",
+    "診断",
+    "iCloud"
+   ],
+   "body": "ExpanseOSには、解析、利用状況の追跡、広告はありません。ファイル、閲覧、メモ、パスワードを私たちが見ることはありません。\n\n## データの保存場所\n\nファイルは、iCloud DriveかiPhoneのExpanseOSフォルダにあります。どちらにするかは[ストレージ設定](expanseos://settings/storage)で選びます。ExpanseOSは、自分で追加したフォルダやサービスも開きます。\n\n## アクセス許可\n\nExpanseOSは、写真、連絡先、カレンダー、リマインダー、カメラ、マイク、位置情報、音声入力を使う前に許可を求めます。求めるのは、それらが必要な機能を使うときだけです。どれもiPhoneの“設定”でオフにできます。\n\nExpanseOS内の各Appが使えるものを確認するには、[プライバシー設定](expanseos://settings/privacy)を開きます。**取り消す**をクリックすると、許可を取り消せます。\n\n## オンラインに送られるもの\n\n一部の機能にはインターネットが必要です。その場合、ExpanseOSは私たちではなく、サービスに直接接続します。\n\n- アクセスするWebサイトと、選んだ検索エンジン\n- サインインするクラウドアカウント\n- ファイルとバックアップのためのiCloud\n- iPhoneだけで音声入力を認識できない場合の、Appleの音声認識\n\n各サービスには、それぞれのプライバシーポリシーがあります。\n\n## 私たちに送られるもの\n\n私たちが受け取るのは、フィードバックを送るか、サポートに連絡したときだけです。内容は、メッセージ、返信用のメールアドレス、オンのままにした場合はスクリーンショットと診断情報です。診断情報には、iPhoneの機種、iOSのバージョン、ディスプレイ、バッテリー、マウスとキーボードの名前など、環境の情報が含まれます。入力した内容やクリックした内容は含まれません。\n\nTestFlight版を使っている場合は、iPhoneの設定に応じて、Appleがクラッシュレポートを私たちに共有することがあります。\n\nポリシーの全文は[expanseos.app/privacy](https://www.expanseos.app/privacy)でご覧ください。\n"
+  },
+  {
+   "id": "contact-support",
+   "section": "support",
+   "symbol": "questionmark.bubble",
+   "title": "フィードバックとお問い合わせ",
+   "summary": "デスクトップから、またはディスプレイが使えないときはiPhoneから連絡します。",
+   "tags": [
+    "サポート",
+    "ヘルプ",
+    "フィードバック",
+    "不具合",
+    "バグ",
+    "報告",
+    "問題",
+    "お問い合わせ",
+    "要望",
+    "診断情報",
+    "スクリーンショット"
+   ],
+   "body": "::: columns desktopcomputer iphone\n## デスクトップから\n\n1. **ヘルプ**メニューから**サポートを受ける…**を選択します。ベータ版の期間中は、メニューバーの**フィードバック**をクリックすることもできます。\n2. 起きたことや、希望することを書きます。\n3. 返信用のメールアドレスを入力します。\n4. **送信**をクリックします。\n\n**スクリーンショットを含める**を使うと、ウインドウを開く直前のデスクトップとiPhoneの画面の画像が添付されます。個人的な内容が写っている場合はオフにしてください。**診断情報を含める**を使うと、iPhone、ディスプレイ、マウス、キーボードの詳細が追加されます。原因の特定に役立つので、できればオンのままにしてください。\n\n## ディスプレイが使えないときはiPhoneから\n\n1. iPhoneでExpanseOSを開きます。\n2. **ヘルプ**、**サポートに問い合わせ**の順にタップします。\n3. 接続方法を選び、メールアドレスとメッセージを入力します。\n4. **送信**をタップします。\n:::\n\n## 問題の解決にご協力ください\n\n- 問題が起きたら、すぐにフィードバックを送ってください。\n- 何をしたか、どうなると思ったか、実際はどうなったかを書いてください。\n- 毎回起きるのか、ときどきなのかを書いてください。\n- ディスプレイの問題の場合は、ディスプレイとアダプタやドックの名前を書いてください。\n\n返信はメールで行います。\n\n::: more\n関連: [ExpanseOSのプライバシー](expanseos://guide/privacy)\n:::\n"
+  }
+ ],
+ "images": {
+  "hero-desktop.jpg": {
+   "path": "images/en/hero-desktop.jpg",
+   "sha256": "372c8c599579d01b4103cd44a614864baece65534dc38df48bea011ab3022759",
+   "bytes": 272212
+  },
+  "welcome-continue.png": {
+   "path": "images/ja/welcome-continue.png",
+   "sha256": "009ab2279bd60878f68a19a0ccd381d12e8bc0cb1de22926ad429e9372a06976",
+   "bytes": 87352
+  },
+  "welcome-files.png": {
+   "path": "images/ja/welcome-files.png",
+   "sha256": "fb578d2cf05eaf4d04ae820a20afb0b34c0280124e74b0dcefde477b6717067d",
+   "bytes": 114372
+  },
+  "welcome-launcher.png": {
+   "path": "images/ja/welcome-launcher.png",
+   "sha256": "b1927e8b8bd8cc9f76fa64f31f7d98905a1ca1d995ccfd6fbc97ed8d82811609",
+   "bytes": 201483
+  },
+  "welcome-tiling.png": {
+   "path": "images/ja/welcome-tiling.png",
+   "sha256": "2e108c65f97db5fa3cf43c0495b73656a465447a86aeb08e761b8ffc82a66824",
+   "bytes": 590847
+  },
+  "welcome-trackpad.png": {
+   "path": "images/ja/welcome-trackpad.png",
+   "sha256": "27c9c56f5e00f3cc2512e80656c402e863719bcc2a600bf4c46460df07893671",
+   "bytes": 52683
+  },
+  "welcome-web-apps.png": {
+   "path": "images/ja/welcome-web-apps.png",
+   "sha256": "25eb6a7862623ac28478bdc799666c00f9ab1a7e259392bda671e3f2d577cb6c",
+   "bytes": 467964
+  }
+ },
+ "sections": [
+  {
+   "id": "get-started",
+   "title": "はじめに",
+   "symbol": "sparkles"
+  },
+  {
+   "id": "displays",
+   "title": "ディスプレイを接続する",
+   "symbol": "display"
+  },
+  {
+   "id": "input",
+   "title": "マウス、トラックパッド、キーボード",
+   "symbol": "computermouse"
+  },
+  {
+   "id": "windows",
+   "title": "ウインドウとデスクトップ",
+   "symbol": "macwindow.on.rectangle"
+  },
+  {
+   "id": "apps",
+   "title": "App",
+   "symbol": "square.grid.2x2"
+  },
+  {
+   "id": "web",
+   "title": "Web、Webアプリ、パスワード",
+   "symbol": "globe"
+  },
+  {
+   "id": "iphone",
+   "title": "接続中のiPhone",
+   "symbol": "iphone"
+  },
+  {
+   "id": "troubleshooting",
+   "title": "問題を解決する",
+   "symbol": "wrench.and.screwdriver"
+  },
+  {
+   "id": "limits",
+   "title": "iPhoneでできないこと",
+   "symbol": "hand.raised"
+  },
+  {
+   "id": "support",
+   "title": "プライバシーとサポート",
+   "symbol": "questionmark.bubble"
+  }
+ ]
+}

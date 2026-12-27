@@ -10,6 +10,7 @@ If windows don't follow your drag, see [Windows won't move](expanseos://guide/wi
 
 ## Put two windows side by side
 
+::: beside
 1. Drag a window by its title bar until the pointer reaches the left or right edge of the display.
 2. When a preview appears, let go.
 3. Do the same with the other window on the opposite side.
@@ -17,6 +18,7 @@ If windows don't follow your drag, see [Windows won't move](expanseos://guide/wi
 Drag the handle between them to resize both at once.
 
 ![A browser window and a Notes window tiled side by side](welcome-tiling.png)
+:::
 
 ## Fill the display
 
@@ -35,10 +37,12 @@ Press **⌃⌘F** (Ctrl+Win+F), or choose **Enter Full Screen** from the Window 
 
 ## Minimize, close and tidy up
 
+::: cards 2 minus.square xmark.square square.grid.2x2 rectangle.stack.badge.minus
 - **Minimize:** click **–**, or press **⌥H** (Alt+H). Click the window in the Dock to bring it back.
 - **Close:** press **⌘W** (Win+W).
 - **Tidy all windows:** choose **Window › Tidy Windows**.
 - **Close everything:** choose **Window › Close All Windows**.
+:::
 
 ## Find another window
 

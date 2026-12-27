@@ -1,0 +1,1179 @@
+{
+ "format": 1,
+ "language": "nl",
+ "articles": [
+  {
+   "id": "welcome",
+   "section": "get-started",
+   "title": "Welkom bij ExpanseOS",
+   "summary": "Wat ExpanseOS is, en een korte route langs de eerste dingen om te proberen.",
+   "tags": [
+    "start",
+    "beginnen",
+    "uitleg",
+    "tutorial",
+    "introductie",
+    "overzicht",
+    "handleiding"
+   ],
+   "body": "::: hero\n![Het bureaublad van ExpanseOS op een monitor, met een browser, een notitie en het venster Bestanden](hero-desktop.jpg)\n![De iPhone als trackpad](welcome-trackpad.png)\n\n## Denk verder dan *je telefoon.*\n\n[De basis leren](expanseos://guide/learn-the-basics)\n:::\n\nExpanseOS maakt van je iPhone een desktopcomputer. Sluit een monitor of tv aan en je krijgt vensters, een Dock, een menubalk, bestanden en een volwaardige bureaubladbrowser, allemaal op je iPhone.\n\n## Probeer dit eerst\n\n::: cards 3 hand.tap square.grid.3x3 rectangle.split.2x1 folder contextualmenu.and.cursorarrow paintbrush\n- **[Aanwijzen en klikken](expanseos://guide/learn-the-basics):** Schuif met een vinger over je iPhone om de aanwijzer te bewegen. Tik om te klikken.\n- **[Een app openen](expanseos://guide/launcher-and-dock):** De Launcher toont alle apps. Druk op **⌥Spatiebalk** (Alt+spatiebalk) om hem te openen.\n- **[Twee vensters naast elkaar](expanseos://guide/move-and-arrange-windows):** Sleep de vensters aan hun titelbalk naar tegenover elkaar liggende randen.\n- **[Je bestanden bekijken](expanseos://guide/files):** In Bestanden staan je documenten, downloads en cloudmappen.\n- **[Klik overal met rechts](expanseos://guide/learn-the-basics):** Tik met twee vingers om te zien wat je ermee kunt doen.\n- **[Maak het van jou](expanseos://guide/personalize-your-desktop):** Kies een achtergrond, een accentkleur en donker of licht.\n:::\n\n## Zoek een onderwerp\n\n::: topics\n:::\n\n## Goed om te weten\n\n::: cards 3 iphone bolt square.grid.2x2\n- **Houd ExpanseOS open:** Als je op je iPhone naar een andere app gaat, toont iOS die app op de monitor.\n- **Laad op tijdens het werken:** Gebruik een adapter of hub met een oplaadpoort.\n- **[Je iPhone-apps](expanseos://guide/iphone-apps-on-the-monitor):** iOS laat ze niet binnen ExpanseOS draaien. Lees waarom, en wat je in plaats daarvan kunt gebruiken.\n:::\n"
+  },
+  {
+   "id": "learn-the-basics",
+   "section": "get-started",
+   "symbol": "hand.tap",
+   "title": "De basis leren",
+   "summary": "Aanwijzen, klikken, typen, een app openen en teruggaan naar je bureaublad.",
+   "tags": [
+    "klikken",
+    "tikken",
+    "slepen",
+    "scrollen",
+    "rechtsklik",
+    "rechtermuisknop",
+    "typen",
+    "uitleg",
+    "tutorial",
+    "beginner"
+   ],
+   "body": "Je bedient het bureaublad op je monitor vanaf het scherm van je iPhone, dat werkt als de trackpad van een laptop.\n\n::: beside\n![De iPhone-trackpad met de knoppen Klik en Klik met rechts eronder](welcome-trackpad.png)\n\n## Aanwijzen en klikken\n\n- **De aanwijzer bewegen:** schuif met één vinger.\n- **Klikken:** tik met één vinger of druk op **Klik** onder de trackpad.\n- **Met rechts klikken:** tik met twee vingers of druk op **Klik met rechts**.\n- **Slepen:** houd **Klik** ingedrukt en schuif met een andere vinger over de trackpad.\n- **Scrollen:** schuif met twee vingers omhoog of omlaag.\n\nHeb je een muis? Zie [Een muis verbinden](expanseos://guide/connect-a-mouse).\n\n## Typen\n\n1. Klik waar je wilt typen, bijvoorbeeld in een notitie of in de adresbalk van de browser.\n2. Verschijnt het iPhone-toetsenbord niet, tik dan op **Toetsenbord** onder de trackpad.\n3. Typ op je iPhone. De tekst verschijnt op de monitor.\n\nIs er een toetsenbord verbonden? Typ dan gewoon. De tekst gaat naar het voorste venster.\n:::\n\n## Een app openen en sluiten\n\n1. Klik op een app in het Dock, of open de [Launcher](expanseos://launcher) met **⌥Spatiebalk** (Alt+spatiebalk) en klik daar op een app.\n2. Klik op **–** in de titelbalk om het venster op te bergen. Het wacht in het Dock.\n3. Druk op **⌘W** (Win+W) om het venster te sluiten.\n4. Druk op **⌥Q** (Alt+Q) om de app te stoppen.\n\n> Gebruik niet ⌘Q (Win+Q). Je iPhone houdt die toetsencombinatie voor zichzelf en gaat naar het beginscherm.\n\n## Klik met rechts voor meer\n\nKlik met rechts op het bureaublad, op een app in het Dock, op de titelbalk van een venster of op een bestand. Het menu toont wat je ermee kunt doen.\n\n::: more\nVolgende: [De weg vinden](expanseos://guide/find-your-way-around)\n:::\n"
+  },
+  {
+   "id": "find-your-way-around",
+   "section": "get-started",
+   "symbol": "map",
+   "title": "De weg vinden",
+   "summary": "De menubalk, het Dock, de Launcher en wat er op je iPhone-scherm staat.",
+   "tags": [
+    "menubalk",
+    "menu balk",
+    "statussymbolen",
+    "bureaublad",
+    "dock",
+    "snelle instellingen",
+    "onderdelen"
+   ],
+   "body": "Het bureaublad bestaat uit drie delen: de menubalk bovenaan, het Dock en daartussen de ruimte voor je vensters.\n\n## De menubalk\n\n- **Menu ExpanseOS (logo)**, linksboven: deze Gebruikershandleiding, Vraag om support, Systeeminstellingen, Vergrendel nu, Bewaarde bureaubladen, Forceer stop en Zet scherm in slaapstand.\n- **Appmenu’s**, ernaast: de menu’s van de voorste app, en een menu **Venster** om vensters te ordenen.\n- **Help**, het laatste menu: typ een woord om in deze handleiding te zoeken, open de hulp voor de voorste app of vraag om support. Op een klein scherm staat het mogelijk onder **•••**.\n- **Symbolen rechts:** de Launcher, bureaubladen, muis of trackpad, toetsenbord, geluid, netwerk, batterij, Snelle instellingen, de klok en de bel voor meldingen. Laat de aanwijzer op een symbool rusten om de naam te zien, of klik erop om het te openen.\n\n**Snelle instellingen** bevat donker of licht, de accentkleur en de interfacegrootte.\n\n::: columns dock.rectangle square.grid.3x3 desktopcomputer\n## Het Dock\n\nHet Dock bevat je favoriete apps, de geopende apps, geminimaliseerde vensters, je downloads en de prullenmand. Zie [De Launcher en het Dock gebruiken](expanseos://guide/launcher-and-dock).\n\n## De Launcher\n\nDe [Launcher](expanseos://launcher) toont alle apps en heeft een zoekveld. Druk op **⌥Spatiebalk** (Alt+spatiebalk) om hem te openen of te sluiten.\n\n## Het bureaublad\n\nJe kunt apps, bestanden en mappen op het bureaublad bewaren. Klik met rechts op een lege plek om de achtergrond te wijzigen of de symbolen op te ruimen. Sleep een kader om meerdere symbolen heen om ze te selecteren.\n:::\n\n## Je iPhone-scherm\n\n- Het grote vlak is de trackpad, met daaronder **Klik** en **Klik met rechts**.\n- **Toetsenbord** toont of verbergt het iPhone-toetsenbord. De knop ernaast opent de Launcher.\n- Het **tandwiel** opent de snelle instellingen, met onder meer de schermschaal en overscan als het beeld niet op je scherm past.\n\nAlle instellingen vind je in [Instellingen](expanseos://app/com.pocketdesktop.system) op de monitor. Kies **Systeeminstellingen…** in het menu ExpanseOS.\n"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "section": "get-started",
+   "symbol": "command",
+   "title": "Toetsencombinaties",
+   "summary": "De combinaties die handig zijn om te kennen, voor Mac- en Windows-toetsenborden.",
+   "tags": [
+    "sneltoetsen",
+    "toetsen",
+    "shortcuts",
+    "hotkeys",
+    "command",
+    "alt",
+    "windows-toets",
+    "schermafbeelding",
+    "screenshot"
+   ],
+   "body": "Op een Windows-toetsenbord is **⌘** de Windows-toets, **⌥** is Alt, **⌃** is Ctrl en **⇧** is Shift.\n\n## Apps en vensters\n\n| Combinatie | Windows-toetsenbord | Wat het doet |\n|---|---|---|\n| **⌥Spatiebalk** | Alt+spatiebalk | De Launcher openen of sluiten |\n| **⌥Tab** | Alt+Tab | Wisselen van app |\n| **⌥`** | Alt en de toets boven Tab | Het volgende venster naar voren halen |\n| **⌘N** | Win+N | Nieuw venster in de meeste apps, een nieuwe notitie in Notities |\n| **⌘W** | Win+W | Het venster sluiten, of het tabblad in de browser |\n| **⌥H** | Alt+H | Het venster minimaliseren |\n| **⌥Q** | Alt+Q | De app stoppen |\n| **⌃F** | Ctrl+F | Het scherm vullen, druk nogmaals om te herstellen |\n| **⌃⌘F** | Ctrl+Win+F | Volledig scherm openen of sluiten |\n\n## Het bureaublad\n\n| Combinatie | Windows-toetsenbord | Wat het doet |\n|---|---|---|\n| **⌃↑** | Ctrl+↑ | Je bureaubladen tonen |\n| **⌃←** en **⌃→** | Ctrl+← en Ctrl+→ | Naar het vorige of volgende bureaublad |\n| **⌥⌘N** | Alt+Win+N | Berichtencentrum openen |\n| **⌥⌘L** | Alt+Win+L | Het bureaublad vergrendelen |\n| **⌥⌘Esc** | Alt+Win+Esc | Forceer stop |\n| **⌃⇧⌘3** | Ctrl+Shift+Win+3 | Schermafbeelding van het bureaublad |\n| **⌃⇧⌘4** | Ctrl+Shift+Win+4 | Schermafbeelding van een gebied |\n| **F5** | F5 | Dicteren starten of stoppen |\n\n## Tekst en bestanden\n\n| Combinatie | Windows-toetsenbord | Wat het doet |\n|---|---|---|\n| **⌘C**, **⌘X**, **⌘V** | Win+C, Win+X, Win+V | Kopiëren, knippen, plakken |\n| **⌘A** | Win+A | Alles selecteren |\n| **⌘Z** | Win+Z | Herstellen |\n| **Spatiebalk** | Spatiebalk | Snelle weergave van het geselecteerde bestand in Bestanden |\n| **⌘⌫** | Win+Backspace | Het geselecteerde bestand in Bestanden naar de prullenmand verplaatsen |\n\n## De browser\n\n| Combinatie | Windows-toetsenbord | Wat het doet |\n|---|---|---|\n| **⌘T** | Win+T | Nieuw tabblad |\n| **⇧⌘T** | Shift+Win+T | Het laatst gesloten tabblad opnieuw openen |\n| **⌘L** | Win+L | Naar de adresbalk |\n| **⌘F** | Win+F | Zoeken op de pagina |\n| **⌘R** | Win+R | Opnieuw laden |\n\n## Combinaties die je iPhone voor zichzelf houdt\n\niOS vangt een paar combinaties op voordat een app ze kan zien. Gebruik daarvoor deze:\n\n::: cards 3\n- **⌥Q** in plaats van ⌘Q\n- **⌥H** in plaats van ⌘H\n- **⌥Tab** in plaats van ⌘Tab\n- **⌥Spatiebalk** in plaats van ⌘Spatiebalk\n- **⌥`** (Alt en de toets boven Tab) in plaats van ⌘ met dezelfde toets\n:::\n\nDe eigen toetsencombinaties van een app staan naast de opdrachten in zijn menu’s.\n"
+  },
+  {
+   "id": "what-you-need",
+   "section": "displays",
+   "symbol": "checklist",
+   "title": "Wat je nodig hebt",
+   "summary": "Een iPhone, een monitor of tv, en een manier om ze te verbinden.",
+   "tags": [
+    "vereisten",
+    "geschikt",
+    "compatibel",
+    "iOS 26",
+    "iOS-versie",
+    "ondersteund",
+    "iPhone-modellen",
+    "lightning",
+    "usb-c",
+    "iPhone 15"
+   ],
+   "body": "Je hebt drie dingen nodig: een iPhone met iOS 26 of nieuwer, een monitor, tv of projector, en een kabel, adapter of AirPlay om ze te verbinden. Een muis en toetsenbord zijn niet verplicht.\n\n::: flow iphone cable.connector display\n- iPhone\n- Kabel, hub of AirPlay\n- Monitor of tv\n:::\n\n## Hoe je iPhone verbinding maakt\n\nExpanseOS is geoptimaliseerd voor iPhone 15 en nieuwer.\n\n| Je iPhone | Hoe hij verbindt | Beeld |\n|---|---|---|\n| iPhone 15 en nieuwer met USB-C, behalve de modellen hieronder | USB-C-kabel, adapter van USB-C naar HDMI, of AirPlay | Tot 4K bij 60 Hz met een kabel |\n| iPhone Air, iPhone 17e, iPhone 16e | Alleen AirPlay | Hangt af van de tv of ontvanger |\n| iPhones met een Lightning-poort | Lightning Digital AV Adapter van Apple, of AirPlay | Tot 1080p met de adapter |\n\nDe iPhone Air, iPhone 17e en iPhone 16e hebben een USB-C-poort, maar die verstuurt geen video. Een kabel naar een monitor werkt niet bij deze modellen.\n\nOudere iPhones kunnen trager aanvoelen met veel vensters open.\n\n::: columns display keyboard bolt\n## Je scherm\n\nElke monitor, tv of projector met HDMI werkt met de juiste adapter. Veel monitoren hebben ook een USB-C-ingang. iPhone kan één extern scherm tegelijk gebruiken.\n\n## Muis en toetsenbord\n\nJe hebt ze niet nodig. Je iPhone is de trackpad en het toetsenbord. Heb je een Bluetooth- of USB-muis en -toetsenbord, dan kun je die ook gebruiken.\n\n## Stroom\n\nEen scherm aansturen kost meer batterij dan gewoon iPhone-gebruik. Kies voor langere sessies een adapter of hub met een oplaadpoort.\n:::\n\n::: more\nVolgende: [Een scherm verbinden](expanseos://guide/connect-a-display) of [Een adapter, hub of dock kiezen](expanseos://guide/adapters-hubs-and-docks)\n:::\n"
+  },
+  {
+   "id": "connect-a-display",
+   "section": "displays",
+   "symbol": "display",
+   "title": "Een scherm verbinden",
+   "summary": "Sluit een monitor, tv of projector aan met USB-C of HDMI.",
+   "tags": [
+    "monitor",
+    "tv",
+    "projector",
+    "beamer",
+    "kabel",
+    "hdmi",
+    "usb-c",
+    "extern scherm",
+    "aansluiten"
+   ],
+   "body": "Open ExpanseOS op je iPhone en sluit dan de kabel aan. Je bureaublad verschijnt op het scherm en je iPhone wordt de trackpad en het toetsenbord.\n\nDe iPhone Air, iPhone 17e en iPhone 16e kunnen geen video via een kabel versturen. Gebruik in plaats daarvan [AirPlay](expanseos://guide/use-airplay).\n\n::: columns cable.connector tv\n## Verbinden met USB-C\n\n1. Verbind je iPhone met het scherm via een USB-C-kabel die video ondersteunt, of via een dock met een beelduitgang.\n2. Zet het scherm aan en kies de USB-C-ingang of de ingang van het dock.\n3. Houd ExpanseOS open op je iPhone terwijl het bureaublad verschijnt.\n\n> Sommige USB-C-kabels laden alleen op. Verschijnt er niets, probeer dan een kabel die video ondersteunt.\n\n## Verbinden met HDMI\n\n1. Steek een [adapter](expanseos://guide/adapters-hubs-and-docks) in je iPhone: een adapter van USB-C naar HDMI, of de Lightning Digital AV Adapter van Apple voor een iPhone met een Lightning-poort.\n2. Leg een HDMI-kabel van de adapter naar het scherm.\n3. Zet het scherm aan en kies die HDMI-ingang.\n4. Houd ExpanseOS open op je iPhone terwijl het bureaublad verschijnt.\n:::\n\n## Terwijl je verbonden bent\n\n::: cards 3 iphone display powerplug\n- **Houd ExpanseOS vooraan op je iPhone.** Komt een andere iPhone-app naar voren, dan neemt iOS de monitor terug. Open ExpanseOS opnieuw om terug te gaan naar je bureaublad.\n- **Eén scherm tegelijk.** iPhone ondersteunt één extern scherm.\n- **Trek de stekker eruit wanneer je wilt.** Zie [Loskoppelen en doorgaan](expanseos://guide/unplug-and-continue).\n:::\n\n::: more\nBlijft het scherm zwart, zie dan [Geen beeld op het scherm](expanseos://guide/no-picture). Past het beeld niet, zie dan [Resolutie en grootte wijzigen](expanseos://guide/resolution-and-size).\n:::\n"
+  },
+  {
+   "id": "adapters-hubs-and-docks",
+   "section": "displays",
+   "symbol": "cable.connector",
+   "title": "Een adapter, hub of dock kiezen",
+   "summary": "Waar je op moet letten voor beeld, stroom en USB-poorten.",
+   "tags": [
+    "dongle",
+    "verloopstekker",
+    "displayport",
+    "displaylink",
+    "alt mode",
+    "hdmi",
+    "opladen",
+    "pd",
+    "usb-hub"
+   ],
+   "body": "Kies voor een iPhone met USB-C een hub of dock die **DisplayPort Alt Mode** ondersteunt en een oplaadpoort heeft. Gebruik voor een iPhone met een Lightning-poort de Lightning Digital AV Adapter van Apple.\n\n## iPhone met USB-C\n\nLet hierop op de doos of in de specificaties:\n\n- **DisplayPort Alt Mode**, soms geschreven als \"DP Alt Mode\". Zo verstuurt iPhone video via USB-C.\n- **HDMI 2.0** of nieuwer, als je 4K bij 60 Hz wilt.\n- **Een USB-C-oplaadpoort**, vaak aangeduid met \"PD\" of \"power pass-through\", zodat je iPhone oplaadt terwijl je werkt.\n- **USB-poorten**, als je een muis of toetsenbord wilt aansluiten.\n\nEen eenvoudige adapter van USB-C naar HDMI is genoeg als je niet hoeft op te laden en geen USB-poorten nodig hebt.\n\n> Docks die **DisplayLink** gebruiken, werken niet met iPhone. Ze hebben een stuurprogramma nodig dat niet op iOS kan worden geïnstalleerd.\n\nDe iPhone Air, iPhone 17e en iPhone 16e kunnen geen video via USB-C versturen, dus geen enkele adapter of dock geeft er beeld mee. Gebruik [AirPlay](expanseos://guide/use-airplay).\n\n## iPhone met een Lightning-poort\n\nDe Lightning Digital AV Adapter van Apple heeft een HDMI-poort voor het scherm en een Lightning-poort om op te laden. iOS beperkt het beeld tot 1080p.\n\n## Een muis of toetsenbord op de hub\n\nSluit een USB-muis of -toetsenbord aan op de USB-poort van de hub. Koppelen is niet nodig. Voor een muis moet AssistiveTouch wel aan staan. Zie [Een muis verbinden](expanseos://guide/connect-a-mouse).\n\n::: more\nVolgende: [Een scherm verbinden](expanseos://guide/connect-a-display)\n:::\n"
+  },
+  {
+   "id": "use-airplay",
+   "section": "displays",
+   "symbol": "airplay.video",
+   "title": "AirPlay gebruiken",
+   "summary": "Verbind zonder kabel met een Apple TV, een Mac of een tv die AirPlay ondersteunt.",
+   "tags": [
+    "draadloos",
+    "synchrone weergave",
+    "screen mirroring",
+    "apple tv",
+    "smart tv",
+    "chromecast",
+    "casten"
+   ],
+   "body": "Met AirPlay verschijnt je bureaublad zonder kabel op een Apple TV, een Mac of een tv die AirPlay ondersteunt.\n\n1. Zorg dat je iPhone en de tv of Mac op hetzelfde wifinetwerk zitten.\n2. Open ExpanseOS op je iPhone.\n3. Open het bedieningspaneel: veeg omlaag vanuit de rechterbovenhoek van je iPhone.\n4. Tik op **Synchrone weergave** en kies je Apple TV, Mac of tv.\n5. Toont het scherm een code, voer die dan in op je iPhone.\n6. Ga terug naar ExpanseOS en houd het open.\n\n## De verbinding verbreken\n\nOpen het bedieningspaneel, tik op **Synchrone weergave** en tik op **Stop synchrone weergave**.\n\n## Wat je kunt verwachten\n\n- **De aanwijzer kan trager aanvoelen dan met een kabel**, omdat het beeld via wifi gaat. Een verbinding van USB-C naar HDMI reageert het snelst, als je iPhone dat ondersteunt.\n- **Sommige tv’s snijden de randen van het beeld af.** Zie [Resolutie en grootte wijzigen](expanseos://guide/resolution-and-size).\n\n## Kan ik Chromecast gebruiken?\n\nNee. De synchrone weergave van iPhone werkt met AirPlay, en een Chromecast ontvangt geen AirPlay. Gebruik een kabel, een Apple TV of een tv die AirPlay ondersteunt.\n"
+  },
+  {
+   "id": "resolution-and-size",
+   "section": "displays",
+   "symbol": "arrow.up.left.and.arrow.down.right",
+   "title": "Resolutie en grootte wijzigen",
+   "summary": "Maak tekst groter of kleiner, en los op dat het beeld niet past.",
+   "tags": [
+    "schaal",
+    "zoom",
+    "tekstgrootte",
+    "lettergrootte",
+    "overscan",
+    "ultrawide",
+    "breedbeeld",
+    "4k",
+    "uitgerekt",
+    "afgesneden"
+   ],
+   "body": "Wil je menu’s, knoppen en tekst groter of kleiner maken? Open [Scherm en weergave](expanseos://settings/display) en kies een grootte bij **Interfacegrootte**.\n\n## Alles groter of kleiner maken\n\n**Interfacegrootte** verandert alleen de knoppen en tekst van het bureaublad zelf. Zo schaal je alles, ook webpagina’s:\n\n1. Open [Scherm en weergave](expanseos://settings/display).\n2. Zoek bij **Geavanceerde instellingen** naar **Schermschaal**.\n3. Wijzig **Schaal**. ExpanseOS onthoudt dit voor dit scherm.\n\nJe kunt beide ook op je iPhone wijzigen. Tik op het tandwiel.\n\n## De resolutie wijzigen\n\n1. Open [Scherm en weergave](expanseos://settings/display).\n2. Kies onder **Scherm** een grootte naast **Resolutie**. Dit menu verschijnt als je scherm meer dan één grootte biedt.\n3. Klik op **Behoud** als het beeld er goed uitziet. Doe je niets, dan komt na 15 seconden de oude resolutie terug.\n\niPhone verstuurt maximaal 4K. iPhones met een Lightning-poort versturen maximaal 1080p.\n\n> iOS kan een grootte tonen waar je scherm vervolgens niet naar overschakelt. Verandert er niets, kies dan een andere.\n\n## De randen zijn afgesneden\n\nSommige tv’s snijden een deel van het beeld af. Verhoog bij **Overscanmarge** de **Veilige marge** tot je het hele bureaublad ziet.\n\n## Het beeld is uitgerekt op een ultrawide scherm\n\niPhone verstuurt geen beeld dat breder is dan 16:9, dus een ultrawide scherm rekt het uit. Dit is een beperking van iOS. Je kunt het op twee manieren oplossen:\n\n- Kies bij **Monitorvorm** de vorm van je scherm. Het bureaublad vult het dan in de juiste verhoudingen, maar tekst en afbeeldingen zijn iets minder scherp.\n- Stel in het menu van het scherm zelf de beeldverhouding in op 16:9. Je krijgt een scherper beeld met zwarte balken aan de zijkanten.\n"
+  },
+  {
+   "id": "iphone-trackpad-and-keyboard",
+   "section": "input",
+   "symbol": "iphone",
+   "title": "Je iPhone als trackpad en toetsenbord",
+   "summary": "Gebaren, typen en de snelheid van de aanwijzer aanpassen.",
+   "tags": [
+    "gebaren",
+    "vegen",
+    "knijpen",
+    "zoomen",
+    "touchpad",
+    "schermtoetsenbord",
+    "dicteren"
+   ],
+   "body": "::: beside\nAls er een scherm is verbonden, is je iPhone-scherm een trackpad. Eronder staan knoppen voor het toetsenbord en de Launcher.\n\n![De iPhone-trackpad met de knoppen Klik en Klik met rechts eronder](welcome-trackpad.png)\n\n## Trackpadgebaren\n\n| Om dit te doen | Doe je dit |\n|---|---|\n| De aanwijzer bewegen | Schuif met één vinger |\n| Klikken | Tik met één vinger of druk op **Klik** |\n| Met rechts klikken | Tik met twee vingers of druk op **Klik met rechts** |\n| Slepen | Houd **Klik** ingedrukt en schuif met een andere vinger |\n| Scrollen | Schuif met twee vingers |\n| Zoomen | Knijp met twee vingers |\n| Wisselen van app | Veeg met drie vingers naar links of rechts |\n| Het bureaublad tonen | Veeg met drie vingers omhoog. Veeg nog een keer omhoog om je vensters terug te halen |\n:::\n\n## Typen met het iPhone-toetsenbord\n\n1. Klik op de monitor waar je wilt typen.\n2. Verschijnt het toetsenbord niet, tik dan op **Toetsenbord** op je iPhone.\n3. Tik op **Verberg toetsenbord** als je klaar bent.\n\nIs er een toetsenbord verbonden, dan staat op de knop **Toetsenbord verbonden** en typ je op dat toetsenbord.\n\n## De snelheid van de aanwijzer wijzigen\n\n1. Open [Invoer en toetsenbord](expanseos://settings/input).\n2. Wijzig onder **Trackpad** de **Snelheid**.\n3. Wijzig **Versnelling** om te kiezen hoeveel sneller de aanwijzer gaat als je je vinger snel beweegt.\n\nZet **Natuurlijk scrollen** aan of uit om de richting te veranderen waarin pagina’s bewegen.\n\nJe komt ook bij deze instellingen door in de menubalk op het trackpadsymbool te klikken.\n"
+  },
+  {
+   "id": "connect-a-mouse",
+   "section": "input",
+   "symbol": "computermouse",
+   "title": "Een muis verbinden",
+   "summary": "Zet AssistiveTouch aan en koppel dan je muis of sluit hem aan.",
+   "tags": [
+    "bluetooth-muis",
+    "draadloze muis",
+    "aanwijzer",
+    "cursor",
+    "AssistiveTouch",
+    "snelheid",
+    "scrollwiel",
+    "magic mouse"
+   ],
+   "body": "Op een iPhone moet AssistiveTouch aan staan om een muis te gebruiken. Zet het eerst aan en koppel de muis daar.\n\n## AssistiveTouch aanzetten\n\n1. Open op je iPhone **Instellingen › Toegankelijkheid › Aanraken › AssistiveTouch**.\n2. Zet **AssistiveTouch** aan.\n\n## De muis verbinden\n\n**USB-muis:** sluit hem aan op je hub of dock. Koppelen is niet nodig.\n\n**Bluetooth-muis:**\n\n1. Zet de muis in de koppelmodus. Vaak zit er een knop aan de onderkant.\n2. Open op je iPhone **Instellingen › Toegankelijkheid › Aanraken › AssistiveTouch › Apparaten › Bluetooth-apparaten**.\n3. Tik op je muis.\n\n> Koppel de muis in AssistiveTouch, niet in Instellingen › Bluetooth.\n\n## Aanbevolen instellingen\n\nOp dezelfde pagina van AssistiveTouch:\n\n::: cards 2 hand.tap timer circle.circle tortoise\n- **Voer aanraakgebaren uit:** uit. Staat dit aan, dan bewegen vensters soms niet en kan slepen het bedieningspaneel of Siri op je iPhone openen.\n- **Stilhoudbediening:** uit, zodat de aanwijzer niet vanzelf klikt.\n- **Toon menu altijd:** uit, zodat de ronde knop alleen verschijnt als er een muis is verbonden.\n- **Snelheid aanwijzer:** de laagste. Is dat te traag, verhoog hem dan een beetje.\n:::\n\nStel daarna de gewenste snelheid in bij [Invoer en toetsenbord](expanseos://settings/input), onder **Muis**. Daar wijzig je ook de wielsnelheid en de scrollrichting. Het onderdeel Muis verschijnt als er een muis is verbonden.\n\n## Wat je kunt verwachten\n\n- Op je iPhone-scherm verschijnt ook een kleine cursor.\n- Waar de ronde AssistiveTouch-knop staat, werkt een rechtsklik als een gewone klik. Sleep de knop naar de rechteronderhoek zodat hij niet in de weg zit.\n- De thuisbalk is verborgen als er een muis is verbonden, zodat je met de muis niet per ongeluk uit ExpanseOS veegt.\n\n## Apple Magic Mouse\n\nDe eerste Magic Mouse, met vervangbare batterijen, beweegt en klikt maar scrollt niet. Nieuwere modellen maken geen verbinding met iPhone. Een muis met een scrollwiel is een betere keuze.\n\n::: more\nWerkt er iets niet goed, zie dan [De muis werkt niet](expanseos://guide/mouse-not-working) of [Vensters bewegen niet](expanseos://guide/windows-wont-move).\n:::\n"
+  },
+  {
+   "id": "connect-a-keyboard",
+   "section": "input",
+   "symbol": "keyboard",
+   "title": "Een toetsenbord verbinden",
+   "summary": "Koppel een Bluetooth-toetsenbord of sluit een USB-toetsenbord aan.",
+   "tags": [
+    "bluetooth-toetsenbord",
+    "typen",
+    "windows-toetsenbord",
+    "taal",
+    "spelling",
+    "spellingcontrole",
+    "dicteren"
+   ],
+   "body": "Koppel een Bluetooth-toetsenbord in Instellingen op je iPhone, of sluit een USB-toetsenbord aan op je hub. Alles wat je typt, gaat naar het voorste venster.\n\n::: columns keyboard cable.connector\n## Een Bluetooth-toetsenbord koppelen\n\n1. Zet het toetsenbord in de koppelmodus. Bij veel toetsenborden houd je de Bluetooth-toets ingedrukt tot het lampje knippert.\n2. Open op je iPhone **Instellingen › Bluetooth**.\n3. Tik op je toetsenbord.\n4. Wordt er om een code gevraagd, typ die dan op het toetsenbord en druk op Return.\n\n## Een USB-toetsenbord aansluiten\n\nSluit het aan op een USB-poort van je hub of dock. Koppelen is niet nodig.\n:::\n\n## Mac- en Windows-toetsenborden\n\nBeide werken. Op een Windows-toetsenbord is de Windows-toets **⌘**, Alt is **⌥** en Ctrl is **⌃**. Kopiëren met ⌘C is dus Win+C. Zie [Toetsencombinaties](expanseos://guide/keyboard-shortcuts).\n\n## Van taal wisselen tijdens het typen\n\nHeeft je iPhone toetsenborden voor meer dan één taal, druk dan op **⌃Spatiebalk** (Ctrl+spatiebalk) om naar de volgende te gaan.\n\n## De spelling controleren\n\n1. Open [Invoer en toetsenbord](expanseos://settings/input).\n2. Zet onder **Spelling** **Controleer de spelling tijdens het typen** aan.\n3. Kies een **Spellingtaal**, of laat die je iPhone volgen.\n\nExpanseOS stelt verbeteringen voor. Het past je tekst niet vanzelf aan.\n\n## Dicteren\n\nDruk op **F5** om te beginnen met dicteren en druk nogmaals om te stoppen. Doet F5 op jouw toetsenbord iets anders, kies dan **Venster › Start dicteren** in de menubalk.\n\n::: more\nDoet een toets niets of typt hij het verkeerde teken, zie dan [Toetsen ontbreken of kloppen niet](expanseos://guide/keys-missing-or-wrong).\n:::\n"
+  },
+  {
+   "id": "bluetooth-devices",
+   "section": "input",
+   "symbol": "antenna.radiowaves.left.and.right",
+   "title": "Bluetooth-apparaten verbinden",
+   "summary": "Waar je toetsenborden, muizen, gamecontrollers en koptelefoons koppelt.",
+   "tags": [
+    "koppelen",
+    "verbinden",
+    "koptelefoon",
+    "oordopjes",
+    "airpods",
+    "draadloos",
+    "instellingen"
+   ],
+   "body": "Bluetooth-apparaten maken verbinding met je iPhone, dus je koppelt ze in Instellingen op je iPhone. Daarna kan ExpanseOS ze gebruiken.\n\n| Apparaat | Waar je het op je iPhone koppelt |\n|---|---|\n| Toetsenbord | Instellingen › Bluetooth |\n| Muis | Instellingen › Toegankelijkheid › Aanraken › AssistiveTouch › Apparaten › Bluetooth-apparaten |\n| Gamecontroller | Instellingen › Bluetooth |\n| Koptelefoons en speakers | Instellingen › Bluetooth |\n\n## Een apparaat koppelen\n\n1. Zet het apparaat in de koppelmodus. Weet je niet hoe, kijk dan in de gebruiksaanwijzing.\n2. Open op je iPhone de plek uit de tabel.\n3. Tik op de naam van het apparaat als die verschijnt.\n\n> De muis is de uitzondering. iPhone behandelt die als een toegankelijkheidsapparaat, dus je koppelt hem in AssistiveTouch.\n\nAls je Instellingen opent, toont iOS dat op de monitor in plaats van je bureaublad. Open ExpanseOS opnieuw en je bureaublad komt terug.\n\n## Controleren of het verbonden is\n\nOpen [Invoer en toetsenbord](expanseos://settings/input). Onder **Apparaten** zie je of er een muis en een toetsenbord zijn verbonden.\n\n::: more\nMeer over elk apparaat: [Een muis verbinden](expanseos://guide/connect-a-mouse), [Een toetsenbord verbinden](expanseos://guide/connect-a-keyboard), [Een gamecontroller gebruiken](expanseos://guide/game-controllers)\n:::\n"
+  },
+  {
+   "id": "game-controllers",
+   "section": "input",
+   "symbol": "gamecontroller",
+   "title": "Een gamecontroller gebruiken",
+   "summary": "Speel browsergames met een echte controller, of gebruik je iPhone als controller.",
+   "tags": [
+    "gamepad",
+    "controller",
+    "xbox",
+    "playstation",
+    "dualshock",
+    "joystick",
+    "gamen",
+    "spelletjes",
+    "touchcontroller"
+   ],
+   "body": "Je kunt games in de browser spelen met een Bluetooth-controller, of je iPhone als controller gebruiken.\n\n## Een Bluetooth-controller gebruiken\n\n1. Zet de controller in de koppelmodus. In de gebruiksaanwijzing lees je hoe.\n2. Open op je iPhone **Instellingen › Bluetooth** en tik op de controller.\n3. Open ExpanseOS opnieuw en klik op het venster van de game om het naar voren te halen.\n\nDe controller bedient de game in het voorste venster. Dit werkt met games op webpagina’s die controllers ondersteunen. Je verplaatst er niet de aanwijzer op het bureaublad mee.\n\n## Je iPhone als controller gebruiken\n\n1. Open de game in [Web](expanseos://app/com.pocketdesktop.web).\n2. Tik op je iPhone op **Controller**. Zie je die niet, tik dan op **•••** en daarna op **Gebruik als controller**.\n3. Draai je iPhone een kwartslag.\n\nWil je andere knoppen, tik dan op de bovenste balk op je iPhone en daarna op **Indelingen**. Er zijn indelingen voor racegames, shooters, vechtgames en retrogames.\n\nWil je de trackpad terug, houd dan de knop bovenaan in het midden van je iPhone-scherm ingedrukt.\n\n> De knop **Controller** verschijnt vanzelf bij Amazon Luna, NVIDIA GeForce NOW en Xbox Cloud Gaming. Gebruik bij andere games het menu •••.\n\nStaat er op je iPhone **Game niet in focus**, dan staat er een ander venster vóór de game. Tik op **Breng game naar voren**.\n\n::: more\nZie ook: [Cloudgames spelen](expanseos://guide/cloud-gaming)\n:::\n"
+  },
+  {
+   "id": "move-and-arrange-windows",
+   "section": "windows",
+   "symbol": "rectangle.split.2x1",
+   "title": "Vensters verplaatsen en ordenen",
+   "summary": "Verplaatsen, vergroten, tegelen, minimaliseren en volledig scherm.",
+   "tags": [
+    "tegelen",
+    "snappen",
+    "gesplitst scherm",
+    "split screen",
+    "naast elkaar",
+    "maximaliseren",
+    "volledig scherm",
+    "formaat wijzigen",
+    "minimaliseren"
+   ],
+   "body": "Sleep een venster aan de titelbalk om het te verplaatsen. Sleep een willekeurige rand om het formaat te wijzigen.\n\nVolgen vensters je sleepbeweging niet, zie dan [Vensters bewegen niet](expanseos://guide/windows-wont-move).\n\n## Twee vensters naast elkaar zetten\n\n::: beside\n1. Sleep een venster aan de titelbalk tot de aanwijzer de linker- of rechterrand van het scherm raakt.\n2. Verschijnt er een voorvertoning, laat dan los.\n3. Doe hetzelfde met het andere venster aan de andere kant.\n\nSleep de greep ertussen om beide tegelijk aan te passen.\n\n![Een browservenster en een venster van Notities naast elkaar](welcome-tiling.png)\n:::\n\n## Het scherm vullen\n\nDubbelklik op de titelbalk, klik op de maximaliseerknop of druk op **⌃F** (Ctrl+F). Doe het nog een keer om het venster te herstellen.\n\n## Een kant-en-klare indeling gebruiken\n\n1. Laat de aanwijzer rusten op de maximaliseerknop, naast **–**.\n2. Klik op een indeling: linker-, rechter-, bovenste of onderste helft, of twee, drie of vier vensters samen.\n\nDezelfde keuzes staan in het menu **Venster** en als je met rechts op een titelbalk klikt.\n\n## Volledig scherm openen\n\nDruk op **⌃⌘F** (Ctrl+Win+F) of kies **Volledig scherm openen** in het menu Venster. De menubalk en het Dock verdwijnen. Beweeg de aanwijzer naar de bovenrand om de menubalk te tonen. Druk nogmaals op de combinatie om te sluiten.\n\n## Minimaliseren, sluiten en opruimen\n\n::: cards 2 minus.square xmark.square square.grid.2x2 rectangle.stack.badge.minus\n- **Minimaliseren:** klik op **–** of druk op **⌥H** (Alt+H). Klik op het venster in het Dock om het terug te halen.\n- **Sluiten:** druk op **⌘W** (Win+W).\n- **Alle vensters ordenen:** kies **Venster › Orden vensters**.\n- **Alles sluiten:** kies **Venster › Sluit alle vensters**.\n:::\n\n## Een ander venster vinden\n\n- Met **⌥Tab** (Alt+Tab) wissel je van app. Houd ⌥ ingedrukt, druk op Tab tot je bij de app bent en laat dan los.\n- **⌥`** (Alt en de toets boven Tab) haalt het volgende venster naar voren.\n- Het menu **Venster** toont alle geopende vensters.\n"
+  },
+  {
+   "id": "launcher-and-dock",
+   "section": "windows",
+   "symbol": "dock.rectangle",
+   "title": "De Launcher en het Dock gebruiken",
+   "summary": "Open en vind apps en bestanden, en houd je favorieten bij de hand.",
+   "tags": [
+    "zoeken",
+    "spotlight",
+    "startmenu",
+    "taakbalk",
+    "app vastzetten",
+    "app openen",
+    "stoppen",
+    "afsluiten",
+    "geforceerd stoppen"
+   ],
+   "body": "Druk op **⌥Spatiebalk** (Alt+spatiebalk) om de [Launcher](expanseos://launcher) te openen. Hij toont alle apps en doorzoekt bijna alles op je bureaublad. Bewaar de apps die je het meest gebruikt in het Dock.\n\n## Iets vinden met de Launcher\n\n::: beside\n1. Druk op **⌥Spatiebalk** (Alt+spatiebalk) of klik op de Launcher in het Dock.\n2. Typ de naam van een app, bestand, map, contact, notitie, activiteit, herinnering of instelling.\n3. Kies met **↑** en **↓** een resultaat en druk op Return om het te openen.\n\nWil je een bestand in zijn map zien, druk dan op **⌘Return** (Win+Enter). Druk op **Esc** om de Launcher te sluiten.\n\n![Het zoeken in de Launcher met een app, een map en een bestand](welcome-launcher.png)\n\nTyp een som, zoals 18*24, om de uitkomst te zien. Druk op Return om die te kopiëren.\n\nDeel je je scherm, dan zijn persoonlijke resultaten zoals contacten en notities verborgen.\n:::\n\nSleep apps om de volgorde te wijzigen. Met **Voeg web-apps toe…** onderaan maak je van websites apps. Zie [Websites als apps gebruiken](expanseos://guide/web-apps).\n\n## Een app in het Dock houden\n\n- Sleep de app vanuit de Launcher naar het Dock, of\n- Open de app, klik met rechts op zijn symbool in het Dock en kies **Houd in Dock**.\n\nWil je hem eruit halen, klik er dan met rechts op en kies **Verwijder uit Dock**. De app wordt niet verwijderd. Bestanden blijft altijd in het Dock.\n\n## Met rechts op een app in het Dock klikken\n\nJe kunt naar een van zijn vensters gaan, een nieuw venster openen, de app aan het bureaublad toevoegen of hem stoppen. Houd **⌥** (Alt) ingedrukt en Stop wordt **Forceer stop**, voor een app die vastzit.\n\n## Het Dock aanpassen\n\nKlik met rechts op een leeg deel van het Dock om:\n\n- Het naar onderen, links of rechts te verplaatsen\n- Het te verbergen tot de aanwijzer de rand raakt\n- **Vergroting** aan te zetten, zodat symbolen groter worden onder de aanwijzer\n\nDe grootte stel je in bij [Bureaublad en Dock](expanseos://settings/desktopDock).\n"
+  },
+  {
+   "id": "saved-desktops",
+   "section": "windows",
+   "symbol": "rectangle.on.rectangle",
+   "title": "Meerdere bureaubladen gebruiken",
+   "summary": "Houd aparte sets vensters bij en wissel ertussen.",
+   "tags": [
+    "spaces",
+    "virtuele bureaubladen",
+    "werkruimtes",
+    "mission control",
+    "bureaublad wisselen"
+   ],
+   "body": "Een bureaublad is een set vensters die ExpanseOS voor je bewaart. Maak er bijvoorbeeld een voor werk en een voor thuis, en wissel ertussen.\n\n## Een nieuw bureaublad maken\n\n1. Druk op **⌃↑** (Ctrl+↑) of kies **Bewaarde bureaubladen…** in het menu ExpanseOS.\n2. Klik op **Nieuw bureaublad**. Het is eerst leeg.\n3. Open daar de apps die je wilt.\n\nJe andere bureaublad wordt met zijn vensters bewaard.\n\n## Van bureaublad wisselen\n\n- Druk op **⌃←** of **⌃→** (Ctrl+← of Ctrl+→) om naar het vorige of volgende te gaan.\n- Of druk op **⌃↑** (Ctrl+↑) en klik op het bureaublad dat je wilt. **LIVE** markeert het bureaublad dat je nu gebruikt.\n\n::: columns pencil trash\n## De naam van een bureaublad wijzigen\n\n1. Druk op **⌃↑** (Ctrl+↑).\n2. Klik op de naam van het bureaublad, typ een nieuwe en druk op Return.\n\n## Een bureaublad verwijderen\n\n1. Druk op **⌃↑** (Ctrl+↑).\n2. Laat de aanwijzer op het bureaublad rusten en klik op de verwijderknop.\n3. Klik op **Verwijder** om te bevestigen.\n\nDe vensters en tabbladen ervan gaan verloren. Bewaarde bestanden worden niet verwijderd. Je kunt je enige bureaublad niet verwijderen.\n:::\n\n::: more\nZie ook: [Vensters verplaatsen en ordenen](expanseos://guide/move-and-arrange-windows)\n:::\n"
+  },
+  {
+   "id": "personalize-your-desktop",
+   "section": "windows",
+   "symbol": "paintbrush",
+   "title": "Je bureaublad aanpassen",
+   "summary": "Wijzig de achtergrond, kleuren, symbolen en het Dock.",
+   "tags": [
+    "wallpaper",
+    "achtergrond",
+    "bureaubladfoto",
+    "donkere modus",
+    "lichte modus",
+    "accentkleur",
+    "thema",
+    "symbolen",
+    "pictogrammen",
+    "iconen"
+   ],
+   "body": "Het uiterlijk regel je vooral op twee plekken: [Scherm en weergave](expanseos://settings/display) en [Bureaublad en Dock](expanseos://settings/desktopDock).\n\n::: columns photo circle.lefthalf.filled\n## De achtergrond wijzigen\n\n1. Klik met rechts op het bureaublad en kies **Wijzig achtergrond…**.\n2. Klik op een afbeelding om die op je scherm te bekijken.\n3. Klik op **Pas toe** om hem te houden, of op **Annuleer** om terug te gaan.\n\nWil je een eigen afbeelding gebruiken, klik dan op **Voeg toe uit Foto’s…** of **Voeg toe uit Bestanden…**. Foto’s opent op je iPhone, dus kies de foto daar. Met **Vul** en **Pas aan** bepaal je hoe hij op het scherm staat.\n\n## Donker of licht kiezen\n\n1. Open [Scherm en weergave](expanseos://settings/display).\n2. Kies naast **Modus** voor **Donker**, **Licht** of **Automatisch**. Automatisch volgt je iPhone.\n3. Kies een **Accent**-kleur voor knoppen en selecties.\n\nDe achtergrond heeft een eigen instelling **Weergave** in Bureaublad en Dock, zodat je een donkere afbeelding met lichte vensters kunt houden.\n:::\n\n## De bureaubladsymbolen ordenen\n\nKlik met rechts op het bureaublad om:\n\n- De symbolen op te ruimen met **Ruim op**\n- Ze op naam of soort te ordenen\n- **Lijn uit op raster** aan of uit te zetten\n- Ze te verbergen met **Verberg bureaubladsnelkoppelingen**\n\nSymboolgrootte, grootte van de namen en tussenruimte stel je in bij [Bureaublad en Dock](expanseos://settings/desktopDock).\n\n## Iets aan het bureaublad toevoegen\n\nKlik met rechts op een app in het Dock of de Launcher, of op een bestand in Bestanden, en kies **Voeg toe aan bureaublad**. Wil je het weghalen, klik er dan met rechts op en kies **Verwijder van bureaublad**. De app of het bestand zelf wordt niet verwijderd.\n\n::: more\nZie ook: [De Launcher en het Dock gebruiken](expanseos://guide/launcher-and-dock), [Resolutie en grootte wijzigen](expanseos://guide/resolution-and-size)\n:::\n"
+  },
+  {
+   "id": "built-in-apps",
+   "section": "apps",
+   "symbol": "square.grid.2x2",
+   "title": "Apps die bij ExpanseOS horen",
+   "summary": "Wat elke ingebouwde app doet.",
+   "tags": [
+    "apps",
+    "programma’s",
+    "rekenmachine",
+    "calculator",
+    "klok",
+    "opname",
+    "screenshot",
+    "viewer",
+    "PDF",
+    "documenten",
+    "spreadsheets",
+    "presentaties",
+    "mediaspeler",
+    "instellingen"
+   ],
+   "body": "Deze apps zijn direct te gebruiken, je hoeft niets te installeren. Open ze vanuit de [Launcher](expanseos://launcher) (**⌥Spatiebalk**, Alt+spatiebalk).\n\n## Web en bestanden\n\n::: cards\n- **[Web](expanseos://app/com.pocketdesktop.web):** een bureaubladbrowser met tabbladen, bladwijzers, wachtwoorden en extensies. Zie [Surfen op het web](expanseos://guide/browse-the-web).\n- **[Bestanden](expanseos://app/com.pocketdesktop.files):** je documenten, downloads en cloudmappen. Zie [Werken met bestanden](expanseos://guide/files).\n:::\n\n## Documenten\n\n::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf\n- **[Notities](expanseos://app/com.pocketdesktop.text):** schrijf notities op de monitor of op je iPhone. Zie [Notities schrijven](expanseos://guide/notes).\n- **Documenten:** lees documenten van Word en Pages, en bewerk tekst- en RTF-bestanden.\n- **Spreadsheets:** lees Excel-werkmappen en CSV-bestanden.\n- **Presentaties:** lees en presenteer PowerPoint- en Keynote-bestanden. Zie [Office-documenten openen en bewerken](expanseos://guide/office-documents).\n- **[Viewer](expanseos://app/com.pocketdesktop.pdf):** open pdf’s en afbeeldingen. Je kunt er markeringen op zetten, pdf-formulieren invullen en afbeeldingen bijsnijden, roteren of van formaat veranderen.\n:::\n\n## Je dag\n\n::: cards\n- **[Agenda](expanseos://app/com.pocketdesktop.calendar):** de agenda’s die al op je iPhone staan.\n- **[Herinneringen](expanseos://app/com.pocketdesktop.reminders):** de herinneringenlijsten die al op je iPhone staan.\n- **[Contacten](expanseos://app/com.pocketdesktop.contacts):** de contacten die al op je iPhone staan. Zie [Agenda, Herinneringen en Contacten](expanseos://guide/calendar-reminders-contacts).\n- **[Klok](expanseos://app/com.pocketdesktop.clock):** wereldklokken, een stopwatch en timers.\n- **[Rekenmachine](expanseos://app/com.pocketdesktop.calculator):** gewone en wetenschappelijke berekeningen, eenheden omrekenen en een geschiedenis. Voor een snelle som typ je die in de Launcher.\n:::\n\n## Foto’s, video en opnemen\n\n::: cards\n- **[Foto’s](expanseos://app/com.pocketdesktop.photos):** blader door de foto’s en video’s op je iPhone.\n- **[Mediaspeler](expanseos://app/com.pocketdesktop.media):** speel video- en audiobestanden af. Zie [Foto’s, video’s en muziek](expanseos://guide/photos-and-media).\n- **[Opname](expanseos://app/com.pocketdesktop.capture):** maak schermafbeeldingen en neem het bureaublad, de camera of de microfoon op. Druk op **⌃⇧⌘3** (Ctrl+Shift+Win+3) voor het hele bureaublad of **⌃⇧⌘4** (Ctrl+Shift+Win+4) voor een gebied.\n:::\n\n## Hulpmiddelen\n\n::: cards\n- **[Taakbeheer](expanseos://app/com.pocketdesktop.taskmanager):** zie wat de stroom van je iPhone verbruikt. Zie [Taakbeheer](expanseos://guide/task-manager).\n- **[Terminal](expanseos://app/com.pocketdesktop.terminal):** maak verbinding met je eigen computers en typ daar opdrachten. Zie [Verbinden met een computer via Terminal](expanseos://guide/terminal).\n- **[Instellingen](expanseos://app/com.pocketdesktop.system):** de instellingen van ExpanseOS, zoals scherm, invoer, geluid en backup.\n:::\n\n::: more\nIets anders nodig? Veel diensten werken als [web-apps](expanseos://guide/web-apps).\n:::\n"
+  },
+  {
+   "id": "files",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.files",
+   "title": "Werken met bestanden",
+   "summary": "Vind, bekijk, verplaats en verwijder je documenten in Bestanden.",
+   "tags": [
+    "bestanden",
+    "map",
+    "prullenmand",
+    "verwijderen",
+    "naam wijzigen",
+    "hernoemen",
+    "zoeken",
+    "snelle weergave",
+    "quick look",
+    "voorvertoning",
+    "downloads",
+    "kopiëren",
+    "plakken",
+    "ongedaan maken"
+   ],
+   "app": "com.pocketdesktop.files",
+   "body": "Je documenten staan in de **map ExpanseOS**, in iCloud Drive of op je iPhone. Je ziet ze in [Bestanden](expanseos://app/com.pocketdesktop.files). Wil je wijzigen waar de map staat, open dan [Instellingen voor opslag](expanseos://settings/storage).\n\n![Het venster Bestanden met de sectie Locaties in de navigatiekolom en de knop +](welcome-files.png)\n\n## Een bestand openen of bekijken\n\n::: cards 3 arrow.up.forward.app eye iphone\n- **Openen:** dubbelklik erop.\n- **Snelle weergave:** selecteer het en druk op de **spatiebalk**. Blader met **←** en **→** door de bestanden en druk weer op de **spatiebalk** om te sluiten.\n- **Op je iPhone-scherm openen:** klik er met rechts op en kies **Open op iPhone**.\n:::\n\n## Je bestanden ordenen\n\n::: cards 2 folder.badge.plus pencil doc.on.doc plus.square.on.square rectangle.grid.2x2\n- **Nieuwe map:** kies **Orden › Nieuwe map** (**⇧⌘N**, Shift+Win+N).\n- **Naam wijzigen:** selecteer het bestand en druk op **Return**.\n- **Kopiëren of verplaatsen:** gebruik **⌘C**, **⌘X** en **⌘V** (Win+C, Win+X, Win+V). Je kunt ook met rechts klikken en **Verplaats naar…** of **Kopieer naar…** kiezen.\n- **Dupliceren:** druk op **⌘D** (Win+D).\n- **De weergave wijzigen:** kies symbolen, een lijst of kolommen in het menu **Weergave**. Daar kun je ook sorteren.\n:::\n\n## Zoeken\n\nTyp in het zoekveld. Kies of je in de geopende map of in **Alle bestanden** wilt zoeken. Er wordt gezocht in de namen van bestanden en mappen, niet in de tekst van bestanden.\n\n## Een bestand verwijderen of terughalen\n\n1. Klik met rechts op het bestand en kies **Verplaats naar prullenmand** (**⌘⌫**, Win+Backspace).\n2. Toch meteen bedacht? Druk op **⌘Z** (Win+Z).\n3. Wil je het later terughalen, open dan **Prullenmand** in de navigatiekolom, klik met rechts op het bestand en kies **Zet terug**.\n\nMet **Maak prullenmand leeg…** verwijder je alles in de prullenmand voorgoed.\n\n::: more\nWil je Dropbox of een andere dienst toevoegen, zie dan [iCloud Drive, Dropbox en andere cloudopslag gebruiken](expanseos://guide/cloud-storage).\n:::\n"
+  },
+  {
+   "id": "cloud-storage",
+   "section": "apps",
+   "symbol": "icloud",
+   "title": "iCloud Drive, Dropbox en andere cloudopslag gebruiken",
+   "summary": "Voeg een cloudmap toe aan Bestanden, of open de dienst in Web.",
+   "tags": [
+    "iCloud Drive",
+    "Dropbox",
+    "Google Drive",
+    "OneDrive",
+    "cloud",
+    "locatie toevoegen",
+    "synchroniseren",
+    "locaties"
+   ],
+   "app": "com.pocketdesktop.files",
+   "body": "Voeg een map uit iCloud Drive of Dropbox toe aan Bestanden, en hij blijft in de navigatiekolom staan. Gebruik voor Google Drive en OneDrive de browser.\n\n## Een map aan Bestanden toevoegen\n\nDe app van de dienst moet op je iPhone staan.\n\n1. Open [Bestanden](expanseos://app/com.pocketdesktop.files) op de monitor.\n2. Klik op **+** naast **Locaties** in de navigatiekolom, of kies **Bestand › Voeg locatie toe…**.\n3. Je iPhone-scherm toont een mapkiezer. Kies daar de map.\n\nDe map staat nu onder **Locaties**. Wil je hem uit de navigatiekolom halen, klik er dan met rechts op en kies **Vergeet locatie…**.\n\nStaat er bij een locatie **Verbind opnieuw**, dan is de toegang verlopen. Klik er met rechts op en kies **Verbind opnieuw…**.\n\n## Bestanden die nog in de cloud staan\n\nSoms moet een bestand eerst worden gedownload voordat het opent. Bestanden toont wanneer dat gebeurt. Wil je er een vooraf downloaden, klik er dan met rechts op en kies **Download**.\n\n## Google Drive en OneDrive\n\nDeze kun je niet aan Bestanden toevoegen, omdat hun iPhone-apps andere apps hun mappen niet laten openen. Gebruik ze in [Web](expanseos://app/com.pocketdesktop.web):\n\n- Ga naar drive.google.com of onedrive.com en log in.\n- Of voeg **Google Drive** of **OneDrive** toe via **Voeg web-apps toe…** onderaan de Launcher, zodat de dienst in een eigen venster opent.\n\n## Je eigen bestanden in iCloud bewaren\n\nDe map ExpanseOS kan in iCloud Drive staan, zodat je documenten ook op je andere apparaten staan. Kies dit in de [Instellingen voor opslag](expanseos://settings/storage).\n\n::: more\nMis je bestanden in Dropbox? Zie [Dropbox-bestanden ontbreken of openen niet](expanseos://guide/dropbox-files-missing).\n:::\n"
+  },
+  {
+   "id": "notes",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.text",
+   "title": "Notities schrijven",
+   "summary": "Schrijf op de monitor of op je iPhone, en vind je notities op je andere apparaten.",
+   "tags": [
+    "notities",
+    "Apple Notities",
+    "notes",
+    "schrijven",
+    "checklist",
+    "afvinklijst",
+    "vastzetten",
+    "map",
+    "automatisch bewaren",
+    "iCloud",
+    "tekst"
+   ],
+   "app": "com.pocketdesktop.text",
+   "body": "Open [Notities](expanseos://app/com.pocketdesktop.text), druk op **⌘N** (Win+N) en typ. Je notitie wordt vanzelf bewaard.\n\n## Een notitie opmaken\n\nSelecteer wat tekst en gebruik het menu **Indeling** of een toetsencombinatie:\n\n- **Vet**, *cursief* en onderstreept: **⌘B**, **⌘I**, **⌘U** (Win+B, Win+I, Win+U)\n- Koppen: **⌘1**, **⌘2**, **⌘3**, en **⌘0** voor gewone tekst\n- Checklist: **⇧⌘L** (Shift+Win+L)\n- Link: **⌘K** (Win+K)\n\nWil je een afbeelding of bestand toevoegen, kies dan **Voeg afbeelding/bijlage in…**.\n\n## Notities ordenen\n\nKlik met rechts op een notitie om hem bovenaan vast te zetten, de naam te wijzigen, hem te dupliceren of te verwijderen. Mappen staan in de navigatiekolom.\n\nVerwijderde notities blijven in de prullenmand tot je ze definitief verwijdert. Open de prullenmand in Notities om er een terug te zetten.\n\n::: columns iphone laptopcomputer\n## Je notities op je iPhone gebruiken\n\n- **Zonder scherm:** open ExpanseOS op je iPhone om dezelfde notities te lezen en te schrijven.\n- **Terwijl de monitor is verbonden:** kies **Wijzig op iPhone** om op het iPhone-scherm verder te gaan met de notitie.\n\n## Je notities op een Mac gebruiken\n\nBewaar de map ExpanseOS in iCloud Drive ([Instellingen voor opslag](expanseos://settings/storage)). Je notities zijn dan gewone tekstbestanden in iCloud Drive, in **ExpanseOS › Notes**. Open ze in elke teksteditor.\n:::\n\n## Je Apple-notities\n\niOS laat andere apps de notities van de iPhone zelf niet lezen, dus die verschijnen hier niet. Open [icloud.com/notes](https://www.icloud.com/notes) in Web en log in met je Apple Account om erbij te komen. Wat je daar wijzigt, wordt gesynchroniseerd met je iPhone.\n"
+  },
+  {
+   "id": "office-documents",
+   "section": "apps",
+   "symbol": "doc.text",
+   "title": "Office-documenten openen en bewerken",
+   "summary": "Lees Word-, Excel- en PowerPoint-bestanden en bewerk ze online.",
+   "tags": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Office",
+    "docx",
+    "xlsx",
+    "pptx",
+    "Pages",
+    "CSV",
+    "Google Documenten",
+    "Google Spreadsheets",
+    "Google Presentaties",
+    "Google Docs",
+    "Microsoft 365",
+    "bewerken"
+   ],
+   "app": "com.pocketdesktop.office",
+   "body": "Dubbelklik op een document in Bestanden om het te lezen. Wil je een Word-, Excel- of PowerPoint-bestand wijzigen, klik dan bovenaan het venster op **Wijzig in…**.\n\n## Wat waar opent\n\n| App | Opent |\n|---|---|\n| Documenten | Word-, Pages-, RTF- en tekstbestanden |\n| Spreadsheets | Excel- en CSV-bestanden |\n| Presentaties | PowerPoint- en Keynote-bestanden |\n\nRTF- en tekstbestanden kun je hier direct bewerken. De andere openen alleen-lezen.\n\n## Een Word-, Excel- of PowerPoint-bestand bewerken\n\nExpanseOS stuurt een kopie naar je account bij Microsoft 365 of Google, opent die in de online editor en zet je wijzigingen terug in het origineel.\n\n1. Open het bestand en klik op **Wijzig in…**.\n2. Kies de eerste keer **Microsoft 365** of **Google** en log in. De eerste stap van het inloggen doe je op je iPhone-scherm.\n3. Bewerk het document in het venster dat opent.\n4. Klik in de balk op **Synchroniseer** om je wijzigingen terug te sturen, of op **Synchroniseer en sluit** als je klaar bent.\n\nEr wordt een backup van de vorige versie bewaard. Na de eerste keer staat op de knop de naam van je editor, zoals **Wijzig in Word**.\n\nWil je een andere editor of account gebruiken, open dan **Instellingen** (**⌘,**, Win+komma) in Documenten, Spreadsheets of Presentaties.\n\n## Goed om te weten\n\n- Dit werkt met .docx-, .xlsx- en .pptx-bestanden. Voor Pages, Keynote en oudere .doc-, .xls- en .ppt-bestanden is er geen online editor.\n- Google Presentaties haalt video’s en geluiden uit een presentatie. ExpanseOS waarschuwt je eerst. Wil je ze behouden, gebruik dan PowerPoint.\n- Wil je een CSV-bestand als tekst bewerken, klik er dan in Bestanden met rechts op en kies **Open met** en daarna **Documenten**.\n\n::: more\nGa je een praatje houden? Zie [Dia’s presenteren](expanseos://guide/present-slides).\n:::\n"
+  },
+  {
+   "id": "present-slides",
+   "section": "apps",
+   "symbol": "play.rectangle",
+   "title": "Dia’s presenteren",
+   "summary": "Toon PowerPoint-, Keynote- of pdf-dia’s op het scherm, met je notities op de iPhone.",
+   "tags": [
+    "presenteren",
+    "presentatie",
+    "diavoorstelling",
+    "PowerPoint",
+    "Keynote",
+    "PDF",
+    "sprekersnotities",
+    "presentator",
+    "clicker",
+    "beamer"
+   ],
+   "app": "com.pocketdesktop.office",
+   "body": "Je dia’s vullen het scherm en op je iPhone-scherm zie je je notities en de volgende dia.\n\n1. Open een PowerPoint- of Keynote-bestand vanuit [Bestanden](expanseos://app/com.pocketdesktop.files). Het opent in Presentaties.\n2. Kies **Weergave › Presenteer vanaf begin** (**⇧⌘Return**, Shift+Win+Enter). Wil je beginnen bij de huidige dia, druk dan op **⌥⌘Return** (Alt+Win+Enter).\n3. Druk op **Esc** om te stoppen, of beëindig de voorstelling op je iPhone.\n\nPdf’s werken op dezelfde manier. Open er een in Viewer en kies **Presenteer vanaf begin**. Pdf’s hebben geen sprekersnotities.\n\n## De voorstelling bedienen\n\n| Om dit te doen | Op je iPhone-scherm | Op een toetsenbord |\n|---|---|---|\n| Volgende dia | Veeg naar links | **→** of **Spatiebalk** |\n| Vorige dia | Veeg naar rechts | **←** |\n| Zwart scherm | Tik op **Zwart** | **B** |\n| Naar een dia gaan | | Typ het nummer en druk op **Return** |\n\nOp je iPhone staat ook een timer. Maak de notities groter of kleiner met de twee knoppen voor de tekstgrootte.\n\nWil je iets op de dia aanwijzen, tik dan op de aanwijzerknop op je iPhone. De iPhone wordt een trackpad tot je teruggaat naar de presentatorweergave.\n\n## Goed om te weten\n\n- Tijdens het presenteren verbergen meldingen hun inhoud. Je kunt dit wijzigen bij [Meldingen](expanseos://settings/notifications).\n- In Keynote-bestanden verschijnen tabellen en diagrammen die in delen worden opgebouwd in hun geheel.\n- Keynote-bestanden met een wachtwoord kunnen niet worden geopend. Verwijder eerst het wachtwoord in Keynote.\n\n::: more\nWil je een presentatie wijzigen, zie dan [Office-documenten openen en bewerken](expanseos://guide/office-documents).\n:::\n"
+  },
+  {
+   "id": "calendar-reminders-contacts",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calendar",
+   "title": "Agenda, Herinneringen en Contacten",
+   "summary": "Bekijk en wijzig wat al op je iPhone staat.",
+   "tags": [
+    "agenda",
+    "kalender",
+    "herinneringen",
+    "contacten",
+    "activiteit",
+    "afspraak",
+    "taak",
+    "to-do",
+    "adresboek",
+    "Google Agenda",
+    "Exchange",
+    "toestemming",
+    "uitnodigen"
+   ],
+   "body": "Deze drie apps tonen wat al op je iPhone staat. Als je hier iets wijzigt, verandert het ook op je iPhone.\n\nKlik de eerste keer dat je een app opent op **Ga door** en geef toegang op je iPhone-scherm.\n\n## Agenda\n\nOpen [Agenda](expanseos://app/com.pocketdesktop.calendar) om je agenda’s van iCloud, Google, Exchange en andere te zien.\n\n::: cards 2 calendar.badge.plus arrow.up.and.down.and.arrow.left.and.right calendar 1.square\n- **Een activiteit toevoegen:** dubbelklik op een tijd of druk op **⌘N** (Win+N).\n- **Een activiteit verplaatsen:** sleep hem.\n- **De weergave wijzigen:** druk op **⌘1** tot en met **⌘4** (Win+1 tot en met Win+4).\n- **Naar vandaag gaan:** druk op **⌘T** (Win+T).\n:::\n\nMensen uitnodigen doe je op je iPhone. ExpanseOS bewaart eerst de activiteit, daarna voeg je ze daar toe.\n\n## Herinneringen\n\nOpen [Herinneringen](expanseos://app/com.pocketdesktop.reminders) om je lijsten te zien.\n\n- **Een herinnering toevoegen:** druk op **⌘N** (Win+N).\n- **Een datum, herhaling of prioriteit toevoegen:** selecteer de herinnering en druk op **⌘I** (Win+I) voor de details.\n- **Een herinnering voltooien:** druk op **⌘Return** (Win+Enter).\n\n## Contacten\n\nOpen [Contacten](expanseos://app/com.pocketdesktop.contacts) om contacten te zoeken, toe te voegen, te wijzigen en te verwijderen, en ze in lijsten te groeperen.\n\nGesprekken en berichten gaan verder op je iPhone. Klik op **Bel** of **Bericht** en rond het af op het iPhone-scherm.\n\nEen contact dat je verwijdert, verdwijnt ook van je iPhone en van andere apparaten met hetzelfde account. Dit kan niet ongedaan worden gemaakt.\n\n## Als een app niets toont\n\nMogelijk staat de toegang uit. Open op je iPhone **Instellingen › ExpanseOS** en geef volledige toegang tot Agenda’s, Herinneringen of Contacten.\n"
+  },
+  {
+   "id": "photos-and-media",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.photos",
+   "title": "Foto’s, video’s en muziek",
+   "summary": "Blader door de foto’s op je iPhone en speel video- en audiobestanden af.",
+   "tags": [
+    "foto’s",
+    "fotos",
+    "afbeeldingen",
+    "diavoorstelling",
+    "video",
+    "muziek",
+    "mediaspeler",
+    "MP4",
+    "MP3",
+    "ondertiteling",
+    "live photo",
+    "albums"
+   ],
+   "body": "## Je foto’s bekijken\n\n1. Open [Foto’s](expanseos://app/com.pocketdesktop.photos) en klik op **Ga door**.\n2. Kies op je iPhone-scherm of je alle foto’s deelt of alleen sommige.\n3. Dubbelklik op een foto om hem groot te zien. Ga met **←** en **→** naar de volgende.\n\nEr wordt niets gekopieerd of geüpload. Nieuwe foto’s die je maakt, verschijnen vanzelf.\n\n::: cards 3 play.rectangle.on.rectangle info.circle photo.on.rectangle\n- **Diavoorstelling:** druk op **⌥⌘S** (Alt+Win+S).\n- **Details van een foto:** druk op **⌘I** (Win+I).\n- **Grotere of kleinere miniaturen:** druk op **⌘+** of **⌘-** (Win+plus of Win+min).\n:::\n\nFoto’s toont alleen je bibliotheek. Gebruik de app Foto’s op je iPhone om een foto te wijzigen of te verwijderen. Wil je hier met een kopie van een foto werken, open hem dan en kies **Open in Viewer** in het menu **Bestand**.\n\nHeb je alleen sommige foto’s gedeeld, kies dan **Beheer selectie…** om er meer toe te voegen. Albums verschijnen als je alle foto’s deelt.\n\n## Een video- of audiobestand afspelen\n\nDubbelklik op het bestand in [Bestanden](expanseos://app/com.pocketdesktop.files). Het opent in [Mediaspeler](expanseos://app/com.pocketdesktop.media), die MP4-, MOV-, M4V-, MP3-, M4A-, WAV- en AIFF-bestanden afspeelt.\n\n::: cards 2 playpause arrow.up.left.and.arrow.down.right gauge.with.dots.needle.67percent captions.bubble\n- **Afspelen of pauzeren:** druk op de **spatiebalk**.\n- **Volledig scherm:** druk op **⌃⌘F** (Ctrl+Win+F).\n- **Sneller of langzamer:** druk op **⌘]** of **⌘[** (Win+] of Win+[).\n- **Ondertiteling en talen:** kies ze in het menu **Afspelen**, als het bestand die heeft.\n:::\n\nGebruik voor streamingdiensten [Web](expanseos://app/com.pocketdesktop.web) of een [web-app](expanseos://guide/web-apps). Speelt iets niet af, zie dan [Problemen met video en geluid](expanseos://guide/video-and-sound).\n"
+  },
+  {
+   "id": "terminal",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.terminal",
+   "title": "Verbinden met een computer via Terminal",
+   "summary": "Log in op je eigen Mac, pc of Linux-computer en typ daar opdrachten.",
+   "tags": [
+    "terminal",
+    "SSH",
+    "opdrachtregel",
+    "command line",
+    "extern inloggen",
+    "remote login",
+    "tmux",
+    "Tailscale",
+    "Claude Code",
+    "Codex",
+    "Raspberry Pi",
+    "server",
+    "sleutel"
+   ],
+   "app": "com.pocketdesktop.terminal",
+   "body": "Terminal maakt via SSH verbinding met een computer van jezelf. SSH is een standaardmanier om van elders in te loggen en opdrachten te typen. De opdrachten worden op die computer uitgevoerd, niet op je iPhone.\n\n## De computer voorbereiden\n\nVoor een Mac:\n\n1. Open op de Mac **Systeeminstellingen › Algemeen › Delen**.\n2. Zet **Extern inloggen** aan.\n3. Noteer de gebruikersnaam en het adres die worden getoond.\n\nVoor Linux of Windows open je [Terminal](expanseos://app/com.pocketdesktop.terminal) en kies je de installatiehandleiding in het menu **Verbindingen**.\n\n## Verbinden\n\n1. Klik in Terminal op **Voeg computer toe…** (**⌘N**, Win+N).\n2. Voer het adres en je gebruikersnaam op die computer in.\n3. Maak verbinding en log in met je wachtwoord voor die computer.\n\nDe computer moet aan staan, niet in de slaapstand, en op hetzelfde netwerk zitten als je iPhone. Wil je van elders verbinden, kies dan **Verbindingen › Verbind vanaf elke plek** voor de stappen.\n\n## Inloggen zonder wachtwoord\n\nGebruik in plaats daarvan een sleutel. Open de instellingen van Terminal, kies **Sleutels** en maak er een aan, en kies daarna **Voeg toe aan een computer…**. Het geheime deel van de sleutel blijft op je iPhone.\n\n## Programma’s laten draaien\n\nJe iPhone verbreekt verbindingen als hij wordt vergrendeld. Wil je dat je programma’s op de computer blijven draaien, zet dan **Bewaar sessies op de computer** aan. Daarvoor is daar het gratis programma tmux nodig. Ontbreekt het, kies dan **Installeer tmux…** in het menu **⋯** van die computer terwijl je verbonden bent.\n\n## Terminal op je iPhone gebruiken\n\nIs er geen scherm verbonden, open dan ExpanseOS op je iPhone om een sessie op zijn eigen scherm te openen. Voeg je computers eerst toe op de monitor.\n\n::: more\nWil je het hele bureaublad van een computer zien en bedienen, zie dan [Een andere computer bedienen](expanseos://guide/remote-desktop).\n:::\n"
+  },
+  {
+   "id": "task-manager",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.taskmanager",
+   "title": "Stroomverbruik zien in Taakbeheer",
+   "summary": "Vind het venster dat de meeste energie verbruikt, en laad het opnieuw of sluit het.",
+   "tags": [
+    "taakbeheer",
+    "task manager",
+    "batterij",
+    "accu",
+    "warmte",
+    "heet",
+    "traag",
+    "energie",
+    "forceer stop",
+    "vastgelopen",
+    "bevroren",
+    "netwerk",
+    "snelheid"
+   ],
+   "app": "com.pocketdesktop.taskmanager",
+   "body": "Is je iPhone heet of loopt de batterij snel leeg, zoek dan het drukste venster in [Taakbeheer](expanseos://app/com.pocketdesktop.taskmanager) en sluit het of laad het opnieuw.\n\n1. Open Taakbeheer.\n2. Kies **Weergave › Sorteer op energieverbruik**. De drukste vensters staan bovenaan.\n3. Klik met rechts op het venster en kies **Laad opnieuw**. Dit verhelpt een drukke webpagina vaak.\n4. Nog steeds druk? Klik er weer met rechts op en kies **Sluit venster**. Reageert het niet, kies dan **Forceer stop…**.\n\n## Wat de getallen betekenen\n\n- **Warmte, batterij en iPhone-processor** zijn exact.\n- Het **energieverbruik** van elk venster is een schatting, omdat iOS het exacte verbruik per pagina niet deelt.\n- **Download en upload** tonen de netwerksnelheid van je hele iPhone, niet alleen van ExpanseOS.\n- **In slaapstand** betekent dat een webpagina rust om geheugen te besparen. Ze wordt weer actief als je het venster opent.\n\n## Een app zit vast\n\nDaarvoor heb je Taakbeheer niet nodig. Druk op **⌥⌘Esc** (Alt+Win+Esc), kies de app en forceer de stop.\n\n::: more\nMeer manieren om stroom te besparen vind je in [Batterij, opladen en warmte](expanseos://guide/battery-charging-and-heat).\n:::\n"
+  },
+  {
+   "id": "browse-the-web",
+   "section": "web",
+   "symbol": "com.pocketdesktop.web",
+   "title": "Surfen op het web",
+   "summary": "Tabbladen, bladwijzers, downloads en incognitovensters in Web.",
+   "tags": [
+    "browser",
+    "web",
+    "internet",
+    "tabbladen",
+    "tabs",
+    "bladwijzers",
+    "favorieten",
+    "geschiedenis",
+    "incognito",
+    "privé",
+    "downloads",
+    "zoomen",
+    "zoekmachine",
+    "Safari",
+    "Chrome",
+    "importeren"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "[Web](expanseos://app/com.pocketdesktop.web) is een volwaardige bureaubladbrowser. Typ een adres of zoekopdracht in het veld bovenaan en druk op **Return**.\n\n## Tabbladen en vensters\n\n- **Nieuw tabblad:** **⌘T** (Win+T). **Sluiten:** **⌘W** (Win+W), of klik met de middelste knop op het tabblad.\n- **Het laatst gesloten tabblad opnieuw openen:** **⇧⌘T** (Shift+Win+T).\n- **Volgende tabblad:** **⌃Tab** (Ctrl+Tab).\n- **Een tabblad een eigen venster geven:** sleep het uit de balk. Sleep het op een ander venster om ze samen te voegen.\n- **Incognitovenster (privé):** **⇧⌘N** (Shift+Win+N). Na sluiten blijven er geen geschiedenis of cookies over. Toegevoegde bladwijzers en gedownloade bestanden worden wel bewaard.\n\n## Op een pagina\n\n::: cards 3 text.magnifyingglass plus.magnifyingglass arrow.clockwise\n- **Een woord zoeken:** **⌘F** (Win+F).\n- **Zoomen:** **⌘+** en **⌘-** (Win+plus en Win+min). **⌘0** (Win+0) zet de normale grootte terug.\n- **Opnieuw laden:** **⌘R** (Win+R).\n:::\n\n## Bladwijzers\n\nDruk op **⌘D** (Win+D) om een bladwijzer voor een pagina te maken. Druk op **⇧⌘L** (Shift+Win+L) om je bladwijzers in de navigatiekolom te tonen.\n\nBladwijzers uit een andere browser overzetten:\n\n1. Exporteer ze daar als .html-bestand en bewaar het in iCloud Drive. Ga in Safari op de iPhone naar **Instellingen › Apps › Safari › Exporteer** en bewaar in Bestanden.\n2. Kies in Web **Bladwijzers › Importeer bladwijzers…** en kies het bestand.\n\n## Downloads\n\nBestanden die je downloadt, komen in **Downloads** in Bestanden. Druk op **⇧⌘J** (Shift+Win+J) om die map te openen.\n\n## Instellingen\n\nDruk op **⌘,** (Win+komma) om je zoekmachine te kiezen, waarmee nieuwe tabbladen openen en of pop-ups worden geblokkeerd. Wil je geschiedenis en cookies verwijderen, kies dan **Geschiedenis › Wis surfgegevens…**.\n\n::: more\nVolgende: [web-apps](expanseos://guide/web-apps), [wachtwoorden](expanseos://guide/passwords) en [extensies](expanseos://guide/extensions).\n:::\n"
+  },
+  {
+   "id": "web-apps",
+   "section": "web",
+   "symbol": "macwindow.badge.plus",
+   "title": "Websites als apps gebruiken",
+   "summary": "Geef een website een eigen venster, symbool en plek in het Dock.",
+   "tags": [
+    "web-app",
+    "webapp",
+    "installeren",
+    "Gmail",
+    "Spotify",
+    "ChatGPT",
+    "WhatsApp",
+    "Outlook",
+    "symbool",
+    "pictogram",
+    "actief houden",
+    "verwijderen"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "Een web-app is een website die in een eigen venster opent, met een eigen symbool in de Launcher en het Dock.\n\n## Een web-app uit de lijst toevoegen\n\n::: beside\n1. Open de [Launcher](expanseos://launcher) (**⌥Spatiebalk**, Alt+spatiebalk).\n2. Klik onderaan op **Voeg web-apps toe…**.\n3. Zoek een website en klik op **Voeg toe**.\n\n![Het venster Web-apps: uitgelichte websites zoals ChatGPT en Google Docs, een plek om je eigen website toe te voegen en de volledige lijst per categorie](welcome-web-apps.png)\n\nStaat de website niet in de lijst? Voer het adres in bij **Voeg je eigen toe**.\n:::\n\n## De website toevoegen waar je bent\n\nKies in [Web](expanseos://app/com.pocketdesktop.web) **Bladwijzers › Installeer** met de naam van de website (**⇧⌘A**, Shift+Win+A). Je kunt hem tegelijk aan het Dock en het bureaublad toevoegen.\n\n## Actief houden\n\nZet **Blijf actief na sluiten** aan in het eigen menu van de web-app, naast het menu ExpanseOS. Muziek blijft dan spelen en meldingen blijven binnenkomen nadat je het venster sluit.\n\n## Wijzigen of verwijderen\n\nKlik met rechts op het symbool van de web-app om:\n\n- **Wijzig naam…** of **Wijzig symbool…** te kiezen\n- hem te verwijderen, met **Verwijder** en zijn naam\n\nEen web-app blijft een website, dus er is een internetverbinding nodig. Kun je de app die je op je iPhone gebruikt niet vinden? Zie [iPhone-apps op de monitor](expanseos://guide/iphone-apps-on-the-monitor).\n"
+  },
+  {
+   "id": "passwords",
+   "section": "web",
+   "symbol": "key",
+   "title": "Je wachtwoorden gebruiken",
+   "summary": "Haal wachtwoorden uit de app Wachtwoorden van Apple en vul ze in op websites.",
+   "tags": [
+    "wachtwoorden",
+    "wachtwoord",
+    "login",
+    "inloggen",
+    "aanmelden",
+    "Apple Wachtwoorden",
+    "iCloud-sleutelhanger",
+    "importeren",
+    "1Password",
+    "Bitwarden",
+    "wachtwoordbeheerder",
+    "passkey",
+    "automatisch invullen"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "ExpanseOS bewaart zijn eigen wachtwoorden. Je kunt de jouwe eenmalig overzetten uit de app Wachtwoorden van Apple.\n\n## Je wachtwoorden overzetten\n\n1. Open op je iPhone de app **Wachtwoorden**.\n2. Tik bovenaan op het menu met drie stippen en kies **Exporteer gegevens naar andere app**.\n3. Kies de wachtwoorden die je wilt exporteren en tik op **Ga door**.\n4. Kies **ExpanseOS** en bevestig.\n\nJe ziet deze stappen ook in Web, bij **Instellingen › Wachtwoorden › Importeer uit Apple Wachtwoorden**.\n\nDit maakt een kopie. Die wordt niet gesynchroniseerd, dus een wachtwoord dat je later op de ene plek wijzigt, verandert niet op de andere. Importeer opnieuw om ze bij te werken. Passkeys kunnen niet worden overgezet.\n\n## Inloggen op een website\n\nKlik op het veld voor de gebruikersnaam of het wachtwoord en kies je login uit de lijst. Log je in met een nieuw wachtwoord, dan vraagt Web **Wachtwoord bewaren?**.\n\nWil je alle logins voor een website zien, klik dan op de sleutel in de adresbalk.\n\n## Een wachtwoord bekijken, wijzigen of verwijderen\n\n1. Druk in [Web](expanseos://app/com.pocketdesktop.web) op **⌘,** (Win+komma) en kies **Wachtwoorden**.\n2. Zoek de login. Met de knoppen erbij toon of kopieer je het wachtwoord, of wijzig of verwijder je het.\n\n## Kiezen wanneer ExpanseOS controleert of jij het bent\n\nKies bij **Vul bewaarde wachtwoorden in** voor **Vraag één keer per ontgrendeling**, **Vraag elke keer** of **Vraag niet**. ExpanseOS gebruikt je bureaubladcode als je die hebt ingesteld bij [Toegangscode en beveiliging](expanseos://settings/security).\n\n## Een andere wachtwoordbeheerder gebruiken\n\nBitwarden, Proton Pass en NordPass werken als [extensies](expanseos://guide/extensions). Kies bij **Wachtwoordbeheerder** in dezelfde instellingen welke je wachtwoorden invult. Dat kan er maar één tegelijk zijn.\n\nWachtwoorden zitten nooit in een backup van ExpanseOS.\n"
+  },
+  {
+   "id": "extensions",
+   "section": "web",
+   "symbol": "puzzlepiece.extension",
+   "title": "Browserextensies toevoegen",
+   "summary": "Blokkeer advertenties, gebruik een wachtwoordbeheerder of maak pagina’s donker in Web.",
+   "tags": [
+    "extensie",
+    "extension",
+    "add-on",
+    "adblocker",
+    "advertentieblokkering",
+    "uBlock",
+    "AdGuard",
+    "Bitwarden",
+    "Dark Reader",
+    "puzzelstukje",
+    "Chrome Web Store",
+    "Firefox"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "1. Klik in [Web](expanseos://app/com.pocketdesktop.web) op de knop met het puzzelstukje in de knoppenbalk.\n2. Klik op **Extensies ophalen…**.\n3. Klik op een extensie om te lezen wat ze doet en waartoe ze toegang heeft.\n4. Voeg ze toe en bevestig.\n\nExtensies werken in browservensters en web-apps, maar niet in incognitovensters.\n\n## Een extensie gebruiken\n\nKlik op de knop met het puzzelstukje en kies de extensie. Wil je haar knop in de knoppenbalk houden, zet haar dan vast in dat menu.\n\nKlik met rechts op een extensie voor haar opties en details, of om haar te verwijderen.\n\nZiet een pagina er verkeerd uit nadat je een adblocker hebt toegevoegd, open de blocker dan op die pagina en zet hem uit voor de website.\n\n## Een extensie bijwerken\n\nEen stip op de knop met het puzzelstukje kan betekenen dat er een update klaarstaat. Klik met rechts op de extensie en kies **Werk bij**.\n\n## Een extensie toevoegen die niet in de lijst staat\n\n1. Download in Web het .zip-bestand van de extensie bij de ontwikkelaar, of haar .xpi-bestand bij Firefox Add-ons.\n2. Klik op de knop met het puzzelstukje en daarna op **Extensies ophalen…**.\n3. Kies **Uit bestand installeren…** en kies het bestand uit Downloads.\n\nExpanseOS vertelt je welke functies niet werken voordat je haar toevoegt. Extensies die ook als Safari-versie bestaan, werken het best. Extensies die een eigen app, bestandsdownloads of een zijpaneel nodig hebben, werken niet op iPhone. Voeg alleen extensies toe van ontwikkelaars die je vertrouwt.\n\n::: more\nWil je een extensie voor je logins gebruiken, zie dan [Je wachtwoorden gebruiken](expanseos://guide/passwords).\n:::\n"
+  },
+  {
+   "id": "cloud-gaming",
+   "section": "web",
+   "symbol": "gamecontroller",
+   "title": "Cloudgames spelen",
+   "summary": "Stream games van GeForce NOW, Xbox Cloud Gaming of Amazon Luna.",
+   "tags": [
+    "games",
+    "gamen",
+    "spelletjes",
+    "GeForce NOW",
+    "Xbox",
+    "Game Pass",
+    "Amazon Luna",
+    "Boosteroid",
+    "controller",
+    "streamen",
+    "volledig scherm"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "Cloudgames draaien op een computer ver weg en worden naar je scherm gestreamd. Je hebt een account bij de gamedienst en een goede internetverbinding nodig.\n\n1. Open de [Launcher](expanseos://launcher) en klik op **Voeg web-apps toe…**.\n2. Voeg onder **Games** **GeForce NOW**, **Xbox Cloud Gaming**, **Amazon Luna** of **Boosteroid** toe.\n3. Open hem en log in.\n4. Start een game.\n\nDruk op **Esc** om volledig scherm te sluiten.\n\n## Spelen met een controller\n\nVerbind een controller met je iPhone en de game gebruikt hem. Zie [Een gamecontroller gebruiken](expanseos://guide/game-controllers).\n\nGeen controller? Gebruik je iPhone:\n\n1. Klik op het venster van de game zodat het vooraan staat.\n2. Tik op **Controller** onder de trackpad op het iPhone-scherm. Zie je die niet, tik dan op **•••** en kies **Gebruik als controller**.\n3. Draai je iPhone een kwartslag en tik op **Begin met spelen**.\n\nKies **Indelingen** voor een indeling die bij je game past, zoals racen of shooter. Wil je terug naar de trackpad, houd dan de knop bovenaan in het midden ingedrukt.\n\nJe kunt ook met toetsenbord en muis spelen, als de game dat ondersteunt.\n\n## Als de game hapert\n\n- Ga dichter bij je wifirouter zitten. Een onstabiele verbinding is een veelvoorkomende oorzaak.\n- Laat je iPhone afkoelen. iOS kan hem vertragen als hij heet is.\n- Met AirPlay kan de besturing vertraagd aanvoelen. Een kabel reageert sneller.\n\n::: more\nZie ook [Batterij, opladen en warmte](expanseos://guide/battery-charging-and-heat).\n:::\n"
+  },
+  {
+   "id": "remote-desktop",
+   "section": "web",
+   "symbol": "desktopcomputer",
+   "title": "Een andere computer bedienen",
+   "summary": "Gebruik je Mac-, Windows- of Linux-computer vanuit ExpanseOS met Chrome Remote Desktop.",
+   "tags": [
+    "extern bureaublad",
+    "remote desktop",
+    "Chrome Remote Desktop",
+    "Chrome Extern bureaublad",
+    "Mac",
+    "Windows",
+    "pc",
+    "Linux",
+    "bedienen",
+    "overnemen",
+    "werkcomputer"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "Met Chrome Remote Desktop van Google zie je het bureaublad van je computer in een venster en bedien je het met je muis en toetsenbord.\n\n## De computer eenmalig instellen\n\n1. Open op de computer die je wilt bedienen Chrome en ga naar [remotedesktop.google.com/access](https://remotedesktop.google.com/access).\n2. Log in met je Google-account en volg de stappen om externe toegang in te stellen.\n\nDe computer moet aan blijven, niet in de slaapstand, en verbonden zijn met internet.\n\n## Verbinden vanuit ExpanseOS\n\n1. Open de [Launcher](expanseos://launcher) en klik op **Voeg web-apps toe…**.\n2. Voeg onder **Werk** **Chrome Remote Desktop** toe en open het.\n3. Log in met hetzelfde Google-account.\n4. Klik op je computer in de lijst.\n\nZegt de pagina van Google dat de nieuwste webfuncties nodig zijn, klik dan op **Continue Anyway**.\n\n## Goed om te weten\n\n- In volledig scherm werken het wiel, de muis en het iPhone-toetsenbord allemaal op de andere computer.\n- Je iPhone houdt een paar toetsencombinaties voor zichzelf, zoals **⌘Q**, **⌘H**, **⌘Tab** en **⌘Spatiebalk**. Ze komen niet aan op de andere computer.\n- Laat een werkcomputer dit niet instellen, vraag het dan aan de beheerders ervan.\n\n::: more\nWil je in plaats daarvan opdrachten op een computer typen, zie dan [Verbinden met een computer via Terminal](expanseos://guide/terminal).\n:::\n"
+  },
+  {
+   "id": "using-your-iphone-while-connected",
+   "section": "iphone",
+   "symbol": "iphone",
+   "title": "Je iPhone gebruiken met een scherm",
+   "summary": "Wat het iPhone-scherm doet terwijl je bureaublad op de monitor staat, en wat er gebeurt als je een andere app opent.",
+   "tags": [
+    "iPhone",
+    "trackpad",
+    "toetsenbord",
+    "snelle instellingen",
+    "andere apps",
+    "bellen",
+    "gesprekken",
+    "Ga verder op je iPhone",
+    "Niet storen"
+   ],
+   "body": "Terwijl je bureaublad op de monitor staat, is het iPhone-scherm de trackpad en het toetsenbord ervan. Houd ExpanseOS de hele tijd open op de iPhone.\n\n::: beside\n![De iPhone-trackpad met de knoppen Klik en Klik met rechts onder het vlak](welcome-trackpad.png)\n\n- **Toetsenbord** opent het iPhone-toetsenbord om op het bureaublad te typen.\n- **Launcher** opent de Launcher op de monitor.\n- Het **tandwiel** opent de snelle instellingen, zoals donker of licht, accentkleur, interfacegrootte en schermaanpassing.\n- Staat een video op de monitor volledig scherm, dan toont de iPhone de afspeelbediening.\n\nHet iPhone-scherm dimt na een minuut als je het niet aanraakt. Dat bespaart stroom en je bureaublad blijft aan. Raak het iPhone-scherm aan om het weer op te lichten. Je wijzigt de tijd in de [Instellingen voor energiebesparing](expanseos://settings/energy).\n:::\n\n## Een andere iPhone-app openen\n\niOS geeft de monitor alleen aan ExpanseOS zolang ExpanseOS vooraan staat. Open je een andere iPhone-app, dan toont de monitor het eigen scherm van de iPhone.\n\nOpen ExpanseOS opnieuw en je bureaublad komt terug.\n\n## Als de iPhone een antwoord nodig heeft\n\nSommige vragen, zoals Face ID of toestemming om de camera te gebruiken, beantwoord je altijd op de iPhone. De monitor zegt dan dat je op je iPhone verder moet gaan.\n\n## Onderbrekingen voorkomen\n\n1. Open op je iPhone het bedieningspaneel.\n2. Tik op **Focus** en dan op **Niet storen**.\n\nZie je Focus niet, voeg het dan toe in Instellingen › Bedieningspaneel.\n\n::: more\nZie ook: [Je iPhone als trackpad en toetsenbord](expanseos://guide/iphone-trackpad-and-keyboard), [Loskoppelen en doorgaan](expanseos://guide/unplug-and-continue)\n:::\n"
+  },
+  {
+   "id": "iphone-notifications",
+   "section": "iphone",
+   "symbol": "bell.badge",
+   "title": "iPhone-meldingen op de monitor",
+   "summary": "Toon berichten, inlogcodes en andere meldingen op je bureaublad met de app Opdrachten van Apple.",
+   "tags": [
+    "meldingen",
+    "notificaties",
+    "Berichten",
+    "sms",
+    "verificatiecode",
+    "tweestapsverificatie",
+    "2FA",
+    "Opdrachten",
+    "Shortcuts",
+    "automatisering",
+    "WhatsApp",
+    "Toon op monitor"
+   ],
+   "body": "ExpanseOS kan de meldingen tonen die je iPhone ontvangt, zoals nieuwe berichten en inlogcodes. Daarvoor gebruikt het een automatisering in de app Opdrachten van Apple, die je één keer instelt. Je hebt iOS 27 of nieuwer nodig.\n\n## Berichten instellen\n\n1. Open op de monitor de [Instellingen voor meldingen](expanseos://settings/notifications). Klik onder **iPhone-apps** op **Zo stel je het in**. **Bekijk video** toont de stappen.\n2. Klik op **Open opdracht**. Tik op je iPhone op **Voeg opdracht toe**.\n3. Ga in Opdrachten terug naar **Bibliotheek** en tik op **Automatisering**.\n4. Zet de schakelaar van de nieuwe automatisering aan.\n\nVraagt Opdrachten of de opdracht toegang tot Berichten mag hebben, tik dan op **Sta altijd toe**.\n\n## Een andere app instellen\n\nMaak per app één automatisering.\n\n1. Open in Opdrachten op je iPhone **Automatisering** en tik op de knop om toe te voegen.\n2. Kies **Melding** en kies daarna één app.\n3. Zet **Voer onmiddellijk uit** aan en tik op **Volgende**.\n4. Kies **Nieuwe lege automatisering**.\n5. Voeg de actie **Toon op monitor** toe.\n6. Stel **App**, **Titel**, **Tekst**, **Afzender** en **Ontvangers** in op de bijbehorende waarden van de melding.\n7. Tik op **Gereed**.\n\nDe app verschijnt na zijn eerste melding onder **iPhone-apps**. Klik er daar op om het uiterlijk van zijn meldingen te wijzigen of ze uit te zetten.\n\n## Een melding lezen en openen\n\nKlik op een melding om haar uit te vouwen en de hele tekst te lezen. **Kopieer** kopieert de tekst. **Open in** met de naam van de app opent de app.\n\n- Heb je dezelfde dienst als web-app in ExpanseOS geïnstalleerd, dan opent die op de monitor. Anders opent de app op je iPhone en toont de monitor het scherm van de iPhone tot je teruggaat naar ExpanseOS.\n- Met de kant-en-klare opdracht voor Berichten opent een bericht in zijn eigen gesprek. Moet ExpanseOS de afzender opzoeken, dan vraagt je iPhone eenmalig om toegang tot je contacten.\n- Zolang dezelfde dienst in ExpanseOS open is en meldingen mag sturen, zie je alleen zijn eigen melding, niet ook nog een kopie van de iPhone.\n\nVan andere apps dan Berichten geeft iOS alleen de eerste 256 tekens door. Open de app om de rest te lezen.\n\n## Een inlogcode gebruiken\n\nEen melding met een code heeft een knop **Vul** als er op een webpagina een codeveld is geselecteerd. Anders heeft ze **Kopieer code**. De melding wordt na 3 minuten verwijderd.\n\n## Als er niets op de monitor verschijnt\n\n- Controleer of de automatisering aan staat in Opdrachten en is ingesteld op **Voer onmiddellijk uit**.\n- Controleer of de velden van **Toon op monitor** zijn ingevuld.\n- Controleer in de [Instellingen voor meldingen](expanseos://settings/notifications) of **Stil** uit staat en de app niet is uitgezet.\n- Houd je bureaublad op de monitor. Meldingen die binnenkomen terwijl het daar niet staat, worden niet later getoond.\n\nExpanseOS bewaart geen iPhone-meldingen. Ze zijn weg als het sluit.\n"
+  },
+  {
+   "id": "battery-charging-and-heat",
+   "section": "iphone",
+   "symbol": "battery.75percent",
+   "title": "Batterij, opladen en warmte",
+   "summary": "Laad op tijdens het werken, houd je iPhone koel en zie wat de meeste stroom verbruikt.",
+   "tags": [
+    "batterij",
+    "accu",
+    "opladen",
+    "oplader",
+    "heet",
+    "warm",
+    "oververhit",
+    "stroom",
+    "energie",
+    "USB-C-hub",
+    "20 W",
+    "energiebesparingsmodus"
+   ],
+   "body": "**Laad je iPhone op terwijl je werkt.** Een heel scherm aansturen kost meer stroom dan gewoon iPhone-gebruik, dus de batterij raakt sneller leeg en de iPhone kan warm worden.\n\n::: cards 2 cable.connector bolt\n- **iPhone met USB-C:** gebruik een USB-C-hub met HDMI en een oplaadpoort, vaak aangeduid met \"PD\" of \"power pass-through\".\n- **iPhone met een Lightning-poort:** de Lightning Digital AV Adapter van Apple heeft een eigen oplaadpoort.\n:::\n\nZegt ExpanseOS **Lader houdt het niet bij**, gebruik dan een oplader van 20 W of sterker.\n\n## Houd je iPhone koel\n\n- Geef hem lucht. Een dikke hoes, een zachte ondergrond of direct zonlicht maken hem heter. Een standaard helpt.\n- Videogesprekken met de camera aan geven de meeste warmte. Zet bij een lang gesprek de camera uit of probeer de oplader los te koppelen.\n- Wordt je iPhone heet, dan kan iOS hem vertragen of het opladen pauzeren. Dat is normaal en gaat over als hij afkoelt.\n- Zie je **iPhone raakt oververhit**, koppel dan het scherm los en laat de iPhone afkoelen.\n\n## Minder stroom gebruiken\n\n- Open [Taakbeheer](expanseos://app/com.pocketdesktop.taskmanager) om te zien wat energie verbruikt en sluit wat je niet nodig hebt.\n- Kies in de [Instellingen voor energiebesparing](expanseos://settings/energy) wanneer het iPhone-scherm dimt en wanneer het scherm in slaapstand gaat. Je kunt voor batterij en aangesloten verschillende tijden instellen.\n- Zegt ExpanseOS dat een app veel energie verbruikt, klik dan op **Laad opnieuw**.\n\niOS kan een HDMI- of AirPlay-scherm niet in stand-by zetten. Als het scherm in slaapstand gaat, wordt het beeld zwart maar blijft de monitor aan. Zet de monitor zelf uit als je even weggaat.\n"
+  },
+  {
+   "id": "lock-and-passcode",
+   "section": "iphone",
+   "symbol": "lock",
+   "title": "Vergrendelen en een code instellen",
+   "summary": "Vergrendel de monitor als je wegloopt en ontgrendel hem met een code of je iPhone.",
+   "tags": [
+    "vergrendelen",
+    "slot",
+    "toegangscode",
+    "wachtwoord",
+    "beveiliging",
+    "Face ID",
+    "privacy",
+    "automatisch vergrendelen",
+    "code vergeten",
+    "weglopen"
+   ],
+   "body": "Druk op **⌥⌘L** (Alt+Win+L) of kies **Vergrendel nu** in het menu ExpanseOS, linksboven in de menubalk.\n\nTyp je bureaubladcode op de monitor om te ontgrendelen. Heb je er geen ingesteld, kies dan **Ontgrendel met iPhone** en bevestig met Face ID of de toegangscode van je iPhone.\n\n## Een code instellen\n\nDe bureaubladcode heeft zes cijfers. Ze staat los van de toegangscode van je iPhone, maar je iPhone moet wel eerst een toegangscode hebben.\n\n1. Open de [Instellingen voor toegangscode en beveiliging](expanseos://settings/security).\n2. Klik op **Stel toegangscode in…** en bevestig op je iPhone.\n3. Typ zes cijfers en typ ze daarna nog eens.\n\nDezelfde code wordt op de monitor gebruikt om je bewaarde wachtwoorden te tonen en in te vullen.\n\n## Automatisch vergrendelen\n\nAutomatisch vergrendelen staat uit tot je het kiest, tijdens de configuratie of in de [Instellingen voor toegangscode en beveiliging](expanseos://settings/security):\n\n- **Vergrendel bij inactiviteit** vergrendelt na 1, 5 of 15 minuten, of na 1 uur. Niet tijdens een video op volledig scherm, een presentatie of een opname.\n- **Vergrendel als de schermbeveiliging start of schermen in de slaapstand gaan.**\n- **Vergrendel als een scherm wordt verbonden.**\n\nKoppel je het scherm los terwijl het bureaublad is vergrendeld, dan is het nog vergrendeld als je weer verbindt.\n\nJe kunt ook kiezen wat het vergrendelde bureaublad toont. Wekkers, timers en batterijwaarschuwingen verschijnen altijd.\n\n## Als je je code vergeet\n\nKies op het vergrendelde bureaublad **Zet toegangscode terug…**. Bevestig op je iPhone dat jij het bent en kies een nieuwe code.\n"
+  },
+  {
+   "id": "unplug-and-continue",
+   "section": "iphone",
+   "symbol": "powerplug",
+   "title": "Loskoppelen en doorgaan",
+   "summary": "Je bureaublad blijft bewaard als je loskoppelt, en recente onderdelen openen op je iPhone.",
+   "tags": [
+    "loskoppelen",
+    "stekker eruit",
+    "verbinding verbreken",
+    "opnieuw verbinden",
+    "doorgaan",
+    "verdergaan",
+    "bewaard",
+    "vensters",
+    "hervatten",
+    "handoff",
+    "werk kwijt"
+   ],
+   "body": "Je kunt het scherm op elk moment loskoppelen. ExpanseOS bewaart je bureaublad en je vensters staan er weer als je opnieuw verbindt.\n\nAls je loskoppelt:\n\n- Audio blijft spelen. Video pauzeert.\n- Presentaties, schermopnamen en het delen van je scherm stoppen.\n\n## Verdergaan op je iPhone\n\n::: beside\nZonder verbonden scherm toont ExpanseOS op je iPhone **Ga verder op je iPhone**: je recente documenten, browsertabbladen en wat er speelt.\n\n![Het beginscherm van de iPhone met recente documenten en tabbladen onder Ga verder op je iPhone](welcome-continue.png)\n\n- Tik op een document om het op je iPhone te openen.\n- Tik op een browsertabblad om de pagina in zijn eigen app of in Safari te openen.\n- Veeg een onderdeel weg om het te verwijderen. Het wordt dan ook niet meer op je bureaublad heropend.\n\nHeeft een document op het bureaublad niet-bewaarde wijzigingen, dan opent de iPhone de laatst bewaarde versie. Wil je met de nieuwste versie verder, bewaar je werk dan voordat je loskoppelt.\n:::\n\n## Opnieuw verbinden\n\nOpen ExpanseOS en sluit het scherm aan. Je bureaublad komt terug. Heb je meer dan één bewaard bureaublad, dan kun je kiezen welk je opent.\n\nStaat er op de iPhone **Je bureaublad is opgeborgen** terwijl het scherm is verbonden, tik dan op **Verbind opnieuw**.\n\n::: more\nZie ook: [Meerdere bureaubladen gebruiken](expanseos://guide/saved-desktops), [Backup maken en terugzetten](expanseos://guide/backup-and-restore)\n:::\n"
+  },
+  {
+   "id": "backup-and-restore",
+   "section": "iphone",
+   "symbol": "arrow.counterclockwise.icloud",
+   "title": "Backup maken en terugzetten",
+   "summary": "Wat er in automatische backups zit, en hoe je ze terugzet op deze iPhone of een nieuwe.",
+   "tags": [
+    "backup",
+    "back-up",
+    "reservekopie",
+    "terugzetten",
+    "herstellen",
+    "iCloud",
+    "nieuwe iPhone",
+    "opnieuw installeren",
+    "instellingen kwijt",
+    "Notities",
+    "overzetten"
+   ],
+   "body": "ExpanseOS maakt na elke sessie een backup van je instellingen, bureaubladen en Notities in iCloud, als er iets is veranderd. De laatste 5 backups worden bewaard. Je moet op je iPhone zijn ingelogd bij iCloud.\n\nTwee dingen zitten niet in een backup:\n\n::: cards 2 key folder\n- **Wachtwoorden en inloggegevens.** Na het terugzetten log je opnieuw in op websites.\n- **Je andere bestanden.** Staat de map ExpanseOS in iCloud Drive, dan zijn ze daar al. Staat ze op deze iPhone, dan worden ze verwijderd als je de app verwijdert. Wil je de map verplaatsen, open dan [Instellingen voor opslag](expanseos://settings/storage) en kies **Verplaats naar iCloud…**.\n:::\n\n## Nu een backup maken\n\n1. Open de [Instellingen voor backup](expanseos://settings/backup).\n2. Klik op **Maak nu een backup**.\n\nWil je backups in een map bewaren in plaats van in iCloud, klik dan op dezelfde plek op **Wijzig…**.\n\n## Een backup terugzetten\n\n1. Open de [Instellingen voor backup](expanseos://settings/backup).\n2. Zoek onder **Zet terug** de gewenste backup en klik op **Zet terug…**.\n3. Controleer wat erin zit en klik op **Zet terug**.\n4. Sluit ExpanseOS en open het opnieuw om af te ronden.\n\nExpanseOS bewaart eerst een backup van wat er nu op de iPhone staat, zodat je terug kunt.\n\n## Overstappen op een nieuwe iPhone\n\nLog in met hetzelfde iCloud-account, installeer ExpanseOS en open het. De configuratie biedt je nieuwste iCloud-backup aan. Kies **Zet terug**.\n\nBiedt de configuratie die niet aan, bijvoorbeeld nadat je de app opnieuw hebt geïnstalleerd, rond dan de configuratie af en zet de backup terug via de [Instellingen voor backup](expanseos://settings/backup). Je backups staan er nog.\n"
+  },
+  {
+   "id": "windows-wont-move",
+   "section": "troubleshooting",
+   "symbol": "macwindow",
+   "title": "Vensters bewegen niet",
+   "summary": "Zet voor een muis de instelling “Voer aanraakgebaren uit” uit, of houd Klik ingedrukt terwijl je op de trackpad sleept.",
+   "tags": [
+    "slepen",
+    "venster verplaatsen",
+    "formaat wijzigen",
+    "vast",
+    "muis",
+    "AssistiveTouch",
+    "Voer aanraakgebaren uit",
+    "Perform Touch Gestures",
+    "trackpad",
+    "titelbalk"
+   ],
+   "body": "::: columns computermouse iphone\n## Met een muis\n\nSchakel op je iPhone de instelling “Voer aanraakgebaren uit” uit:\n\n1. Open Instellingen › Toegankelijkheid › Aanraken › AssistiveTouch.\n2. Zet **Voer aanraakgebaren uit** uit.\n3. Ga terug naar ExpanseOS en sleep het venster aan de titelbalk.\n\nLaat AssistiveTouch zelf aan staan. Je iPhone heeft het nodig om een muis te gebruiken.\n\n## Met de iPhone-trackpad\n\nMet één vinger schuiven verplaatst alleen de aanwijzer. Zo sleep je:\n\n1. Zet de aanwijzer op de titelbalk van het venster.\n2. Houd met één vinger **Klik** onder het vlak ingedrukt.\n3. Schuif met een andere vinger over het vlak.\n4. Laat beide los.\n\nWil je het formaat van een venster wijzigen, doe dan hetzelfde met de aanwijzer op de rand van het venster.\n:::\n\n## Als het nog steeds niet beweegt\n\n- Sleep een leeg deel van de titelbalk, niet een knop of een browsertabblad.\n- Staat het venster op volledig scherm, sluit dat dan eerst met **⌃⌘F** (Ctrl+Win+F).\n- Staat er een dialoogvenster boven het venster, sluit dat dan.\n\n::: more\nZie ook: [Vensters verplaatsen en ordenen](expanseos://guide/move-and-arrange-windows), [Een muis verbinden](expanseos://guide/connect-a-mouse)\n:::\n"
+  },
+  {
+   "id": "pointer-slow-or-laggy",
+   "section": "troubleshooting",
+   "symbol": "cursorarrow.motionlines",
+   "title": "De aanwijzer is traag, snel of loopt achter",
+   "summary": "Stel de snelheid van de aanwijzer in, en gebruik een kabel en de gamemodus tegen vertraging.",
+   "tags": [
+    "aanwijzer",
+    "cursor",
+    "lag",
+    "vertraging",
+    "traag",
+    "snel",
+    "snelheid",
+    "Snelheid aanwijzer",
+    "versnelling",
+    "AirPlay",
+    "gamemodus",
+    "latentie",
+    "haperen"
+   ],
+   "body": "Beweegt de aanwijzer soepel maar te traag of te snel, pas dan de snelheid aan. Volgt hij je hand te laat, dan komt de vertraging meestal door AirPlay of de tv.\n\n## De aanwijzer loopt achter\n\n1. **Gebruik een kabel.** AirPlay voegt vertraging toe. Een USB-C- of HDMI-kabel reageert het snelst.\n2. **Zet de gamemodus of pc-modus van de tv aan.** Veel tv’s bewerken het beeld eerst, wat vertraging geeft. Kijk bij de beeldinstellingen van de tv.\n3. **Sluit wat je niet nodig hebt.** Open [Taakbeheer](expanseos://app/com.pocketdesktop.taskmanager) om te zien wat druk bezig is. Is je iPhone heet, laat hem dan afkoelen.\n\n## Een muis is te snel of te traag\n\nJe iPhone past de snelheid van een muis aan voordat ExpanseOS die ontvangt, dus stel eerst de iPhone in.\n\n1. Open op je iPhone Instellingen › Toegankelijkheid › Aanraken › AssistiveTouch.\n2. Zet **Snelheid aanwijzer** op de laagste stand. Is de aanwijzer dan te traag, verhoog hem een beetje.\n3. Open op het bureaublad de [Instellingen voor invoer en toetsenbord](expanseos://settings/input) en stel **Snelheid** in onder **Muis**.\n\n## De iPhone-trackpad is te snel of te traag\n\nOpen de [Instellingen voor invoer en toetsenbord](expanseos://settings/input) en wijzig **Snelheid** en **Versnelling** onder **Trackpad**. Met meer versnelling verplaatst een snelle veeg de aanwijzer verder.\n\nJe komt ook bij deze schuifknoppen door in de menubalk op het muis- of toetsenbordsymbool te klikken.\n\n::: more\nZie ook: [AirPlay gebruiken](expanseos://guide/use-airplay), [De muis werkt niet](expanseos://guide/mouse-not-working)\n:::\n"
+  },
+  {
+   "id": "mouse-not-working",
+   "section": "troubleshooting",
+   "symbol": "computermouse",
+   "title": "De muis werkt niet",
+   "summary": "Zet AssistiveTouch aan en koppel de muis daar, niet in de gewone Bluetooth-instellingen.",
+   "tags": [
+    "muis",
+    "Bluetooth",
+    "USB",
+    "koppelen",
+    "AssistiveTouch",
+    "scrollen",
+    "scrollwiel",
+    "rechtsklik",
+    "rechtermuisknop",
+    "Magic Mouse",
+    "niet herkend"
+   ],
+   "body": "## De aanwijzer beweegt niet\n\nOp je iPhone moet AssistiveTouch aan staan om een muis te gebruiken.\n\n1. Open op je iPhone Instellingen › Toegankelijkheid › Aanraken › AssistiveTouch.\n2. Zet **AssistiveTouch** aan.\n3. Sluit een USB-muis aan op je hub. Koppelen is niet nodig.\n4. Zet een Bluetooth-muis in de koppelmodus. Tik op dezelfde plek op de iPhone op **Apparaten** en dan op **Bluetooth-apparaten**, en kies de muis.\n\nEen muis verschijnt niet in Instellingen › Bluetooth. Apple houdt het koppelen van muizen binnen AssistiveTouch.\n\nWerkte de muis eerder wel, zet hem dan uit en weer aan, of trek de stekker eruit en sluit hem opnieuw aan.\n\n## De muis klikt of opent dingen vanzelf\n\nZet in de instellingen van AssistiveTouch **Stilhoudbediening** en **Voer aanraakgebaren uit** uit. Stilhoudbediening klikt als de aanwijzer stilstaat. Staat “Voer aanraakgebaren uit” aan, dan kan slepen het bedieningspaneel of Siri op je iPhone openen.\n\n## Een rechtsklik werkt als een gewone klik\n\nDit gebeurt op één plek: waar de ronde AssistiveTouch-knop op het iPhone-scherm staat, ook als de knop verborgen is. iOS geeft de rechterknop daar niet door. Zet **Toon menu altijd** aan als je de knop wilt zien, en sleep hem dan naar de rechteronderhoek van het iPhone-scherm.\n\n## Het wiel scrollt niet, of scrollt te ver\n\n- Wijzig **Wielsnelheid** onder **Muis** in de [Instellingen voor invoer en toetsenbord](expanseos://settings/input).\n- Een Magic Mouse van de eerste generatie beweegt en klikt maar scrollt niet op iPhone. Nieuwere modellen van de Magic Mouse maken geen verbinding met iPhone. Gebruik een muis met een scrollwiel.\n- Heeft een andere muis dit probleem, scrol dan een paar keer en [verstuur meteen feedback](expanseos://guide/contact-support).\n\n## Dit is normaal\n\n- op het iPhone-scherm verschijnt ook een kleine cursor\n- de thuisbalk is op de iPhone verborgen als er een muis is verbonden.\n\n::: more\nZie ook: [Een muis verbinden](expanseos://guide/connect-a-mouse), [Vensters bewegen niet](expanseos://guide/windows-wont-move)\n:::\n"
+  },
+  {
+   "id": "keys-missing-or-wrong",
+   "section": "troubleshooting",
+   "symbol": "keyboard.badge.ellipsis",
+   "title": "Toetsen ontbreken of kloppen niet",
+   "summary": "Controleer de indeling van het hardwaretoetsenbord op je iPhone en daarna Muistoetsen.",
+   "tags": [
+    "toetsenbord",
+    "indeling",
+    "taal",
+    "verkeerde letters",
+    "toetsen werken niet",
+    "Muistoetsen",
+    "Mouse Keys",
+    "symbolen",
+    "apenstaartje",
+    "QWERTY",
+    "AZERTY",
+    "toetsencombinaties"
+   ],
+   "body": "## Toetsen typen het verkeerde teken\n\nJe iPhone bepaalt welke indeling een aangesloten toetsenbord gebruikt. Zorg dat die bij je toetsenbord past.\n\n1. Verbind het toetsenbord.\n2. Open op je iPhone Instellingen › Algemeen › Toetsenbord › Hardwaretoetsenbord.\n3. Kies de taal en indeling die op je toetsenbord zijn gedrukt.\n\n## Sommige letters en cijfers typen helemaal niet\n\nDoen 7, 8, 9, U, I, O, J, K, L en M niets, dan staat Muistoetsen aan. Die functie gebruikt deze toetsen om de aanwijzer te verplaatsen. Bij sommige indelingen gaat het om de toetsen ernaast, zoals 6 of H.\n\n1. Open op je iPhone Instellingen › Toegankelijkheid › Aanraken › AssistiveTouch › Muistoetsen.\n2. Zet **Muistoetsen** uit.\n3. Zet ook **Option-toets aan/uit** uit. Staat dat aan, dan gaat Muistoetsen weer aan als je vijf keer op de Option-toets (Alt) drukt.\n\n## Een toetsencombinatie werkt niet\n\n- Op een Windows-toetsenbord is **⌘** de Windows-toets, **⌥** is Alt en **⌃** is Ctrl.\n- Je iPhone houdt **⌘Q** (Win+Q) voor zichzelf en gaat naar het beginscherm. Gebruik **⌥Q** (Alt+Q) om een app te stoppen.\n\n## Het toetsenbord typt niets\n\n- Klik op het venster of tekstveld waarin je wilt typen.\n- Controleer bij een Bluetooth-toetsenbord in Instellingen › Bluetooth of het is verbonden.\n- Haal een USB-toetsenbord uit de hub en sluit het opnieuw aan.\n\n::: more\nZie ook: [Een toetsenbord verbinden](expanseos://guide/connect-a-keyboard), [Toetsencombinaties](expanseos://guide/keyboard-shortcuts)\n:::\n"
+  },
+  {
+   "id": "no-picture",
+   "section": "troubleshooting",
+   "symbol": "display.trianglebadge.exclamationmark",
+   "title": "Geen beeld op het scherm",
+   "summary": "Controleer de kabel, de ingang en of ExpanseOS open is op je iPhone.",
+   "tags": [
+    "geen signaal",
+    "zwart scherm",
+    "geen beeld",
+    "niet herkend",
+    "kabel",
+    "adapter",
+    "HDMI",
+    "USB-C",
+    "AirPlay",
+    "synchrone weergave",
+    "dock",
+    "DisplayLink"
+   ],
+   "body": "De meest voorkomende oorzaak is een USB-C-kabel die alleen oplaadt. Probeer dit op volgorde:\n\n1. **Gebruik een kabel die video doorgeeft.** Veel USB-C-kabels doen dat niet, ook sommige die bij opladers zitten.\n2. **Kies de juiste ingang** op de monitor of tv.\n3. **Open ExpanseOS op je iPhone** en houd het vooraan.\n4. **Haal de kabel of adapter** uit de iPhone, wacht een paar seconden en sluit hem weer aan.\n5. **Sluit direct aan.** Laat docks, verlengkabels en switches weg om te zien welk onderdeel het probleem veroorzaakt.\n\n## Controleer of je iPhone en adapter video kunnen versturen\n\n- iPhone Air, iPhone 17e en iPhone 16e kunnen geen video via hun USB-C-poort versturen. [Gebruik AirPlay](expanseos://guide/use-airplay).\n- iPhones met een Lightning-poort hebben de Lightning Digital AV Adapter van Apple nodig, of AirPlay.\n- Een USB-C-dock of -hub moet DisplayPort Alt Mode ondersteunen. DisplayLink-docks werken niet met iPhone.\n\n## De monitor toont het scherm van je iPhone in plaats van het bureaublad\n\nDe verbinding werkt, maar ExpanseOS staat niet vooraan. Open ExpanseOS op je iPhone. Staat er **Je bureaublad is opgeborgen**, tik dan op **Verbind opnieuw**.\n\n## Het beeld werd zwart tijdens het werken\n\nMogelijk is het scherm in slaapstand. Beweeg de aanwijzer of druk op een toets. Je wijzigt wanneer het in slaapstand gaat in de [Instellingen voor energiebesparing](expanseos://settings/energy).\n\n## Als je nog steeds niets ziet\n\nOpen op je iPhone ExpanseOS en tik op **Help**. Kies hoe je verbindt om de stappen te zien, of tik op **Neem contact op met support** om ons te schrijven. Dit werkt zonder scherm.\n\n::: more\nZie ook: [Wat je nodig hebt](expanseos://guide/what-you-need), [Een adapter, hub of dock kiezen](expanseos://guide/adapters-hubs-and-docks)\n:::\n"
+  },
+  {
+   "id": "picture-dim-flickers-or-wrong-size",
+   "section": "troubleshooting",
+   "symbol": "sun.min",
+   "title": "Beeld is donker, flikkert of heeft de verkeerde maat",
+   "summary": "Los korte zwarte beelden, fletse kleuren, afgesneden randen en een uitgerekt bureaublad op.",
+   "tags": [
+    "flikkeren",
+    "knipperen",
+    "zwart beeld",
+    "donker",
+    "dof",
+    "flets",
+    "HDR",
+    "wazig",
+    "onscherp",
+    "uitgerekt",
+    "ultrawide",
+    "overscan",
+    "afgesneden",
+    "resolutie",
+    "1080p",
+    "4K"
+   ],
+   "body": "## Het beeld wordt even zwart\n\nDit komt meestal door de adapter of kabel.\n\n1. Heeft de adapter of hub een oplaadpoort, sluit daar dan een oplader op aan. Sommige hebben die extra stroom nodig.\n2. Probeer een andere HDMI-kabel. Gebruik voor 4K een gecertificeerde Premium High Speed- of Ultra High Speed-kabel.\n3. Open de [Instellingen voor scherm en weergave](expanseos://settings/display) en kies, als **Resolutie** een keuze biedt, een 1080p-formaat (1920 × 1080). Stoppen de zwarte beelden, dan kan de kabel of adapter de hogere resolutie niet bijhouden.\n\nZiet de nieuwe resolutie er niet goed uit, wacht dan. ExpanseOS gaat vanzelf terug naar de vorige, tenzij je ervoor kiest haar te behouden.\n\n## Het beeld is donker of de kleuren zijn flets\n\nDit is meestal een instelling van de monitor of tv.\n\n- Wijzig de beeldmodus. Eco- en filmmodi zijn vaak donker.\n- Verhoog de helderheid en zet automatische helderheid uit.\n- Heeft hij een HDR-instelling voor de ingang, zet die dan uit en vergelijk.\n\nHet gedimde iPhone-scherm is normaal en heeft geen invloed op de monitor.\n\n## De randen zijn afgesneden\n\nVeel tv’s vergroten het beeld. Zoek in de beeldinstellingen van de tv naar \"Just Scan\", \"Screen Fit\" of een vergelijkbare optie. Helpt dat niet, verhoog dan **Veilige marge** onder **Geavanceerde instellingen** in de [Instellingen voor scherm en weergave](expanseos://settings/display).\n\n## Het beeld is uitgerekt op een ultrawide monitor\n\niPhone kan alleen een 16:9-beeld versturen, dus een bredere monitor rekt het uit. Open in de [Instellingen voor scherm en weergave](expanseos://settings/display) **Geavanceerde instellingen** en kies de vorm van je monitor bij **Monitorvorm**. Tekst is iets minder scherp. Voor een scherper beeld met zwarte balken aan de zijkanten stel je in plaats daarvan de beeldverhouding van de monitor zelf in op 16:9.\n\n## Tekst en knoppen zijn te klein of te groot\n\nWijzig **Interfacegrootte** in dezelfde instellingen. Wil je alles schalen, ook webpagina’s, gebruik dan **Schermschaal** onder **Geavanceerde instellingen**.\n\n::: more\nZie ook: [Resolutie en grootte wijzigen](expanseos://guide/resolution-and-size), [Geen beeld op het scherm](expanseos://guide/no-picture)\n:::\n"
+  },
+  {
+   "id": "video-and-sound",
+   "section": "troubleshooting",
+   "symbol": "speaker.wave.2",
+   "title": "Problemen met video en geluid",
+   "summary": "Kies waar geluid klinkt, wijzig het volume en laad een vastgelopen pagina opnieuw.",
+   "tags": [
+    "geluid",
+    "audio",
+    "volume",
+    "dempen",
+    "speakers",
+    "luidsprekers",
+    "koptelefoon",
+    "HDMI",
+    "AirPods",
+    "uitvoer",
+    "video",
+    "deze pagina werkt niet meer",
+    "geheugen"
+   ],
+   "body": "## Geluid klinkt op de verkeerde plek\n\n1. Klik op het geluidssymbool in de menubalk.\n2. Klik op **Kies uitvoer…**.\n3. Kies op je iPhone waar het geluid moet klinken.\n\nBluetooth-koptelefoons verschijnen daar nadat je ze op je iPhone in Instellingen › Bluetooth hebt gekoppeld.\n\nWordt de monitor leeg nadat je de speaker van de iPhone zelf hebt gekozen, kies dan in plaats daarvan het scherm of je koptelefoon voor het geluid en [verstuur feedback](expanseos://guide/contact-support).\n\n## Het volume verandert niet\n\nZegt het geluidsmenu dat het volume op het scherm wordt ingesteld, gebruik dan de knoppen of afstandsbediening van je monitor of tv. Via HDMI regelt het scherm het volume en veranderen de knoppen van de iPhone het niet.\n\n## Er is geen geluid\n\n- Controleer of de monitor speakers heeft. Veel monitoren hebben die niet. Heeft de jouwe er geen, gebruik dan een koptelefoon of sluit speakers aan.\n- Controleer of het geluid van de monitor of tv niet uit staat.\n- Controleer of de video of website zelf niet gedempt is.\n\n## \"Deze pagina werkt niet meer\"\n\nDe pagina gebruikte te veel geheugen of liep tegen een probleem aan. iOS beperkt hoeveel geheugen elke webpagina mag gebruiken en stopt een pagina die erboven komt.\n\n1. Klik op **Laad opnieuw**.\n2. Gebeurt het weer, sluit dan andere tabbladen en vensters die je niet nodig hebt en laad de pagina opnieuw.\n3. Is de pagina nog steeds te zwaar, zet dan extensies uit die je niet nodig hebt.\n\n## Video hapert\n\n- Kies een lagere kwaliteit in de videospeler.\n- Gebruik je AirPlay, probeer dan een kabel.\n- Is je iPhone heet, laat hem dan afkoelen. iOS vertraagt hem als hij te warm is.\n\n::: more\nZie ook: [Surfen op het web](expanseos://guide/browse-the-web), [Batterij, opladen en warmte](expanseos://guide/battery-charging-and-heat)\n:::\n"
+  },
+  {
+   "id": "dropbox-files-missing",
+   "section": "troubleshooting",
+   "symbol": "questionmark.folder",
+   "title": "Dropbox-bestanden ontbreken of openen niet",
+   "summary": "Open de Dropbox-app om de bestanden te verversen, of wis de cache.",
+   "tags": [
+    "Dropbox",
+    "cloud",
+    "bestanden",
+    "ontbreken",
+    "weg",
+    "verdwenen",
+    "downloaden",
+    "cache",
+    "synchroniseren"
+   ],
+   "body": "Je ziet mogelijk deze melding als je een Dropbox-bestand opent, en het bestand kan uit de lijst verdwijnen:\n\n> “photo.png” kon niet worden gedownload omdat de clouddienst het niet kan vinden. Als je de app van de dienst opent, wordt deze map misschien ververst.\n\n**Het bestand wordt niet uit Dropbox verwijderd.** ExpanseOS haalt je bestanden op via de Dropbox-app op je iPhone. De melding kan verschijnen als de bestandslijst die die app bewaart, verouderd is.\n\n## Oplossen\n\n1. Open op je iPhone de Dropbox-app en controleer of het bestand er staat. Zo niet, kijk dan bij de verwijderde bestanden op dropbox.com.\n2. Ga terug naar ExpanseOS en open het bestand opnieuw.\n\nHelpt dat niet, wis dan de cache van de Dropbox-app:\n\n1. Heb je Dropbox-bestanden op je iPhone gewijzigd, wacht dan eerst tot ze zijn geüpload.\n2. Tik in de Dropbox-app op **Personal** en dan op het instellingentandwiel.\n3. Tik op **Native Files Integration** en dan op **Clear Cache**.\n4. Open in ExpanseOS [Bestanden](expanseos://app/com.pocketdesktop.files), selecteer **Dropbox** in de navigatiekolom en open het bestand opnieuw.\n\nDropbox kan deze namen in zijn app wijzigen.\n\n## Als het nog steeds niet werkt\n\n- Log uit bij de Dropbox-app en log opnieuw in.\n- Kies in Bestanden **Bestand › Voeg locatie toe…** en kies je Dropbox-map opnieuw.\n- Open hetzelfde bestand in de app Bestanden van Apple op je iPhone. Mislukt het daar ook, dan ligt het aan Dropbox. Opent het daar wel, [neem dan contact met ons op](expanseos://guide/contact-support) en stuur de melding die je ziet mee.\n\n::: more\nZie ook: [Cloudopslag](expanseos://guide/cloud-storage)\n:::\n"
+  },
+  {
+   "id": "iphone-apps-on-the-monitor",
+   "section": "limits",
+   "symbol": "apps.iphone",
+   "title": "Kan ik mijn iPhone-apps op de monitor gebruiken?",
+   "summary": "iOS laat de ene app de andere niet tonen, maar de meeste diensten werken in de browser of als web-app.",
+   "tags": [
+    "iPhone-apps",
+    "App Store",
+    "apps gebruiken",
+    "WhatsApp",
+    "Instagram",
+    "spiegelen",
+    "synchrone weergave",
+    "beperkingen",
+    "web-apps"
+   ],
+   "body": "Niet binnen ExpanseOS. iOS laat een app geen andere iPhone-apps in zijn vensters tonen. ExpanseOS heeft in plaats daarvan eigen bureaubladapps, en de meeste diensten die je gebruikt, hebben ook een website.\n\n## De dienst als web-app gebruiken\n\nEen web-app heeft een eigen venster en een eigen symbool in het Dock, ongeveer zoals een bureaubladapp.\n\n::: beside\n1. Klik onderaan de [Launcher](expanseos://launcher) op **Voeg web-apps toe…**.\n2. Kies een dienst uit de lijst of voeg een willekeurige website toe.\n\n![Het venster Web-apps met uitgelichte websites en een volledige lijst per categorie](welcome-web-apps.png)\n:::\n\n## Gebruiken wat al op je iPhone staat\n\n- Agenda, Herinneringen, Contacten en Foto’s tonen wat op je iPhone staat.\n- [Bestanden](expanseos://guide/files) opent documenten uit iCloud Drive en uit diensten zoals Dropbox.\n- [Berichten en andere meldingen](expanseos://guide/iphone-notifications) kunnen op je bureaublad verschijnen.\n- Klik met rechts op een bestand en kies **Open op iPhone** om het aan je iPhone door te geven.\n\n## De iPhone-app zelf gebruiken\n\nJe kunt elke iPhone-app openen terwijl het scherm is verbonden. iOS toont dan het eigen scherm van de iPhone op de monitor, in de vorm van de iPhone. Open ExpanseOS opnieuw om je bureaublad terug te krijgen.\n\n::: more\nZie ook: [Websites als apps gebruiken](expanseos://guide/web-apps), [Beperkingen van iPhone](expanseos://guide/known-limits)\n:::\n"
+  },
+  {
+   "id": "known-limits",
+   "section": "limits",
+   "symbol": "hand.raised",
+   "title": "Beperkingen van iPhone",
+   "summary": "Grenzen die van iPhone en iOS komen, en wat je in plaats daarvan kunt doen.",
+   "tags": [
+    "beperkingen",
+    "grenzen",
+    "twee monitoren",
+    "tweede scherm",
+    "uitbreiden",
+    "16:9",
+    "ultrawide",
+    "Google Drive",
+    "OneDrive",
+    "Apple Notities",
+    "Chromecast",
+    "DisplayLink"
+   ],
+   "body": "ExpanseOS werkt binnen de regels die iOS aan elke app stelt. Dit zijn de beperkingen waar mensen het vaakst naar vragen.\n\n## Schermen\n\n- **Eén scherm tegelijk.** iOS geeft apps één extern scherm. Een dock met twee uitgangen toont op beide hetzelfde beeld.\n- **16:9-beeld.** Bredere monitoren rekken het uit. Je kunt [de vorm corrigeren](expanseos://guide/picture-dim-flickers-or-wrong-size).\n- **1080p op iPhones met een Lightning-poort.**\n- **Geen stand-by.** Een app kan het beeld zwart maken, maar de monitor niet uitzetten.\n- **Geen Chromecast of DisplayLink-docks.** Gebruik een kabel of AirPlay.\n\n## iPhone-apps\n\n- iOS laat ExpanseOS geen [andere iPhone-apps](expanseos://guide/iphone-apps-on-the-monitor) in zijn vensters tonen.\n- Komt een andere iPhone-app naar voren, dan toont iOS het scherm van de iPhone op de monitor tot je teruggaat naar ExpanseOS.\n\n## Muis, toetsenbord en geluid\n\n- Voor een muis is AssistiveTouch nodig.\n- Een rechtsklik werkt als een gewone klik op de plek waar de AssistiveTouch-knop staat.\n- **⌘Q** (Win+Q) gaat naar het beginscherm van de iPhone. Gebruik **⌥Q** (Alt+Q).\n- Via HDMI wijzig je het volume op het scherm.\n\n## Bestanden, notities en wachtwoorden\n\n- De apps van Google Drive en OneDrive laten andere apps hun mappen niet openen. Gebruik ze in [Web](expanseos://app/com.pocketdesktop.web).\n- Apps kunnen Apple Notities niet lezen. Open in plaats daarvan [icloud.com/notes](https://www.icloud.com/notes) in Web.\n- Wachtwoorden die je uit Apple Wachtwoorden importeert, zijn een kopie. Latere wijzigingen in Apple Wachtwoorden verschijnen niet in ExpanseOS.\n\n## Meldingen\n\n- Voor iPhone-meldingen zijn iOS 27 en een [eenmalige instelling in Opdrachten](expanseos://guide/iphone-notifications) nodig.\n- Van andere apps dan Berichten geeft iOS alleen de eerste 256 tekens door.\n"
+  },
+  {
+   "id": "privacy",
+   "section": "support",
+   "symbol": "hand.raised.fill",
+   "title": "Je privacy in ExpanseOS",
+   "summary": "Wat op je iPhone blijft, wat online gaat en wat je ons zelf stuurt.",
+   "tags": [
+    "privacy",
+    "gegevens",
+    "data",
+    "tracking",
+    "analyse",
+    "advertenties",
+    "toestemming",
+    "beveiliging",
+    "diagnostiek",
+    "iCloud"
+   ],
+   "body": "ExpanseOS heeft geen analyses, geen gebruikstracking en geen advertenties. We zien je bestanden, surfgedrag, notities en wachtwoorden niet.\n\n## Waar je spullen staan\n\nJe bestanden staan in de map ExpanseOS, in je iCloud Drive of op je iPhone. Je kiest dat in de [Instellingen voor opslag](expanseos://settings/storage). ExpanseOS opent ook de mappen en diensten die je zelf toevoegt.\n\n## Toestemmingen\n\nExpanseOS vraagt toestemming voordat het je foto’s, contacten, agenda’s, herinneringen, camera, microfoon, locatie of dicteren gebruikt, en alleen als je iets gebruikt waarvoor dat nodig is. Je kunt ze elk uitzetten in Instellingen op je iPhone.\n\nWil je zien wat elke app in ExpanseOS mag gebruiken, open dan de [Instellingen voor privacy](expanseos://settings/privacy). Klik op **Trek in** om een toestemming in te trekken.\n\n## Wat online gaat\n\nVoor sommige dingen is internet nodig. ExpanseOS maakt dan verbinding met de dienst zelf, niet met ons:\n\n- websites die je bezoekt en de zoekmachine die je kiest\n- cloudaccounts waarbij je inlogt\n- iCloud, voor je bestanden en backups\n- de spraakherkenning van Apple, als je iPhone dicteren niet zelf kan herkennen.\n\nElke dienst heeft zijn eigen privacybeleid.\n\n## Wat je ons stuurt\n\nWe ontvangen alleen iets als je feedback verstuurt of naar support schrijft: je bericht, je e-mailadres zodat we kunnen antwoorden en, als je die aan laat staan, een schermafbeelding en diagnostische gegevens. Die gegevens beschrijven je opstelling, zoals het iPhone-model, de iOS-versie, het scherm, de batterij en de namen van je muis en toetsenbord. Ze bevatten nooit wat je hebt getypt of waarop je hebt geklikt.\n\nGebruik je een TestFlight-versie, dan kan Apple ook crashrapporten met ons delen, afhankelijk van de instellingen van je iPhone.\n\nLees het volledige beleid op [expanseos.app/privacy](https://www.expanseos.app/privacy).\n"
+  },
+  {
+   "id": "contact-support",
+   "section": "support",
+   "symbol": "questionmark.bubble",
+   "title": "Feedback en support",
+   "summary": "Schrijf ons vanaf het bureaublad, of vanaf je iPhone als er geen scherm werkt.",
+   "tags": [
+    "support",
+    "hulp",
+    "help",
+    "feedback",
+    "bug",
+    "fout",
+    "melden",
+    "probleem",
+    "contact",
+    "idee",
+    "diagnostiek",
+    "schermafbeelding",
+    "screenshot"
+   ],
+   "body": "::: columns desktopcomputer iphone\n## Vanaf het bureaublad\n\n1. Kies **Vraag om support…** in het menu **Help**. Tijdens de bèta kun je ook op **Feedback** in de menubalk klikken.\n2. Vertel wat er gebeurde, of wat je graag zou zien.\n3. Vul je e-mailadres in zodat we kunnen antwoorden.\n4. Klik op **Verstuur**.\n\n**Voeg schermafbeelding toe** voegt een afbeelding toe van je bureaublad en iPhone-scherm, gemaakt vlak voordat het venster openging. Zet dit uit als er iets privés op staat. **Voeg diagnostische gegevens toe** voegt details toe over je iPhone, scherm, muis en toetsenbord. Laat het als het kan aan staan, want het helpt ons de oorzaak te vinden.\n\n## Vanaf je iPhone, als het scherm niet werkt\n\n1. Open ExpanseOS op je iPhone.\n2. Tik op **Help** en dan op **Neem contact op met support**.\n3. Kies hoe je verbindt en vul je e-mailadres en een bericht in.\n4. Tik op **Verstuur**.\n:::\n\n## Help ons het probleem te vinden\n\n- Stuur feedback meteen nadat het gebeurt.\n- Vertel wat je deed, wat je verwachtte en wat er in plaats daarvan gebeurde.\n- Vertel of het elke keer gebeurt of maar soms.\n- Noem bij een schermprobleem de monitor en de adapter of het dock.\n\nWe antwoorden per e-mail.\n\n::: more\nZie ook: [Je privacy in ExpanseOS](expanseos://guide/privacy)\n:::\n"
+  }
+ ],
+ "images": {
+  "hero-desktop.jpg": {
+   "path": "images/en/hero-desktop.jpg",
+   "sha256": "372c8c599579d01b4103cd44a614864baece65534dc38df48bea011ab3022759",
+   "bytes": 272212
+  },
+  "welcome-continue.png": {
+   "path": "images/nl/welcome-continue.png",
+   "sha256": "1c60b867dbf2379c13864614786f1c985f0274fa9726dbab1cec2ed32f1fa366",
+   "bytes": 90529
+  },
+  "welcome-files.png": {
+   "path": "images/nl/welcome-files.png",
+   "sha256": "9913d5c53d5cf8c19c93f8e108f05f321c6e13ab5f64dfaad29088a0a84e71ff",
+   "bytes": 122263
+  },
+  "welcome-launcher.png": {
+   "path": "images/nl/welcome-launcher.png",
+   "sha256": "5c0022f206f7ed54c6ca68d8bed8c5b991e28fb979f115fbedd9be4690b9445c",
+   "bytes": 207845
+  },
+  "welcome-tiling.png": {
+   "path": "images/nl/welcome-tiling.png",
+   "sha256": "19bd5b8250e7ed2312e741ded8885e31155a0df6910c8f40b9c212967fba8a79",
+   "bytes": 604488
+  },
+  "welcome-trackpad.png": {
+   "path": "images/nl/welcome-trackpad.png",
+   "sha256": "2fe80f807db3b574bd4e7c0c4bc95de2e28473122154d50788031986ae97b06c",
+   "bytes": 54038
+  },
+  "welcome-web-apps.png": {
+   "path": "images/nl/welcome-web-apps.png",
+   "sha256": "9016323494b41ad364fb2728e8b3ebb276edf4d078858d6b367da8a2288b17dd",
+   "bytes": 464361
+  }
+ },
+ "sections": [
+  {
+   "id": "get-started",
+   "title": "Aan de slag",
+   "symbol": "sparkles"
+  },
+  {
+   "id": "displays",
+   "title": "Een scherm verbinden",
+   "symbol": "display"
+  },
+  {
+   "id": "input",
+   "title": "Muis, trackpad en toetsenbord",
+   "symbol": "computermouse"
+  },
+  {
+   "id": "windows",
+   "title": "Vensters en bureaubladen",
+   "symbol": "macwindow.on.rectangle"
+  },
+  {
+   "id": "apps",
+   "title": "Apps",
+   "symbol": "square.grid.2x2"
+  },
+  {
+   "id": "web",
+   "title": "Web, web-apps en wachtwoorden",
+   "symbol": "globe"
+  },
+  {
+   "id": "iphone",
+   "title": "Je iPhone terwijl je verbonden bent",
+   "symbol": "iphone"
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Een probleem oplossen",
+   "symbol": "wrench.and.screwdriver"
+  },
+  {
+   "id": "limits",
+   "title": "Wat iPhone niet toestaat",
+   "symbol": "hand.raised"
+  },
+  {
+   "id": "support",
+   "title": "Privacy, support en feedback",
+   "symbol": "questionmark.bubble"
+  }
+ ]
+}

@@ -15,6 +15,7 @@ The desktop has three main parts: the menu bar at the top, the Dock, and the spa
 
 **Quick Settings** has dark or light, the accent color and the interface size.
 
+::: columns dock.rectangle square.grid.3x3 desktopcomputer
 ## The Dock
 
 The Dock holds your favorite apps, the apps that are open, windows you minimized, your downloads and the Trash. See [Use the Launcher and Dock](expanseos://guide/launcher-and-dock).
@@ -26,6 +27,7 @@ The [Launcher](expanseos://launcher) shows every app and has a search field. Pre
 ## The desktop
 
 You can keep apps, files and folders on the desktop. Right-click an empty spot to change the background or tidy the icons. Drag a box around several icons to select them.
+:::
 
 ## Your iPhone screen
 

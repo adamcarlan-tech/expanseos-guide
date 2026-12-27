@@ -10,10 +10,12 @@ Not inside ExpanseOS. iOS doesn't let an app show other iPhone apps in its windo
 
 A web app has its own window and its own icon in the Dock, much like a desktop app.
 
+::: beside
 1. At the bottom of the [Launcher](expanseos://launcher), click **Add Web Apps…**.
 2. Choose a service from the list, or add any website.
 
 ![The Web Apps window with featured sites and a full list by category](welcome-web-apps.png)
+:::
 
 ## Use what is already on your iPhone
 
@@ -26,4 +28,6 @@ A web app has its own window and its own icon in the Dock, much like a desktop a
 
 You can open any iPhone app while the display is connected. iOS then shows the iPhone's own screen on the monitor, in the iPhone's shape. Open ExpanseOS again to get your desktop back.
 
+::: more
 See also: [Web apps](expanseos://guide/web-apps), [iPhone limitations](expanseos://guide/known-limits)
+:::

@@ -6,6 +6,7 @@ tags: [iPhone, trackpad, keyboard, quick settings, other apps, calls, Continue o
 
 While your desktop is on the monitor, the iPhone screen is its trackpad and keyboard. Keep ExpanseOS open on the iPhone the whole time.
 
+::: beside
 ![The iPhone trackpad with the Click and Right-click buttons below the pad](welcome-trackpad.png)
 
 - **Keyboard** opens the iPhone keyboard for typing on the desktop.
@@ -14,6 +15,7 @@ While your desktop is on the monitor, the iPhone screen is its trackpad and keyb
 - When a video is full screen on the monitor, the iPhone shows its playback controls.
 
 The iPhone screen dims after a minute if you don't touch it. That saves power, and your desktop stays on. Touch the iPhone screen to light it up again. You can change the delay in [Energy Saving settings](expanseos://settings/energy).
+:::
 
 ## Open another iPhone app
 
@@ -32,4 +34,6 @@ Some questions, such as Face ID or permission to use the camera, are always answ
 
 If you don't see Focus, add it in Settings › Control Center.
 
+::: more
 See also: [Use your iPhone as a trackpad and keyboard](expanseos://guide/iphone-trackpad-and-keyboard), [Unplug and continue on your iPhone](expanseos://guide/unplug-and-continue)
+:::

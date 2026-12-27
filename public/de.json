@@ -1,0 +1,1206 @@
+{
+ "format": 1,
+ "language": "de",
+ "articles": [
+  {
+   "id": "welcome",
+   "section": "get-started",
+   "title": "Willkommen bei ExpanseOS",
+   "summary": "Was ExpanseOS ist und ein kurzer Weg durch die ersten Dinge zum Ausprobieren.",
+   "tags": [
+    "Start",
+    "Anleitung",
+    "Tutorial",
+    "Einführung",
+    "Überblick",
+    "Anfang",
+    "erste Schritte"
+   ],
+   "body": "::: hero\n![Der Schreibtisch von ExpanseOS auf einem Monitor, mit einem Browser, einer Notiz und dem Fenster „Dateien“](hero-desktop.jpg)\n![Das iPhone als Trackpad](welcome-trackpad.png)\n\n## Denk größer *als dein iPhone.*\n\n[Die Grundlagen lernen](expanseos://guide/learn-the-basics)\n:::\n\nExpanseOS macht aus deinem iPhone einen Desktop-Computer. Schließe einen Monitor oder Fernseher an, und du bekommst Fenster, ein Dock, eine Menüleiste, Dateien und einen vollwertigen Desktop-Browser, und alles läuft auf deinem iPhone.\n\n## Probiere das zuerst aus\n\n::: cards 3 hand.tap square.grid.3x3 rectangle.split.2x1 folder contextualmenu.and.cursorarrow paintbrush\n- **[Zeigen und klicken](expanseos://guide/learn-the-basics):** Bewege einen Finger auf dem iPhone, um den Zeiger zu bewegen. Tippe, um zu klicken.\n- **[App öffnen](expanseos://guide/launcher-and-dock):** Der Launcher zeigt alle Apps. Öffne ihn mit **⌥Leertaste** (Alt+Leertaste).\n- **[Zwei Fenster nebeneinander](expanseos://guide/move-and-arrange-windows):** Ziehe jedes an seiner Titelleiste an einen anderen Bildschirmrand.\n- **[Deine Dateien ansehen](expanseos://guide/files):** In Dateien findest du deine Dokumente, Downloads und Cloud-Ordner.\n- **[Alles rechtsklicken](expanseos://guide/learn-the-basics):** Tippe mit zwei Fingern, um zu sehen, was du damit machen kannst.\n- **[Mach es zu deinem](expanseos://guide/personalize-your-desktop):** Wähle Hintergrund, Akzentfarbe und Dunkel oder Hell.\n:::\n\n## Thema finden\n\n::: topics\n:::\n\n## Gut zu wissen\n\n::: cards 3 iphone bolt square.grid.2x2\n- **ExpanseOS geöffnet lassen:** Wenn du zu einer anderen iPhone-App wechselst, zeigt iOS stattdessen diese App auf dem Monitor.\n- **Beim Arbeiten laden:** Verwende einen Adapter oder Hub mit Ladeanschluss.\n- **[Deine iPhone-Apps](expanseos://guide/iphone-apps-on-the-monitor):** iOS lässt sie nicht in ExpanseOS laufen. Erfahre, warum das so ist und was du stattdessen verwenden kannst.\n:::\n"
+  },
+  {
+   "id": "learn-the-basics",
+   "section": "get-started",
+   "symbol": "hand.tap",
+   "title": "Die Grundlagen",
+   "summary": "Zeigen, klicken, tippen, eine App öffnen und zum Schreibtisch zurückkehren.",
+   "tags": [
+    "klicken",
+    "tippen",
+    "ziehen",
+    "scrollen",
+    "Rechtsklick",
+    "schreiben",
+    "Anleitung",
+    "Tutorial",
+    "Anfänger"
+   ],
+   "body": "Den Schreibtisch auf deinem Monitor steuerst du über den Bildschirm deines iPhones, der wie das Trackpad eines Laptops funktioniert.\n\n::: beside\n![Das iPhone-Trackpad mit den Tasten „Klicken“ und „Rechtsklick“ darunter](welcome-trackpad.png)\n\n## Zeigen und klicken\n\n- **Zeiger bewegen:** Streiche mit einem Finger.\n- **Klicken:** Tippe mit einem Finger oder drücke **Klicken** unter dem Trackpad.\n- **Rechtsklick:** Tippe mit zwei Fingern oder drücke **Rechtsklick**.\n- **Ziehen:** Halte **Klicken** gedrückt und streiche mit einem anderen Finger über das Trackpad.\n- **Scrollen:** Streiche mit zwei Fingern nach oben oder unten.\n\nWenn du eine Maus hast, siehe [Maus verbinden](expanseos://guide/connect-a-mouse).\n\n## Schreiben\n\n1. Klicke dorthin, wo du schreiben willst, zum Beispiel in eine Notiz oder in die Adressleiste des Browsers.\n2. Wenn die iPhone-Tastatur nicht erscheint, tippe unter dem Trackpad auf **Tastatur**.\n3. Tippe auf deinem iPhone. Der Text erscheint auf dem Monitor.\n\nWenn eine Tastatur verbunden ist, tippe einfach los. Der Text geht an das vorderste Fenster.\n:::\n\n## Apps öffnen und schließen\n\n1. Klicke im Dock auf eine App, oder öffne mit **⌥Leertaste** (Alt+Leertaste) den [Launcher](expanseos://launcher) und klicke dort auf eine App.\n2. Um das Fenster wegzulegen, klicke in seiner Titelleiste auf **–**. Es wartet im Dock.\n3. Um das Fenster zu schließen, drücke **⌘W** (Win+W).\n4. Um die App zu beenden, drücke **⌥Q** (Alt+Q).\n\n> Verwende nicht ⌘Q (Win+Q). Dein iPhone behält diesen Kurzbefehl für sich und wechselt zum Home-Bildschirm.\n\n## Rechtsklick zeigt mehr\n\nKlicke den Schreibtisch, eine App im Dock, die Titelleiste eines Fensters oder eine Datei mit der rechten Maustaste an. Das Menü zeigt, was du damit tun kannst.\n\n::: more\nWeiter: [Dich zurechtfinden](expanseos://guide/find-your-way-around)\n:::\n"
+  },
+  {
+   "id": "find-your-way-around",
+   "section": "get-started",
+   "symbol": "map",
+   "title": "Dich zurechtfinden",
+   "summary": "Menüleiste, Dock, Launcher und was auf deinem iPhone-Bildschirm zu sehen ist.",
+   "tags": [
+    "Menüleiste",
+    "Statussymbole",
+    "Schreibtisch",
+    "Desktop",
+    "Dock",
+    "Kurzeinstellungen",
+    "Teile",
+    "Übersicht",
+    "Orientierung"
+   ],
+   "body": "Der Schreibtisch hat drei Hauptbereiche: die Menüleiste oben, das Dock und dazwischen den Platz für deine Fenster.\n\n## Die Menüleiste\n\n- **Das ExpanseOS-Menü (Logo)** oben links: dieses Benutzerhandbuch, Support kontaktieren, Systemeinstellungen, Jetzt sperren, Gesicherte Schreibtische, Sofort beenden und Display in den Ruhezustand versetzen.\n- **App-Menüs** daneben: die Menüs der vordersten App und ein Menü **Fenster** zum Anordnen der Fenster.\n- **Hilfe**, das letzte Menü: Gib ein Wort ein, um dieses Handbuch zu durchsuchen, öffne die Hilfe zur vordersten App oder kontaktiere den Support. Auf einem kleinen Display findest du es eventuell unter **•••**.\n- **Symbole rechts:** Launcher, Schreibtische, Maus oder Trackpad, Tastatur, Ton, Netzwerk, Batterie, Kurzeinstellungen, die Uhr und die Glocke für Mitteilungen. Lass den Zeiger auf einem Symbol ruhen, um seinen Namen zu sehen, oder klicke darauf, um es zu öffnen.\n\nIn den **Kurzeinstellungen** findest du Dunkel oder Hell, die Akzentfarbe und die Oberflächengröße.\n\n::: columns dock.rectangle square.grid.3x3 desktopcomputer\n## Das Dock\n\nIm Dock liegen deine Lieblings-Apps, die geöffneten Apps, minimierte Fenster, deine Downloads und der Papierkorb. Siehe [Launcher und Dock verwenden](expanseos://guide/launcher-and-dock).\n\n## Der Launcher\n\nDer [Launcher](expanseos://launcher) zeigt alle Apps und hat ein Suchfeld. Mit **⌥Leertaste** (Alt+Leertaste) öffnest oder schließt du ihn.\n\n## Der Schreibtisch\n\nDu kannst Apps, Dateien und Ordner auf dem Schreibtisch ablegen. Klicke eine freie Stelle mit der rechten Maustaste an, um den Hintergrund zu ändern oder die Symbole aufzuräumen. Ziehe ein Rechteck um mehrere Symbole, um sie auszuwählen.\n:::\n\n## Dein iPhone-Bildschirm\n\n- Die große Fläche ist das Trackpad, darunter liegen **Klicken** und **Rechtsklick**.\n- **Tastatur** blendet die iPhone-Tastatur ein oder aus. Die Taste daneben öffnet den Launcher.\n- Das **Zahnrad** öffnet die Kurzeinstellungen, darunter Displayskalierung und Overscan, falls das Bild nicht auf dein Display passt.\n\nAlle Einstellungen findest du auf dem Monitor in der App [Einstellungen](expanseos://app/com.pocketdesktop.system). Wähle im ExpanseOS-Menü **Systemeinstellungen …**.\n"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "section": "get-started",
+   "symbol": "command",
+   "title": "Tastaturkurzbefehle",
+   "summary": "Die wichtigsten Kurzbefehle für Mac- und Windows-Tastaturen.",
+   "tags": [
+    "Tasten",
+    "Tastenkombinationen",
+    "Shortcuts",
+    "Hotkeys",
+    "Kurzbefehle",
+    "Befehlstaste",
+    "Alt",
+    "Windows-Taste",
+    "Bildschirmfoto",
+    "Screenshot"
+   ],
+   "body": "Auf einer Windows-Tastatur ist **⌘** die Windows-Taste, **⌥** ist Alt, **⌃** ist Strg und **⇧** ist Umschalt.\n\n## Apps und Fenster\n\n| Kurzbefehl | Windows-Tastatur | Funktion |\n|---|---|---|\n| **⌥Leertaste** | Alt+Leertaste | Launcher öffnen oder schließen |\n| **⌥Tab** | Alt+Tab | Apps wechseln |\n| **⌥`** | Alt und die Taste über Tab | Nächstes Fenster nach vorn holen |\n| **⌘N** | Win+N | Neues Fenster in den meisten Apps, in Notizen eine neue Notiz |\n| **⌘W** | Win+W | Fenster schließen, im Browser den Tab |\n| **⌥H** | Alt+H | Fenster minimieren |\n| **⌥Q** | Alt+Q | App beenden |\n| **⌃F** | Strg+F | Bildschirm füllen, erneut drücken zum Wiederherstellen |\n| **⌃⌘F** | Strg+Win+F | Vollbild aktivieren oder verlassen |\n\n## Der Schreibtisch\n\n| Kurzbefehl | Windows-Tastatur | Funktion |\n|---|---|---|\n| **⌃↑** | Strg+↑ | Deine Schreibtische zeigen |\n| **⌃←** und **⌃→** | Strg+← und Strg+→ | Zum vorherigen oder nächsten Schreibtisch wechseln |\n| **⌥⌘N** | Alt+Win+N | Mitteilungszentrale öffnen |\n| **⌥⌘L** | Alt+Win+L | Schreibtisch sperren |\n| **⌥⌘Esc** | Alt+Win+Esc | Sofort beenden |\n| **⌃⇧⌘3** | Strg+Umschalt+Win+3 | Bildschirmfoto des Schreibtischs |\n| **⌃⇧⌘4** | Strg+Umschalt+Win+4 | Bildschirmfoto eines Bereichs |\n| **F5** | F5 | Diktat starten oder beenden |\n\n## Text und Dateien\n\n| Kurzbefehl | Windows-Tastatur | Funktion |\n|---|---|---|\n| **⌘C**, **⌘X**, **⌘V** | Win+C, Win+X, Win+V | Kopieren, ausschneiden, einsetzen |\n| **⌘A** | Win+A | Alles auswählen |\n| **⌘Z** | Win+Z | Widerrufen |\n| **Leertaste** | Leertaste | Vorschau der ausgewählten Datei in Dateien |\n| **⌘⌫** | Win+Rücktaste | Ausgewählte Datei in Dateien in den Papierkorb legen |\n\n## Der Browser\n\n| Kurzbefehl | Windows-Tastatur | Funktion |\n|---|---|---|\n| **⌘T** | Win+T | Neuer Tab |\n| **⇧⌘T** | Umschalt+Win+T | Zuletzt geschlossenen Tab wieder öffnen |\n| **⌘L** | Win+L | Zur Adressleiste springen |\n| **⌘F** | Win+F | Auf der Seite suchen |\n| **⌘R** | Win+R | Neu laden |\n\n## Kurzbefehle, die dein iPhone behält\n\niOS nutzt einige Kurzbefehle, bevor eine App sie sehen kann. Verwende stattdessen diese:\n\n::: cards 3\n- **⌥Q** statt ⌘Q\n- **⌥H** statt ⌘H\n- **⌥Tab** statt ⌘Tab\n- **⌥Leertaste** statt ⌘Leertaste\n- **⌥`** (Alt und die Taste über Tab) statt ⌘ mit derselben Taste\n:::\n\nDie eigenen Kurzbefehle einer App stehen in ihren Menüs neben den Befehlen.\n"
+  },
+  {
+   "id": "what-you-need",
+   "section": "displays",
+   "symbol": "checklist",
+   "title": "Was du brauchst",
+   "summary": "Ein iPhone, einen Monitor oder Fernseher und eine Möglichkeit, beide zu verbinden.",
+   "tags": [
+    "Voraussetzungen",
+    "Anforderungen",
+    "kompatibel",
+    "iOS 26",
+    "iOS-Version",
+    "unterstützt",
+    "iPhone-Modelle",
+    "Lightning",
+    "USB-C",
+    "iPhone 15"
+   ],
+   "body": "Du brauchst drei Dinge: ein iPhone mit iOS 26 oder neuer, einen Monitor, Fernseher oder Projektor und ein Kabel, einen Adapter oder AirPlay, um beide zu verbinden. Maus und Tastatur sind optional.\n\n::: flow iphone cable.connector display\n- iPhone\n- Kabel, Hub oder AirPlay\n- Monitor oder Fernseher\n:::\n\n## So verbindet sich dein iPhone\n\nExpanseOS ist für das iPhone 15 und neuer optimiert.\n\n| Dein iPhone | So wird es verbunden | Bild |\n|---|---|---|\n| iPhone 15 und neuer mit USB-C, außer den Modellen unten | USB-C-Kabel, Adapter von USB-C auf HDMI oder AirPlay | Bis zu 4K mit 60 Hz per Kabel |\n| iPhone Air, iPhone 17e, iPhone 16e | Nur AirPlay | Hängt vom Fernseher oder Empfänger ab |\n| iPhones mit Lightning-Anschluss | Lightning Digital AV Adapter von Apple oder AirPlay | Bis zu 1080p mit dem Adapter |\n\niPhone Air, iPhone 17e und iPhone 16e haben einen USB-C-Anschluss, aber er gibt kein Video aus. Ein Kabel zum Monitor funktioniert mit ihnen nicht.\n\nÄltere iPhones wirken bei vielen geöffneten Fenstern eventuell langsamer.\n\n::: columns display keyboard bolt\n## Dein Display\n\nJeder Monitor, Fernseher oder Projektor mit HDMI funktioniert mit dem passenden Adapter. Viele Monitore haben auch einen USB-C-Eingang. Das iPhone kann immer nur ein externes Display verwenden.\n\n## Maus und Tastatur\n\nDu brauchst keins von beiden. Dein iPhone ist Trackpad und Tastatur. Wenn du eine Maus und Tastatur mit Bluetooth oder USB hast, kannst du sie auch verwenden.\n\n## Strom\n\nEin Display anzusteuern verbraucht mehr Batterie als die normale iPhone-Nutzung. Wähle für längeres Arbeiten einen Adapter oder Hub mit Ladeanschluss.\n:::\n\n::: more\nWeiter: [Display anschließen](expanseos://guide/connect-a-display) oder [Adapter, Hub oder Dock wählen](expanseos://guide/adapters-hubs-and-docks)\n:::\n"
+  },
+  {
+   "id": "connect-a-display",
+   "section": "displays",
+   "symbol": "display",
+   "title": "Display anschließen",
+   "summary": "Einen Monitor, Fernseher oder Projektor per USB-C oder HDMI anschließen.",
+   "tags": [
+    "Monitor",
+    "Fernseher",
+    "TV",
+    "Beamer",
+    "Projektor",
+    "Kabel",
+    "HDMI",
+    "USB-C",
+    "externer Bildschirm",
+    "anschließen",
+    "einstecken"
+   ],
+   "body": "Öffne ExpanseOS auf deinem iPhone und schließe dann das Kabel an. Dein Schreibtisch erscheint auf dem Display, und dein iPhone wird zum Trackpad und zur Tastatur.\n\niPhone Air, iPhone 17e und iPhone 16e können kein Video über ein Kabel ausgeben. [Verwende stattdessen AirPlay](expanseos://guide/use-airplay).\n\n::: columns cable.connector tv\n## Per USB-C verbinden\n\n1. Verbinde dein iPhone mit dem Display über ein USB-C-Kabel, das Video unterstützt, oder über ein Dock mit Displayausgang.\n2. Schalte das Display ein und wähle seinen USB-C- oder Dock-Eingang.\n3. Lass ExpanseOS auf deinem iPhone geöffnet, während der Schreibtisch erscheint.\n\n> Manche USB-C-Kabel können nur laden. Wenn nichts erscheint, probiere ein Kabel, das Video unterstützt.\n\n## Per HDMI verbinden\n\n1. Stecke einen [Adapter](expanseos://guide/adapters-hubs-and-docks) in dein iPhone: einen Adapter von USB-C auf HDMI oder, bei einem iPhone mit Lightning-Anschluss, den Lightning Digital AV Adapter von Apple.\n2. Verlege ein HDMI-Kabel vom Adapter zum Display.\n3. Schalte das Display ein und wähle diesen HDMI-Eingang.\n4. Lass ExpanseOS auf deinem iPhone geöffnet, während der Schreibtisch erscheint.\n:::\n\n## Während der Verbindung\n\n::: cards 3 iphone display powerplug\n- **Lass ExpanseOS auf deinem iPhone im Vordergrund.** Wenn eine andere iPhone-App nach vorn kommt, übernimmt iOS den Monitor wieder. Öffne ExpanseOS erneut, um zu deinem Schreibtisch zurückzukehren.\n- **Immer nur ein Display.** Das iPhone unterstützt ein externes Display.\n- **Ziehe den Stecker, wann du willst.** Siehe [Trennen und auf dem iPhone fortfahren](expanseos://guide/unplug-and-continue).\n:::\n\n::: more\nWenn das Display schwarz bleibt, siehe [Kein Bild auf dem Display](expanseos://guide/no-picture). Wenn das Bild nicht passt, siehe [Auflösung und Größe ändern](expanseos://guide/resolution-and-size).\n:::\n"
+  },
+  {
+   "id": "adapters-hubs-and-docks",
+   "section": "displays",
+   "symbol": "cable.connector",
+   "title": "Adapter, Hub oder Dock wählen",
+   "summary": "Worauf du achten solltest, damit du Bild, Strom und USB-Anschlüsse bekommst.",
+   "tags": [
+    "Dongle",
+    "DisplayPort",
+    "DisplayLink",
+    "Alt Mode",
+    "HDMI",
+    "laden",
+    "Ladeanschluss",
+    "PD",
+    "USB-Hub",
+    "Adapter"
+   ],
+   "body": "Wähle für ein iPhone mit USB-C einen Hub oder ein Dock, das den **DisplayPort Alt Mode** unterstützt und einen Ladeanschluss hat. Für ein iPhone mit Lightning-Anschluss verwende den Lightning Digital AV Adapter von Apple.\n\n## iPhone mit USB-C\n\nAchte auf der Verpackung oder in den technischen Daten auf Folgendes:\n\n- **DisplayPort Alt Mode**, manchmal auch „DP Alt Mode“ geschrieben. So gibt das iPhone Video über USB-C aus.\n- **HDMI 2.0** oder neuer, wenn du 4K mit 60 Hz willst.\n- **Ein USB-C-Ladeanschluss**, oft mit „PD“ oder „Power Pass-through“ beschriftet, damit dein iPhone beim Arbeiten lädt.\n- **USB-Anschlüsse**, wenn du eine Maus oder Tastatur einstecken willst.\n\nEin einfacher Adapter von USB-C auf HDMI genügt, wenn du weder laden noch USB-Anschlüsse brauchst.\n\n> Docks mit **DisplayLink** funktionieren nicht mit dem iPhone. Sie brauchen einen Treiber, der sich unter iOS nicht installieren lässt.\n\niPhone Air, iPhone 17e und iPhone 16e können kein Video über USB-C ausgeben, deshalb bekommen sie mit keinem Adapter oder Dock ein Bild. [Verwende AirPlay](expanseos://guide/use-airplay).\n\n## iPhone mit Lightning-Anschluss\n\nDer Lightning Digital AV Adapter von Apple hat einen HDMI-Anschluss für das Display und einen Lightning-Anschluss zum Laden. iOS begrenzt das Bild auf 1080p.\n\n## Maus oder Tastatur am Hub\n\nStecke eine USB-Maus oder -Tastatur in den USB-Anschluss des Hubs. Koppeln ist nicht nötig. Für eine Maus muss trotzdem AssistiveTouch aktiviert sein. Siehe [Maus verbinden](expanseos://guide/connect-a-mouse).\n\n::: more\nWeiter: [Display anschließen](expanseos://guide/connect-a-display)\n:::\n"
+  },
+  {
+   "id": "use-airplay",
+   "section": "displays",
+   "symbol": "airplay.video",
+   "title": "AirPlay verwenden",
+   "summary": "Ohne Kabel mit einem Apple TV, Mac oder AirPlay-fähigen Fernseher verbinden.",
+   "tags": [
+    "kabellos",
+    "drahtlos",
+    "Bildschirmsynchronisierung",
+    "Bildschirmspiegelung",
+    "Screen Mirroring",
+    "Apple TV",
+    "Smart TV",
+    "Chromecast",
+    "streamen"
+   ],
+   "body": "AirPlay zeigt deinen Schreibtisch ohne Kabel auf einem Apple TV, Mac oder AirPlay-fähigen Fernseher.\n\n1. Stelle sicher, dass dein iPhone und der Fernseher oder Mac im selben WLAN sind.\n2. Öffne ExpanseOS auf deinem iPhone.\n3. Öffne das Kontrollzentrum: Streiche von der oberen rechten Ecke deines iPhones nach unten.\n4. Tippe auf **Bildschirmsynchronisierung** und wähle dann dein Apple TV, deinen Mac oder deinen Fernseher.\n5. Wenn das Display einen Code zeigt, gib ihn auf deinem iPhone ein.\n6. Kehre zu ExpanseOS zurück und lass die App geöffnet.\n\n## Verbindung trennen\n\nÖffne das Kontrollzentrum, tippe auf **Bildschirmsynchronisierung** und dann auf **Synchronisierung stoppen**.\n\n## Was dich erwartet\n\n- **Der Zeiger kann sich träger anfühlen als mit Kabel**, weil das Bild über das WLAN läuft. Eine Verbindung von USB-C auf HDMI reagiert am schnellsten, wenn dein iPhone sie unterstützt.\n- **Manche Fernseher schneiden die Bildränder ab.** Siehe [Auflösung und Größe ändern](expanseos://guide/resolution-and-size).\n\n## Kann ich Chromecast verwenden?\n\nNein. Die Bildschirmsynchronisierung des iPhones funktioniert mit AirPlay, und ein Chromecast empfängt kein AirPlay. Verwende ein Kabel, ein Apple TV oder einen AirPlay-fähigen Fernseher.\n"
+  },
+  {
+   "id": "resolution-and-size",
+   "section": "displays",
+   "symbol": "arrow.up.left.and.arrow.down.right",
+   "title": "Auflösung und Größe ändern",
+   "summary": "Text vergrößern oder verkleinern und ein unpassendes Bild korrigieren.",
+   "tags": [
+    "Skalierung",
+    "Zoom",
+    "Textgröße",
+    "Schriftgröße",
+    "Overscan",
+    "Ultrawide",
+    "4K",
+    "verzerrt",
+    "gestreckt",
+    "abgeschnitten",
+    "Auflösung"
+   ],
+   "body": "Um Menüs, Tasten und Text zu vergrößern oder zu verkleinern, öffne [Display & Darstellung](expanseos://settings/display) und wähle unter **Oberflächengröße** eine Größe.\n\n## Alles vergrößern oder verkleinern\n\n**Oberflächengröße** ändert nur die Bedienelemente und den Text des Schreibtischs. So skalierst du alles, auch Webseiten:\n\n1. Öffne [Display & Darstellung](expanseos://settings/display).\n2. Suche unter **Erweiterte Einstellungen** nach **Displayskalierung**.\n3. Ändere **Skala**. ExpanseOS merkt sich den Wert für dieses Display.\n\nDu kannst beides auch auf deinem iPhone ändern. Tippe auf das Zahnrad.\n\n## Auflösung ändern\n\n1. Öffne [Display & Darstellung](expanseos://settings/display).\n2. Wähle unter **Display** neben **Auflösung** eine Größe. Dieses Menü erscheint, wenn dein Display mehr als eine Größe anbietet.\n3. Klicke auf **Behalten**, wenn das Bild gut aussieht. Wenn du nichts tust, kehrt nach 15 Sekunden die alte Auflösung zurück.\n\nDas iPhone gibt bis zu 4K aus. iPhones mit Lightning-Anschluss geben bis zu 1080p aus.\n\n> iOS führt eventuell eine Größe auf, zu der dein Display dann nicht wechselt. Wenn sich nichts ändert, wähle eine andere.\n\n## Die Ränder sind abgeschnitten\n\nManche Fernseher beschneiden das Bild. Erhöhe unter **Overscan-Rand** den Wert für **Sicherer Rand**, bis du den ganzen Schreibtisch siehst.\n\n## Das Bild wirkt auf einem Ultrawide-Display gestreckt\n\nDas iPhone sendet höchstens ein 16:9-Bild, deshalb streckt ein Ultrawide-Display es. Das ist eine Einschränkung von iOS. Du hast zwei Möglichkeiten, das zu beheben:\n\n- Wähle unter **Monitorform** die Form deines Displays. Der Schreibtisch füllt es mit den richtigen Proportionen, aber Text und Bilder wirken etwas weicher.\n- Stelle im Menü des Displays selbst das Seitenverhältnis auf 16:9. Du bekommst ein schärferes Bild mit schwarzen Balken an den Seiten.\n"
+  },
+  {
+   "id": "iphone-trackpad-and-keyboard",
+   "section": "input",
+   "symbol": "iphone",
+   "title": "iPhone als Trackpad und Tastatur",
+   "summary": "Gesten, Schreiben und wie du die Zeigergeschwindigkeit änderst.",
+   "tags": [
+    "Gesten",
+    "streichen",
+    "wischen",
+    "zoomen",
+    "Touchpad",
+    "Bildschirmtastatur",
+    "Diktat",
+    "Diktieren"
+   ],
+   "body": "::: beside\nWenn ein Display verbunden ist, ist der Bildschirm deines iPhones ein Trackpad. Darunter liegen Tasten für die Tastatur und den Launcher.\n\n![Das iPhone-Trackpad mit den Tasten „Klicken“ und „Rechtsklick“ darunter](welcome-trackpad.png)\n\n## Trackpad-Gesten\n\n| Um das zu tun | Mache das |\n|---|---|\n| Zeiger bewegen | Mit einem Finger streichen |\n| Klicken | Mit einem Finger tippen oder **Klicken** drücken |\n| Rechtsklick | Mit zwei Fingern tippen oder **Rechtsklick** drücken |\n| Ziehen | **Klicken** gedrückt halten und mit einem anderen Finger streichen |\n| Scrollen | Mit zwei Fingern streichen |\n| Zoomen | Zwei Finger auseinander- oder zusammenziehen |\n| Apps wechseln | Mit drei Fingern nach links oder rechts streichen |\n| Schreibtisch zeigen | Mit drei Fingern nach oben streichen. Noch einmal nach oben streichen, um deine Fenster zurückzuholen |\n:::\n\n## Mit der iPhone-Tastatur schreiben\n\n1. Klicke auf dem Monitor dorthin, wo du schreiben willst.\n2. Wenn die Tastatur nicht erscheint, tippe auf deinem iPhone auf **Tastatur**.\n3. Tippe auf **Tastatur ausblenden**, wenn du fertig bist.\n\nWenn eine Tastatur verbunden ist, steht auf der Taste **Tastatur verbunden**, und du schreibst stattdessen auf dieser Tastatur.\n\n## Zeigergeschwindigkeit ändern\n\n1. Öffne [Eingabe & Tastatur](expanseos://settings/input).\n2. Ändere unter **Trackpad** die **Geschwindigkeit**.\n3. Ändere die **Beschleunigung**, um festzulegen, wie viel schneller sich der Zeiger bewegt, wenn du den Finger schnell bewegst.\n\nMit **Natürliches Scrollen** änderst du, in welche Richtung sich Seiten bewegen.\n\nZu denselben Einstellungen kommst du auch, wenn du in der Menüleiste auf das Trackpad-Symbol klickst.\n"
+  },
+  {
+   "id": "connect-a-mouse",
+   "section": "input",
+   "symbol": "computermouse",
+   "title": "Maus verbinden",
+   "summary": "AssistiveTouch aktivieren und dann die Maus koppeln oder einstecken.",
+   "tags": [
+    "Bluetooth-Maus",
+    "Zeiger",
+    "Mauszeiger",
+    "Cursor",
+    "AssistiveTouch",
+    "Assistive Touch",
+    "Zeigerbewegung",
+    "Mausrad",
+    "Magic Mouse"
+   ],
+   "body": "Für eine Maus muss auf dem iPhone AssistiveTouch aktiviert sein. Aktiviere es zuerst und koppele die Maus dann dort.\n\n## AssistiveTouch aktivieren\n\n1. Öffne auf deinem iPhone **Einstellungen › Bedienungshilfen › Tippen › AssistiveTouch**.\n2. Aktiviere **AssistiveTouch**.\n\n## Maus verbinden\n\n**USB-Maus:** Stecke sie in deinen Hub oder dein Dock. Koppeln ist nicht nötig.\n\n**Bluetooth-Maus:**\n\n1. Versetze die Maus in den Kopplungsmodus. Oft gibt es dafür eine Taste an der Unterseite.\n2. Öffne auf deinem iPhone **Einstellungen › Bedienungshilfen › Tippen › AssistiveTouch › Geräte › Bluetooth-Geräte**.\n3. Tippe auf deine Maus.\n\n> Koppele die Maus in AssistiveTouch, nicht unter Einstellungen › Bluetooth.\n\n## Empfohlene Einstellungen\n\nAuf derselben AssistiveTouch-Seite:\n\n::: cards 2 hand.tap timer circle.circle tortoise\n- **Berührungsgesten ausführen:** aus. Ist die Option aktiviert, lassen sich Fenster eventuell nicht bewegen, und beim Ziehen können sich auf deinem iPhone das Kontrollzentrum oder Siri öffnen.\n- **Verweilsteuerung:** aus, damit der Zeiger nicht von selbst klickt.\n- **Menü immer einblenden:** aus, damit die runde Taste nur erscheint, während eine Maus verbunden ist.\n- **Zeigerbewegung:** ganz langsam. Ist das zu langsam, erhöhe den Wert etwas.\n:::\n\nStelle dann in [Eingabe & Tastatur](expanseos://settings/input) unter **Maus** die Geschwindigkeit ein, die dir gefällt. Dort änderst du auch die Radgeschwindigkeit und die Scrollrichtung. Der Abschnitt „Maus“ erscheint, während eine Maus verbunden ist.\n\n## Was dich erwartet\n\n- Auch auf dem Bildschirm deines iPhones erscheint ein kleiner Cursor.\n- Wo die runde AssistiveTouch-Taste sitzt, wirkt ein Rechtsklick wie ein Linksklick. Ziehe die Taste in die untere rechte Ecke, damit sie nicht stört.\n- Der Home-Balken ist ausgeblendet, während eine Maus verbunden ist, sodass du ExpanseOS nicht versehentlich mit der Maus verlässt.\n\n## Apple Magic Mouse\n\nDie erste Magic Mouse mit austauschbaren Batterien bewegt den Zeiger und klickt, scrollt aber nicht. Neuere Modelle verbinden sich nicht mit dem iPhone. Eine Maus mit Rad ist die bessere Wahl.\n\n::: more\nWenn etwas nicht stimmt, siehe [Maus funktioniert nicht](expanseos://guide/mouse-not-working) oder [Fenster lassen sich nicht bewegen](expanseos://guide/windows-wont-move).\n:::\n"
+  },
+  {
+   "id": "connect-a-keyboard",
+   "section": "input",
+   "symbol": "keyboard",
+   "title": "Tastatur verbinden",
+   "summary": "Eine Bluetooth-Tastatur koppeln oder eine USB-Tastatur einstecken.",
+   "tags": [
+    "Bluetooth-Tastatur",
+    "tippen",
+    "schreiben",
+    "Windows-Tastatur",
+    "Sprache",
+    "Rechtschreibung",
+    "Diktat",
+    "Keyboard"
+   ],
+   "body": "Koppele eine Bluetooth-Tastatur in den Einstellungen deines iPhones oder stecke eine USB-Tastatur in deinen Hub. Alles, was du tippst, geht an das vorderste Fenster.\n\n::: columns keyboard cable.connector\n## Bluetooth-Tastatur koppeln\n\n1. Versetze die Tastatur in den Kopplungsmodus. Bei vielen Tastaturen hältst du dazu die Bluetooth-Taste gedrückt, bis die Leuchte blinkt.\n2. Öffne auf deinem iPhone **Einstellungen › Bluetooth**.\n3. Tippe auf deine Tastatur.\n4. Wenn du nach einem Code gefragt wirst, gib ihn auf der Tastatur ein und drücke die Eingabetaste.\n\n## USB-Tastatur einstecken\n\nVerbinde sie mit einem USB-Anschluss an deinem Hub oder Dock. Koppeln ist nicht nötig.\n:::\n\n## Mac- und Windows-Tastaturen\n\nBeide funktionieren. Auf einer Windows-Tastatur ist die Windows-Taste **⌘**, Alt ist **⌥** und Strg ist **⌃**. ⌘C zum Kopieren ist also Win+C. Siehe [Tastaturkurzbefehle](expanseos://guide/keyboard-shortcuts).\n\n## Beim Schreiben die Sprache wechseln\n\nWenn dein iPhone Tastaturen für mehrere Sprachen hat, wechselst du mit **⌃Leertaste** (Strg+Leertaste) zur nächsten.\n\n## Rechtschreibung prüfen\n\n1. Öffne [Eingabe & Tastatur](expanseos://settings/input).\n2. Aktiviere unter **Rechtschreibung** die Option **Rechtschreibung während der Eingabe prüfen**.\n3. Wähle eine **Rechtschreibsprache** oder lass sie deinem iPhone folgen.\n\nExpanseOS schlägt Korrekturen vor. Deinen Text ändert es nicht von selbst.\n\n## Diktieren\n\nDrücke **F5**, um das Diktat zu starten, und noch einmal, um es zu beenden. Wenn F5 auf deiner Tastatur etwas anderes bewirkt, wähle in der Menüleiste **Fenster › Diktieren starten**.\n\n::: more\nWenn eine Taste nichts tut oder das falsche Zeichen tippt, siehe [Tasten fehlen oder tippen Falsches](expanseos://guide/keys-missing-or-wrong).\n:::\n"
+  },
+  {
+   "id": "bluetooth-devices",
+   "section": "input",
+   "symbol": "antenna.radiowaves.left.and.right",
+   "title": "Bluetooth-Geräte verbinden",
+   "summary": "Wo du Tastaturen, Mäuse, Game-Controller und Kopfhörer koppelst.",
+   "tags": [
+    "koppeln",
+    "Kopplung",
+    "pairen",
+    "Pairing",
+    "Kopfhörer",
+    "AirPods",
+    "kabellos",
+    "Einstellungen"
+   ],
+   "body": "Bluetooth-Geräte verbinden sich mit deinem iPhone, deshalb koppelst du sie in den Einstellungen deines iPhones. Sobald sie gekoppelt sind, kann ExpanseOS sie verwenden.\n\n| Gerät | Wo du es auf deinem iPhone koppelst |\n|---|---|\n| Tastatur | Einstellungen › Bluetooth |\n| Maus | Einstellungen › Bedienungshilfen › Tippen › AssistiveTouch › Geräte › Bluetooth-Geräte |\n| Game-Controller | Einstellungen › Bluetooth |\n| Kopfhörer und Lautsprecher | Einstellungen › Bluetooth |\n\n## Gerät koppeln\n\n1. Versetze das Gerät in den Kopplungsmodus. Sieh in seiner Anleitung nach, wenn du nicht weißt, wie.\n2. Öffne auf deinem iPhone den Ort aus der Tabelle.\n3. Tippe auf den Namen des Geräts, wenn er erscheint.\n\n> Die Maus ist die Ausnahme. Das iPhone behandelt sie als Bedienungshilfe, deshalb wird sie in AssistiveTouch gekoppelt.\n\nWenn du die Einstellungen öffnest, zeigt iOS sie anstelle deines Schreibtischs auf dem Monitor. Öffne ExpanseOS erneut, und dein Schreibtisch ist wieder da.\n\n## Verbindung prüfen\n\nÖffne [Eingabe & Tastatur](expanseos://settings/input). Unter **Geräte** siehst du, ob eine Maus und eine Tastatur verbunden sind.\n\n::: more\nMehr dazu: [Maus verbinden](expanseos://guide/connect-a-mouse), [Tastatur verbinden](expanseos://guide/connect-a-keyboard), [Game-Controller verwenden](expanseos://guide/game-controllers)\n:::\n"
+  },
+  {
+   "id": "game-controllers",
+   "section": "input",
+   "symbol": "gamecontroller",
+   "title": "Game-Controller verwenden",
+   "summary": "Browser-Spiele mit einem echten Controller spielen oder dein iPhone zum Controller machen.",
+   "tags": [
+    "Gamepad",
+    "Xbox",
+    "PlayStation",
+    "DualShock",
+    "Joystick",
+    "Spiele",
+    "zocken",
+    "Gaming",
+    "Touch-Controller"
+   ],
+   "body": "Im Browser kannst du mit einem Bluetooth-Controller spielen oder dein iPhone als Controller verwenden.\n\n## Bluetooth-Controller verwenden\n\n1. Versetze den Controller in den Kopplungsmodus. Seine Anleitung zeigt, wie.\n2. Öffne auf deinem iPhone **Einstellungen › Bluetooth** und tippe auf den Controller.\n3. Öffne ExpanseOS erneut und klicke auf das Fenster des Spiels, um es nach vorn zu holen.\n\nDer Controller steuert das Spiel im vordersten Fenster. Er funktioniert mit Spielen auf Webseiten, die Controller unterstützen. Den Zeiger auf dem Schreibtisch bewegt er nicht.\n\n## Dein iPhone als Controller verwenden\n\n1. Öffne das Spiel in [Web](expanseos://app/com.pocketdesktop.web).\n2. Tippe auf deinem iPhone auf **Controller**. Wenn du die Taste nicht siehst, tippe auf **•••** und dann auf **Als Controller verwenden**.\n3. Drehe dein iPhone quer.\n\nUm die Tasten zu ändern, tippe auf deinem iPhone auf die obere Leiste und dann auf **Layouts**. Es gibt Layouts für Rennspiele, Shooter, Kampfspiele und Retro-Spiele.\n\nUm das Trackpad zurückzubekommen, halte die Taste oben in der Mitte deines iPhone-Bildschirms gedrückt.\n\n> Die Taste **Controller** erscheint bei Amazon Luna, NVIDIA GeForce NOW und Xbox Cloud Gaming von selbst. Für andere Spiele verwende das Menü •••.\n\nWenn dein iPhone **Spiel nicht im Fokus** anzeigt, liegt ein anderes Fenster vor dem Spiel. Tippe auf **Spiel nach vorn holen**.\n\n::: more\nSiehe auch: [Cloud-Gaming](expanseos://guide/cloud-gaming)\n:::\n"
+  },
+  {
+   "id": "move-and-arrange-windows",
+   "section": "windows",
+   "symbol": "rectangle.split.2x1",
+   "title": "Fenster bewegen und anordnen",
+   "summary": "Fenster bewegen, Größe ändern, anordnen, minimieren und im Vollbild verwenden.",
+   "tags": [
+    "kacheln",
+    "andocken",
+    "Snap",
+    "Splitscreen",
+    "geteilter Bildschirm",
+    "nebeneinander",
+    "maximieren",
+    "Vollbild",
+    "Größe ändern",
+    "minimieren"
+   ],
+   "body": "Ziehe ein Fenster an seiner Titelleiste, um es zu bewegen. Ziehe an einem beliebigen Rand, um seine Größe zu ändern.\n\nWenn die Fenster deinem Ziehen nicht folgen, siehe [Fenster lassen sich nicht bewegen](expanseos://guide/windows-wont-move).\n\n## Zwei Fenster nebeneinanderlegen\n\n::: beside\n1. Ziehe ein Fenster an seiner Titelleiste, bis der Zeiger den linken oder rechten Rand des Displays erreicht.\n2. Wenn eine Vorschau erscheint, lass los.\n3. Mache dasselbe mit dem anderen Fenster auf der gegenüberliegenden Seite.\n\nZiehe den Griff zwischen den beiden, um sie gleichzeitig in der Größe zu ändern.\n\n![Ein Browser-Fenster und ein Notizen-Fenster nebeneinander angeordnet](welcome-tiling.png)\n:::\n\n## Bildschirm füllen\n\nDoppelklicke auf die Titelleiste, klicke auf die Taste zum Maximieren oder drücke **⌃F** (Strg+F). Wiederhole das, um das Fenster wiederherzustellen.\n\n## Fertige Anordnung verwenden\n\n1. Lass den Zeiger auf der Taste zum Maximieren neben **–** ruhen.\n2. Klicke auf eine Anordnung: linke, rechte, obere oder untere Hälfte oder zwei, drei oder vier Fenster zusammen.\n\nDieselbe Auswahl findest du im Menü **Fenster** und beim Rechtsklick auf eine Titelleiste.\n\n## Vollbild verwenden\n\nDrücke **⌃⌘F** (Strg+Win+F) oder wähle im Menü „Fenster“ **Vollbildmodus aktivieren**. Menüleiste und Dock werden ausgeblendet. Bewege den Zeiger an den oberen Rand, um die Menüleiste einzublenden. Drücke den Kurzbefehl erneut, um das Vollbild zu verlassen.\n\n## Minimieren, schließen und aufräumen\n\n::: cards 2 minus.square xmark.square square.grid.2x2 rectangle.stack.badge.minus\n- **Minimieren:** Klicke auf **–** oder drücke **⌥H** (Alt+H). Klicke im Dock auf das Fenster, um es zurückzuholen.\n- **Schließen:** Drücke **⌘W** (Win+W).\n- **Alle Fenster aufräumen:** Wähle **Fenster › Fenster aufräumen**.\n- **Alles schließen:** Wähle **Fenster › Alle Fenster schließen**.\n:::\n\n## Ein anderes Fenster finden\n\n- **⌥Tab** (Alt+Tab) wechselt zwischen Apps. Halte ⌥ gedrückt, drücke Tab, bis du die App erreichst, und lass dann los.\n- **⌥`** (Alt und die Taste über Tab) holt das nächste Fenster nach vorn.\n- Das Menü **Fenster** listet alle geöffneten Fenster auf.\n"
+  },
+  {
+   "id": "launcher-and-dock",
+   "section": "windows",
+   "symbol": "dock.rectangle",
+   "title": "Launcher und Dock verwenden",
+   "summary": "Apps und Dateien finden und öffnen und deine Favoriten griffbereit halten.",
+   "tags": [
+    "Suche",
+    "Spotlight",
+    "Startmenü",
+    "Taskleiste",
+    "App anheften",
+    "App öffnen",
+    "beenden",
+    "sofort beenden"
+   ],
+   "body": "Drücke **⌥Leertaste** (Alt+Leertaste), um den [Launcher](expanseos://launcher) zu öffnen. Er zeigt alle Apps und durchsucht fast alles auf deinem Schreibtisch. Die Apps, die du am häufigsten nutzt, behältst du im Dock.\n\n## Etwas mit dem Launcher finden\n\n::: beside\n1. Drücke **⌥Leertaste** (Alt+Leertaste) oder klicke im Dock auf den Launcher.\n2. Beginne, den Namen einer App, Datei, eines Ordners, Kontakts, einer Notiz, eines Termins, einer Erinnerung oder einer Einstellung zu tippen.\n3. Wähle mit **↑** und **↓** ein Ergebnis aus und drücke die Eingabetaste, um es zu öffnen.\n\nUm eine Datei in ihrem Ordner zu sehen, drücke stattdessen **⌘Return** (Win+Eingabe). Mit **Esc** schließt du den Launcher.\n\n![Die Launcher-Suche mit einer App, einem Ordner und einer Datei](welcome-launcher.png)\n\nGib eine Rechnung wie 18*24 ein, um das Ergebnis zu sehen. Drücke die Eingabetaste, um es zu kopieren.\n\nWährend du dein Display teilst, sind persönliche Ergebnisse wie Kontakte und Notizen ausgeblendet.\n:::\n\nZiehe Apps, um ihre Reihenfolge zu ändern. **Web-Apps hinzufügen …** unten macht aus Websites Apps. Siehe [Websites als Apps](expanseos://guide/web-apps).\n\n## Eine App im Dock behalten\n\n- Ziehe die App aus dem Launcher auf das Dock, oder\n- öffne die App, klicke ihr Symbol im Dock mit der rechten Maustaste an und wähle **Im Dock behalten**.\n\nUm sie zu entfernen, klicke sie mit der rechten Maustaste an und wähle **Aus dem Dock entfernen**. Die App wird nicht gelöscht. Dateien bleibt immer im Dock.\n\n## Rechtsklick auf eine App im Dock\n\nDu kannst zu einem ihrer Fenster gehen, ein neues öffnen, die App zum Schreibtisch hinzufügen oder sie beenden. Halte **⌥** (Alt) gedrückt, dann wird aus „Beenden“ **Sofort beenden**, für eine App, die hängt.\n\n## Dock anpassen\n\nKlicke eine freie Stelle im Dock mit der rechten Maustaste an, um:\n\n- es nach unten, links oder rechts zu bewegen\n- es auszublenden, bis der Zeiger seinen Rand berührt\n- **Vergrößerung** einzuschalten, damit Symbole unter dem Zeiger größer werden\n\nDie Größe stellst du unter [Schreibtisch & Dock](expanseos://settings/desktopDock) ein.\n"
+  },
+  {
+   "id": "saved-desktops",
+   "section": "windows",
+   "symbol": "rectangle.on.rectangle",
+   "title": "Mehrere Schreibtische",
+   "summary": "Getrennte Fenstergruppen behalten und zwischen ihnen wechseln.",
+   "tags": [
+    "Spaces",
+    "virtuelle Desktops",
+    "Arbeitsbereiche",
+    "Workspaces",
+    "Mission Control",
+    "Schreibtisch wechseln",
+    "Desktop wechseln"
+   ],
+   "body": "Ein Schreibtisch ist eine Gruppe von Fenstern, die ExpanseOS für dich sichert. Lege zum Beispiel einen für die Arbeit und einen für zu Hause an und wechsle zwischen ihnen.\n\n## Neuen Schreibtisch anlegen\n\n1. Drücke **⌃↑** (Strg+↑) oder wähle im ExpanseOS-Menü **Gesicherte Schreibtische …**.\n2. Klicke auf **Neuer Schreibtisch**. Er ist zunächst leer.\n3. Öffne dort die Apps, die du brauchst.\n\nDein anderer Schreibtisch wird mit seinen Fenstern gesichert.\n\n## Schreibtisch wechseln\n\n- Drücke **⌃←** oder **⌃→** (Strg+← oder Strg+→), um zum vorherigen oder nächsten zu wechseln.\n- Oder drücke **⌃↑** (Strg+↑) und klicke auf den gewünschten. **LIVE** markiert den Schreibtisch, den du gerade verwendest.\n\n::: columns pencil trash\n## Schreibtisch umbenennen\n\n1. Drücke **⌃↑** (Strg+↑).\n2. Klicke auf den Namen des Schreibtischs, gib einen neuen ein und drücke die Eingabetaste.\n\n## Schreibtisch löschen\n\n1. Drücke **⌃↑** (Strg+↑).\n2. Lass den Zeiger auf dem Schreibtisch ruhen und klicke auf seine Löschtaste.\n3. Klicke zum Bestätigen auf **Löschen**.\n\nSeine Fenster und Tabs gehen verloren. Gesicherte Dateien werden nicht gelöscht. Deinen einzigen Schreibtisch kannst du nicht löschen.\n:::\n\n::: more\nSiehe auch: [Fenster bewegen und anordnen](expanseos://guide/move-and-arrange-windows)\n:::\n"
+  },
+  {
+   "id": "personalize-your-desktop",
+   "section": "windows",
+   "symbol": "paintbrush",
+   "title": "Schreibtisch anpassen",
+   "summary": "Hintergrund, Farben, Symbole und Dock ändern.",
+   "tags": [
+    "Hintergrundbild",
+    "Wallpaper",
+    "Hintergrund",
+    "Dunkelmodus",
+    "Dark Mode",
+    "Hellmodus",
+    "Akzentfarbe",
+    "Design",
+    "Theme",
+    "Symbole",
+    "Icons"
+   ],
+   "body": "Das Aussehen stellst du vor allem an zwei Orten ein: [Display & Darstellung](expanseos://settings/display) und [Schreibtisch & Dock](expanseos://settings/desktopDock).\n\n::: columns photo circle.lefthalf.filled\n## Hintergrund ändern\n\n1. Klicke den Schreibtisch mit der rechten Maustaste an und wähle **Hintergrund ändern …**.\n2. Klicke auf ein Bild, um eine Vorschau auf deinem Display zu sehen.\n3. Klicke auf **Anwenden**, um es zu behalten, oder auf **Abbrechen**, um zurückzugehen.\n\nUm ein eigenes Bild zu verwenden, klicke auf **Aus Fotos hinzufügen …** oder **Aus Dateien hinzufügen …**. „Fotos“ öffnet sich auf deinem iPhone, wähle das Bild also dort aus. **Füllen** und **Anpassen** legen fest, wie es auf dem Display liegt.\n\n## Dunkel oder Hell wählen\n\n1. Öffne [Display & Darstellung](expanseos://settings/display).\n2. Wähle neben **Modus** **Dunkel**, **Hell** oder **Automatisch**. „Automatisch“ richtet sich nach deinem iPhone.\n3. Wähle eine **Akzent**-Farbe für Tasten und Auswahlen.\n\nDer Hintergrund hat unter „Schreibtisch & Dock“ eine eigene Einstellung **Erscheinungsbild**, sodass du ein dunkles Bild mit hellen Fenstern kombinieren kannst.\n:::\n\n## Symbole auf dem Schreibtisch ordnen\n\nKlicke den Schreibtisch mit der rechten Maustaste an, um:\n\n- die Symbole mit **Aufräumen** zu ordnen\n- sie nach Name oder Art anzuordnen\n- **Am Raster ausrichten** ein- oder auszuschalten\n- sie mit **Schreibtisch-Kurzbefehle ausblenden** zu verbergen\n\nSymbolgröße, Beschriftungsgröße und Abstand stellst du unter [Schreibtisch & Dock](expanseos://settings/desktopDock) ein.\n\n## Etwas zum Schreibtisch hinzufügen\n\nKlicke eine App im Dock oder Launcher oder eine Datei in „Dateien“ mit der rechten Maustaste an und wähle **Zum Schreibtisch hinzufügen**. Um sie zu entfernen, klicke sie mit der rechten Maustaste an und wähle **Vom Schreibtisch entfernen**. Die App oder Datei selbst wird nicht gelöscht.\n\n::: more\nSiehe auch: [Launcher und Dock verwenden](expanseos://guide/launcher-and-dock), [Auflösung und Größe ändern](expanseos://guide/resolution-and-size)\n:::\n"
+  },
+  {
+   "id": "built-in-apps",
+   "section": "apps",
+   "symbol": "square.grid.2x2",
+   "title": "Mitgelieferte Apps",
+   "summary": "Was jede integrierte App kann.",
+   "tags": [
+    "Apps",
+    "Programme",
+    "Rechner",
+    "Taschenrechner",
+    "Uhr",
+    "Aufnahme",
+    "Screenshot",
+    "Betrachter",
+    "PDF",
+    "Dokumente",
+    "Tabellen",
+    "Präsentationen",
+    "Medienplayer",
+    "Einstellungen"
+   ],
+   "body": "Diese Apps sind sofort einsatzbereit, du musst nichts installieren. Öffne sie über den [Launcher](expanseos://launcher) (**⌥Leertaste**, Alt+Leertaste).\n\n## Web und Dateien\n\n::: cards\n- **[Web](expanseos://app/com.pocketdesktop.web):** ein Desktop-Browser mit Tabs, Lesezeichen, Passwörtern und Erweiterungen. Siehe [Im Web surfen](expanseos://guide/browse-the-web).\n- **[Dateien](expanseos://app/com.pocketdesktop.files):** deine Dokumente, Downloads und Cloud-Ordner. Siehe [Mit Dateien arbeiten](expanseos://guide/files).\n:::\n\n## Dokumente\n\n::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf\n- **[Notizen](expanseos://app/com.pocketdesktop.text):** Notizen auf dem Monitor oder auf deinem iPhone schreiben. Siehe [Notizen schreiben](expanseos://guide/notes).\n- **Dokumente:** Word- und Pages-Dokumente lesen und Text- und RTF-Dateien bearbeiten.\n- **Tabellen:** Excel-Arbeitsmappen und CSV-Dateien lesen.\n- **Präsentationen:** PowerPoint- und Keynote-Dateien lesen und präsentieren. Siehe [Office-Dokumente bearbeiten](expanseos://guide/office-documents).\n- **[Betrachter](expanseos://app/com.pocketdesktop.pdf):** PDFs und Bilder öffnen. Du kannst sie mit Markierungen versehen, PDF-Formulare ausfüllen und Bilder zuschneiden, drehen oder in der Größe ändern.\n:::\n\n## Dein Tag\n\n::: cards\n- **[Kalender](expanseos://app/com.pocketdesktop.calendar):** die Kalender, die schon auf deinem iPhone sind.\n- **[Erinnerungen](expanseos://app/com.pocketdesktop.reminders):** die Erinnerungslisten, die schon auf deinem iPhone sind.\n- **[Kontakte](expanseos://app/com.pocketdesktop.contacts):** die Kontakte, die schon auf deinem iPhone sind. Siehe [Kalender, Erinnerungen, Kontakte](expanseos://guide/calendar-reminders-contacts).\n- **[Uhr](expanseos://app/com.pocketdesktop.clock):** Weltuhren, Stoppuhr und Timer.\n- **[Rechner](expanseos://app/com.pocketdesktop.calculator):** einfaches und wissenschaftliches Rechnen, Einheitenumrechnung und ein Verlauf. Für eine schnelle Rechnung gib sie stattdessen im Launcher ein.\n:::\n\n## Fotos, Video und Aufnahme\n\n::: cards\n- **[Fotos](expanseos://app/com.pocketdesktop.photos):** die Fotos und Videos auf deinem iPhone durchsehen.\n- **[Medienplayer](expanseos://app/com.pocketdesktop.media):** Video- und Audiodateien abspielen. Siehe [Fotos, Videos und Musik](expanseos://guide/photos-and-media).\n- **[Aufnahme](expanseos://app/com.pocketdesktop.capture):** Bildschirmfotos machen und den Schreibtisch, die Kamera oder das Mikrofon aufnehmen. Drücke **⌃⇧⌘3** (Strg+Umschalt+Win+3) für den ganzen Schreibtisch oder **⌃⇧⌘4** (Strg+Umschalt+Win+4) für einen Bereich.\n:::\n\n## Werkzeuge\n\n::: cards\n- **[Task-Manager](expanseos://app/com.pocketdesktop.taskmanager):** sehen, was den Strom deines iPhones verbraucht. Siehe [Task-Manager](expanseos://guide/task-manager).\n- **[Terminal](expanseos://app/com.pocketdesktop.terminal):** eine Verbindung zu deinen eigenen Computern herstellen und dort Befehle eingeben. Siehe [Per Terminal verbinden](expanseos://guide/terminal).\n- **[Einstellungen](expanseos://app/com.pocketdesktop.system):** die Einstellungen für ExpanseOS, etwa Display, Eingabe, Ton und Backup.\n:::\n\n::: more\nBrauchst du etwas anderes? Viele Dienste funktionieren als [Web-Apps](expanseos://guide/web-apps).\n:::\n"
+  },
+  {
+   "id": "files",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.files",
+   "title": "Mit Dateien arbeiten",
+   "summary": "Dokumente in „Dateien“ finden, ansehen, bewegen und löschen.",
+   "tags": [
+    "Dateien",
+    "Ordner",
+    "Papierkorb",
+    "löschen",
+    "umbenennen",
+    "suchen",
+    "Übersicht",
+    "Quick Look",
+    "Vorschau",
+    "Downloads",
+    "kopieren",
+    "einfügen",
+    "widerrufen",
+    "rückgängig"
+   ],
+   "app": "com.pocketdesktop.files",
+   "body": "Deine Dokumente liegen im **ExpanseOS-Ordner**, in iCloud Drive oder auf deinem iPhone. Du siehst sie in [Dateien](expanseos://app/com.pocketdesktop.files). Um den Speicherort des Ordners zu ändern, öffne die [Speicher-Einstellungen](expanseos://settings/storage).\n\n![Das Dateien-Fenster mit dem Bereich „Orte“ in der Seitenleiste und seiner +-Taste](welcome-files.png)\n\n## Datei öffnen oder ansehen\n\n::: cards 3 arrow.up.forward.app eye iphone\n- **Öffnen:** Doppelklicke darauf.\n- **Vorschau:** Wähle sie aus und drücke die **Leertaste**. Mit **←** und **→** blätterst du durch die Dateien, mit der **Leertaste** schließt du die Vorschau.\n- **Auf dem iPhone-Bildschirm öffnen:** Klicke sie mit der rechten Maustaste an und wähle **Auf dem iPhone öffnen**.\n:::\n\n## Dateien ordnen\n\n::: cards 2 folder.badge.plus pencil doc.on.doc plus.square.on.square rectangle.grid.2x2\n- **Neuer Ordner:** Wähle **Anordnen › Neuer Ordner** (**⇧⌘N**, Umschalt+Win+N).\n- **Umbenennen:** Wähle die Datei aus und drücke die **Eingabetaste**.\n- **Kopieren oder bewegen:** Verwende **⌘C**, **⌘X** und **⌘V** (Win+C, Win+X, Win+V). Du kannst auch die rechte Maustaste klicken und **Verschieben nach …** oder **Kopieren nach …** wählen.\n- **Duplizieren:** Drücke **⌘D** (Win+D).\n- **Darstellung ändern:** Wähle im Menü **Darstellung** Symbole, Liste oder Spalten. Dort kannst du auch sortieren.\n:::\n\n## Suchen\n\nGib etwas in das Suchfeld ein. Wähle, ob der geöffnete Ordner oder **Alle Dateien** durchsucht werden. Die Suche berücksichtigt Datei- und Ordnernamen, nicht den Text in den Dateien.\n\n## Datei löschen oder zurückholen\n\n1. Klicke die Datei mit der rechten Maustaste an und wähle **In den Papierkorb legen** (**⌘⌫**, Win+Rücktaste).\n2. Gleich anders überlegt? Drücke **⌘Z** (Win+Z).\n3. Um sie später zurückzuholen, öffne in der Seitenleiste den **Papierkorb**, klicke die Datei mit der rechten Maustaste an und wähle **Wiederherstellen**.\n\n**Papierkorb entleeren …** entfernt alles im Papierkorb endgültig.\n\n::: more\nUm Dropbox oder einen anderen Dienst hinzuzufügen, siehe [iCloud Drive, Dropbox und Cloud-Speicher](expanseos://guide/cloud-storage).\n:::\n"
+  },
+  {
+   "id": "cloud-storage",
+   "section": "apps",
+   "symbol": "icloud",
+   "title": "iCloud Drive, Dropbox und Cloud-Speicher",
+   "summary": "Einen Cloud-Ordner zu „Dateien“ hinzufügen oder den Dienst in „Web“ öffnen.",
+   "tags": [
+    "iCloud Drive",
+    "Dropbox",
+    "Google Drive",
+    "OneDrive",
+    "Cloud",
+    "Ort hinzufügen",
+    "synchronisieren",
+    "Sync",
+    "Orte"
+   ],
+   "app": "com.pocketdesktop.files",
+   "body": "Füge einen Ordner aus iCloud Drive oder Dropbox zu „Dateien“ hinzu, und er bleibt in der Seitenleiste. Für Google Drive und OneDrive verwende den Browser.\n\n## Ordner zu „Dateien“ hinzufügen\n\nDie App des Dienstes muss auf deinem iPhone sein.\n\n1. Öffne auf dem Monitor [Dateien](expanseos://app/com.pocketdesktop.files).\n2. Klicke in der Seitenleiste neben **Orte** auf **+** oder wähle **Ablage › Ort hinzufügen …**.\n3. Auf dem Bildschirm deines iPhones erscheint eine Ordnerauswahl. Wähle dort den Ordner.\n\nDer Ordner erscheint jetzt unter **Orte**. Um ihn aus der Seitenleiste zu entfernen, klicke ihn mit der rechten Maustaste an und wähle **Ort entfernen …**.\n\nWenn bei einem Ort **Neu verbinden** steht, ist sein Zugriff abgelaufen. Klicke ihn mit der rechten Maustaste an und wähle **Neu verbinden …**.\n\n## Dateien, die noch in der Cloud sind\n\nEventuell muss eine Datei erst geladen werden, bevor sie sich öffnet. „Dateien“ zeigt an, wenn das geschieht. Um eine vorab zu laden, klicke sie mit der rechten Maustaste an und wähle **Laden**.\n\n## Google Drive und OneDrive\n\nDu kannst sie nicht zu „Dateien“ hinzufügen, weil ihre iPhone-Apps anderen Apps keinen Zugriff auf ihre Ordner geben. Verwende sie stattdessen in [Web](expanseos://app/com.pocketdesktop.web):\n\n- Gehe zu drive.google.com oder onedrive.com und melde dich an.\n- Oder füge **Google Drive** oder **OneDrive** unten im Launcher über **Web-Apps hinzufügen …** hinzu, damit der Dienst in einem eigenen Fenster geöffnet wird.\n\n## Eigene Dateien in iCloud aufbewahren\n\nDer ExpanseOS-Ordner kann in iCloud Drive liegen, dann sind deine Dokumente auch auf deinen anderen Geräten. Wähle das in den [Speicher-Einstellungen](expanseos://settings/storage).\n\n::: more\nDropbox-Dateien fehlen? Siehe [Dropbox-Dateien fehlen](expanseos://guide/dropbox-files-missing).\n:::\n"
+  },
+  {
+   "id": "notes",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.text",
+   "title": "Notizen schreiben",
+   "summary": "Auf dem Monitor oder iPhone schreiben und deine Notizen auf anderen Geräten finden.",
+   "tags": [
+    "Notizen",
+    "Apple-Notizen",
+    "schreiben",
+    "Checkliste",
+    "anpinnen",
+    "Ordner",
+    "automatisch sichern",
+    "speichern",
+    "iCloud",
+    "Text",
+    "Notes"
+   ],
+   "app": "com.pocketdesktop.text",
+   "body": "Öffne [Notizen](expanseos://app/com.pocketdesktop.text), drücke **⌘N** (Win+N) und schreibe los. Deine Notiz wird von selbst gesichert.\n\n## Notiz formatieren\n\nWähle Text aus und verwende dann das Menü **Format** oder einen Kurzbefehl:\n\n- **Fett**, *kursiv* und unterstrichen: **⌘B**, **⌘I**, **⌘U** (Win+B, Win+I, Win+U)\n- Überschriften: **⌘1**, **⌘2**, **⌘3** und **⌘0** für normalen Text\n- Checkliste: **⇧⌘L** (Umschalt+Win+L)\n- Link: **⌘K** (Win+K)\n\nUm ein Bild oder eine Datei hinzuzufügen, wähle **Bild/Anhang einfügen …**.\n\n## Notizen ordnen\n\nKlicke eine Notiz mit der rechten Maustaste an, um sie oben anzupinnen, umzubenennen, zu duplizieren oder zu löschen. Die Ordner findest du in der Seitenleiste.\n\nGelöschte Notizen bleiben im Papierkorb, bis du sie entfernst. Öffne in Notizen den Papierkorb, um eine wiederherzustellen.\n\n::: columns iphone laptopcomputer\n## Notizen auf dem iPhone verwenden\n\n- **Ohne Display:** Öffne ExpanseOS auf deinem iPhone, um dieselben Notizen zu lesen und zu schreiben.\n- **Bei verbundenem Monitor:** Wähle **Auf dem iPhone bearbeiten**, um die Notiz auf dem iPhone-Bildschirm weiterzuschreiben.\n\n## Notizen auf dem Mac verwenden\n\nBewahre den ExpanseOS-Ordner in iCloud Drive auf ([Speicher-Einstellungen](expanseos://settings/storage)). Deine Notizen sind dann normale Textdateien in iCloud Drive, unter **ExpanseOS › Notes**. Öffne sie in jedem Texteditor.\n:::\n\n## Deine Apple-Notizen\n\niOS lässt andere Apps die Notizen auf dem iPhone nicht lesen, deshalb erscheinen sie hier nicht. Um auf sie zuzugreifen, öffne in „Web“ [icloud.com/notes](https://www.icloud.com/notes) und melde dich mit deinem Apple Account an. Änderungen, die du dort machst, werden mit deinem iPhone synchronisiert.\n"
+  },
+  {
+   "id": "office-documents",
+   "section": "apps",
+   "symbol": "doc.text",
+   "title": "Office-Dokumente bearbeiten",
+   "summary": "Word-, Excel- und PowerPoint-Dateien lesen und online bearbeiten.",
+   "tags": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Office",
+    "docx",
+    "xlsx",
+    "pptx",
+    "Pages",
+    "CSV",
+    "Google Docs",
+    "Google Sheets",
+    "Google Slides",
+    "Microsoft 365",
+    "bearbeiten"
+   ],
+   "app": "com.pocketdesktop.office",
+   "body": "Doppelklicke in „Dateien“ auf ein Dokument, um es zu lesen. Um eine Word-, Excel- oder PowerPoint-Datei zu ändern, klicke oben in ihrem Fenster auf **Bearbeiten in …**.\n\n## Was wo geöffnet wird\n\n| App | Öffnet |\n|---|---|\n| Dokumente | Word-, Pages-, RTF- und Textdateien |\n| Tabellen | Excel- und CSV-Dateien |\n| Präsentationen | PowerPoint- und Keynote-Dateien |\n\nRTF- und Textdateien kannst du direkt hier bearbeiten. Die anderen werden schreibgeschützt geöffnet.\n\n## Word-, Excel- oder PowerPoint-Datei bearbeiten\n\nExpanseOS schickt eine Kopie an deinen Account bei Microsoft 365 oder Google, öffnet sie im Online-Editor und überträgt deine Änderungen zurück ins Original.\n\n1. Öffne die Datei und klicke auf **Bearbeiten in …**.\n2. Wähle beim ersten Mal **Microsoft 365** oder **Google** und melde dich an. Der erste Schritt der Anmeldung findet auf deinem iPhone-Bildschirm statt.\n3. Bearbeite das Dokument in dem Fenster, das sich öffnet.\n4. Klicke in der Leiste auf **Synchronisieren**, um deine Änderungen zurückzusenden, oder auf **Synchronisieren und schließen**, wenn du fertig bist.\n\nEin Backup der vorherigen Version bleibt erhalten. Nach dem ersten Mal zeigt die Taste den Namen deines Editors, zum Beispiel **In Word bearbeiten**.\n\nUm einen anderen Editor oder Account zu verwenden, öffne in „Dokumente“, „Tabellen“ oder „Präsentationen“ die **Einstellungen** (**⌘,**, Win+Komma).\n\n## Gut zu wissen\n\n- Das funktioniert mit .docx-, .xlsx- und .pptx-Dateien. Für Pages, Keynote und ältere .doc-, .xls- und .ppt-Dateien gibt es keinen Online-Editor.\n- Google Slides entfernt Videos und Töne aus einer Präsentation. ExpanseOS warnt dich vorher. Um sie zu behalten, verwende PowerPoint.\n- Um eine CSV-Datei als Text zu bearbeiten, klicke sie in „Dateien“ mit der rechten Maustaste an und wähle **Öffnen mit** und dann **Dokumente**.\n\n::: more\nHältst du einen Vortrag? Siehe [Folien präsentieren](expanseos://guide/present-slides).\n:::\n"
+  },
+  {
+   "id": "present-slides",
+   "section": "apps",
+   "symbol": "play.rectangle",
+   "title": "Folien präsentieren",
+   "summary": "PowerPoint-, Keynote- oder PDF-Folien auf dem Display zeigen, mit Notizen auf dem iPhone.",
+   "tags": [
+    "präsentieren",
+    "Präsentation",
+    "Diashow",
+    "Vortrag",
+    "PowerPoint",
+    "Keynote",
+    "PDF",
+    "Vortragsnotizen",
+    "Referentenansicht",
+    "Presenter",
+    "Klicker",
+    "Beamer"
+   ],
+   "app": "com.pocketdesktop.office",
+   "body": "Deine Folien füllen das Display, und auf deinem iPhone-Bildschirm siehst du deine Notizen und die nächste Folie.\n\n1. Öffne in [Dateien](expanseos://app/com.pocketdesktop.files) eine PowerPoint- oder Keynote-Datei. Sie wird in „Präsentationen“ geöffnet.\n2. Wähle **Darstellung › Von Anfang an präsentieren** (**⇧⌘Return**, Umschalt+Win+Eingabe). Um bei der aktuellen Folie zu beginnen, drücke **⌥⌘Return** (Alt+Win+Eingabe).\n3. Um zu beenden, drücke **Esc** oder beende die Präsentation auf deinem iPhone.\n\nMit PDFs funktioniert es genauso. Öffne eines im Betrachter und wähle **Von Anfang an präsentieren**. PDFs haben keine Vortragsnotizen.\n\n## Präsentation steuern\n\n| Um das zu tun | Auf deinem iPhone-Bildschirm | Auf einer Tastatur |\n|---|---|---|\n| Nächste Folie | Nach links streichen | **→** oder **Leertaste** |\n| Vorherige Folie | Nach rechts streichen | **←** |\n| Schwarzes Display | Auf **Schwarz** tippen | **B** |\n| Zu einer Folie springen | | Ihre Nummer eingeben, dann **Eingabetaste** |\n\nDein iPhone zeigt auch einen Timer. Mit den beiden Tasten für die Textgröße machst du die Notizen größer oder kleiner.\n\nUm auf etwas auf der Folie zu zeigen, tippe auf deinem iPhone auf die Zeigertaste. Das iPhone wird zum Trackpad, bis du zur Referentenansicht zurückkehrst.\n\n## Gut zu wissen\n\n- Während du präsentierst, verbergen Mitteilungen ihren Inhalt. Du kannst das unter [Mitteilungen](expanseos://settings/notifications) ändern.\n- In Keynote-Dateien erscheinen Tabellen und Diagramme, die schrittweise aufgebaut werden, als Ganzes.\n- Keynote-Dateien mit Passwort können nicht geöffnet werden. Entferne das Passwort zuerst in Keynote.\n\n::: more\nUm eine Präsentation zu ändern, siehe [Office-Dokumente bearbeiten](expanseos://guide/office-documents).\n:::\n"
+  },
+  {
+   "id": "calendar-reminders-contacts",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calendar",
+   "title": "Kalender, Erinnerungen, Kontakte",
+   "summary": "Ansehen und ändern, was schon auf deinem iPhone ist.",
+   "tags": [
+    "Kalender",
+    "Erinnerungen",
+    "Kontakte",
+    "Termin",
+    "Ereignis",
+    "Aufgaben",
+    "To-do",
+    "Adressbuch",
+    "Google Kalender",
+    "Exchange",
+    "Berechtigung",
+    "Zugriff",
+    "Einladung",
+    "einladen"
+   ],
+   "body": "Diese drei Apps zeigen, was schon auf deinem iPhone ist. Wenn du hier etwas änderst, ändert es sich auch auf deinem iPhone.\n\nWenn du eine App zum ersten Mal öffnest, klicke auf **Fortfahren** und erlaube den Zugriff auf deinem iPhone-Bildschirm.\n\n## Kalender\n\nÖffne [Kalender](expanseos://app/com.pocketdesktop.calendar), um deine Kalender von iCloud, Google, Exchange und anderen zu sehen.\n\n::: cards 2 calendar.badge.plus arrow.up.and.down.and.arrow.left.and.right calendar 1.square\n- **Termin hinzufügen:** Doppelklicke auf eine Uhrzeit oder drücke **⌘N** (Win+N).\n- **Termin verschieben:** Ziehe ihn.\n- **Darstellung wechseln:** Drücke **⌘1** bis **⌘4** (Win+1 bis Win+4).\n- **Zu heute gehen:** Drücke **⌘T** (Win+T).\n:::\n\nPersonen lädst du auf deinem iPhone ein. ExpanseOS sichert den Termin zuerst, dann fügst du sie dort hinzu.\n\n## Erinnerungen\n\nÖffne [Erinnerungen](expanseos://app/com.pocketdesktop.reminders), um deine Listen zu sehen.\n\n- **Erinnerung hinzufügen:** Drücke **⌘N** (Win+N).\n- **Datum, Wiederholung oder Priorität hinzufügen:** Wähle die Erinnerung aus und drücke **⌘I** (Win+I) für ihre Details.\n- **Erinnerung abhaken:** Drücke **⌘Return** (Win+Eingabe).\n\n## Kontakte\n\nÖffne [Kontakte](expanseos://app/com.pocketdesktop.contacts), um Kontakte zu suchen, hinzuzufügen, zu bearbeiten, zu löschen und in Listen zu gruppieren.\n\nAnrufe und Nachrichten werden auf deinem iPhone fortgesetzt. Klicke auf **Anrufen** oder **Nachricht** und schließe den Vorgang auf dem iPhone-Bildschirm ab.\n\nWenn du einen Kontakt löschst, wird er auch von deinem iPhone und von anderen Geräten entfernt, die denselben Account verwenden. Das kannst du nicht widerrufen.\n\n## Wenn eine App nichts anzeigt\n\nVielleicht ist der Zugriff deaktiviert. Öffne auf deinem iPhone **Einstellungen › ExpanseOS** und erlaube den vollen Zugriff auf Kalender, Erinnerungen oder Kontakte.\n"
+  },
+  {
+   "id": "photos-and-media",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.photos",
+   "title": "Fotos, Videos und Musik",
+   "summary": "Fotos deines iPhones durchsehen und Video- und Audiodateien abspielen.",
+   "tags": [
+    "Fotos",
+    "Bilder",
+    "Diashow",
+    "Video",
+    "Musik",
+    "Medienplayer",
+    "MP4",
+    "MP3",
+    "Untertitel",
+    "Live Photo",
+    "Alben"
+   ],
+   "body": "## Fotos ansehen\n\n1. Öffne [Fotos](expanseos://app/com.pocketdesktop.photos) und klicke auf **Fortfahren**.\n2. Wähle auf deinem iPhone-Bildschirm, ob du alle Fotos oder nur einige freigibst.\n3. Doppelklicke auf ein Foto, um es groß zu sehen. Mit **←** und **→** gehst du zum nächsten.\n\nNichts wird kopiert oder hochgeladen. Neu aufgenommene Fotos erscheinen von selbst.\n\n::: cards 3 play.rectangle.on.rectangle info.circle photo.on.rectangle\n- **Diashow:** Drücke **⌥⌘S** (Alt+Win+S).\n- **Details zu einem Foto:** Drücke **⌘I** (Win+I).\n- **Größere oder kleinere Miniaturen:** Drücke **⌘+** oder **⌘-** (Win+Plus oder Win+Minus).\n:::\n\n„Fotos“ zeigt deine Mediathek nur an. Um ein Foto zu bearbeiten oder zu löschen, verwende die App „Fotos“ auf deinem iPhone. Um hier an einer Kopie eines Fotos zu arbeiten, öffne es und wähle im Menü **Ablage** **In Betrachter öffnen**.\n\nWenn du nur einige Fotos freigegeben hast, wähle **Auswahl verwalten …**, um weitere hinzuzufügen. Alben erscheinen, wenn du alle Fotos freigibst.\n\n## Video- oder Audiodatei abspielen\n\nDoppelklicke in [Dateien](expanseos://app/com.pocketdesktop.files) auf die Datei. Sie wird im [Medienplayer](expanseos://app/com.pocketdesktop.media) geöffnet, der MP4-, MOV-, M4V-, MP3-, M4A-, WAV- und AIFF-Dateien abspielt.\n\n::: cards 2 playpause arrow.up.left.and.arrow.down.right gauge.with.dots.needle.67percent captions.bubble\n- **Abspielen oder pausieren:** Drücke die **Leertaste**.\n- **Vollbild:** Drücke **⌃⌘F** (Strg+Win+F).\n- **Schneller oder langsamer:** Drücke **⌘]** oder **⌘[** (Win+] oder Win+[).\n- **Untertitel und Sprachen:** Wähle sie im Menü **Wiedergabe**, falls die Datei welche hat.\n:::\n\nFür Streamingdienste verwende [Web](expanseos://app/com.pocketdesktop.web) oder eine [Web-App](expanseos://guide/web-apps). Wenn etwas nicht abgespielt wird, siehe [Probleme mit Video und Ton](expanseos://guide/video-and-sound).\n"
+  },
+  {
+   "id": "terminal",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.terminal",
+   "title": "Per Terminal verbinden",
+   "summary": "Am eigenen Mac, PC oder Linux-Computer anmelden und dort Befehle eingeben.",
+   "tags": [
+    "Terminal",
+    "SSH",
+    "Befehlszeile",
+    "Kommandozeile",
+    "entfernte Anmeldung",
+    "tmux",
+    "Tailscale",
+    "Claude Code",
+    "Codex",
+    "Raspberry Pi",
+    "Server",
+    "Schlüssel",
+    "Key"
+   ],
+   "app": "com.pocketdesktop.terminal",
+   "body": "Terminal verbindet sich per SSH mit einem Computer, der dir gehört. SSH ist ein Standard, um sich von anderswo anzumelden und Befehle einzugeben. Die Befehle laufen auf diesem Computer, nicht auf deinem iPhone.\n\n## Computer vorbereiten\n\nBeim Mac:\n\n1. Öffne auf dem Mac **Systemeinstellungen › Allgemein › Teilen**.\n2. Aktiviere **Entfernte Anmeldung**.\n3. Notiere dir den Benutzernamen und die Adresse, die angezeigt werden.\n\nFür Linux oder Windows öffne [Terminal](expanseos://app/com.pocketdesktop.terminal) und wähle im Menü **Verbindungen** die Einrichtungsanleitung.\n\n## Verbinden\n\n1. Klicke in Terminal auf **Computer hinzufügen …** (**⌘N**, Win+N).\n2. Gib die Adresse und deinen Benutzernamen auf diesem Computer ein.\n3. Verbinde dich und melde dich mit deinem Passwort für diesen Computer an.\n\nDer Computer muss eingeschaltet und im selben Netzwerk wie dein iPhone sein. Um dich von anderswo zu verbinden, wähle **Verbindungen › Von überall verbinden** für die Schritte.\n\n## Ohne Passwort anmelden\n\nVerwende stattdessen einen Schlüssel. Öffne die Einstellungen von Terminal, wähle **Schlüssel** und erstelle einen, dann wähle **Zu einem Computer hinzufügen …**. Der private Teil des Schlüssels bleibt auf deinem iPhone.\n\n## Programme weiterlaufen lassen\n\nDein iPhone trennt Verbindungen, wenn es gesperrt wird. Damit deine Programme auf dem Computer weiterlaufen, aktiviere **Sitzungen auf dem Computer behalten**. Dafür braucht es dort ein kostenloses Programm namens tmux. Wenn es fehlt, wähle während der Verbindung im Menü **⋯** dieses Computers **tmux installieren …**.\n\n## Terminal auf dem iPhone verwenden\n\nWenn kein Display verbunden ist, öffne ExpanseOS auf deinem iPhone, um eine Sitzung auf seinem eigenen Bildschirm zu öffnen. Füge deine Computer zuerst auf dem Monitor hinzu.\n\n::: more\nUm stattdessen den ganzen Schreibtisch eines Computers zu sehen und zu steuern, siehe [Anderen Computer steuern](expanseos://guide/remote-desktop).\n:::\n"
+  },
+  {
+   "id": "task-manager",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.taskmanager",
+   "title": "Energiefresser im Task-Manager finden",
+   "summary": "Das Fenster mit dem höchsten Energieverbrauch finden und neu laden oder schließen.",
+   "tags": [
+    "Task-Manager",
+    "Taskmanager",
+    "Aktivitätsanzeige",
+    "Batterie",
+    "Akku",
+    "Wärme",
+    "heiß",
+    "langsam",
+    "Energie",
+    "sofort beenden",
+    "hängt",
+    "eingefroren",
+    "Netzwerk",
+    "Geschwindigkeit"
+   ],
+   "app": "com.pocketdesktop.taskmanager",
+   "body": "Wenn dein iPhone heiß ist oder sich die Batterie schnell leert, suche im [Task-Manager](expanseos://app/com.pocketdesktop.taskmanager) das aktivste Fenster und schließe es oder lade es neu.\n\n1. Öffne den Task-Manager.\n2. Wähle **Darstellung › Nach Energieverbrauch sortieren**. Die aktivsten Fenster stehen oben.\n3. Klicke das Fenster mit der rechten Maustaste an und wähle **Neu laden**. Das hilft oft bei einer überlasteten Webseite.\n4. Immer noch beschäftigt? Klicke es erneut mit der rechten Maustaste an und wähle **Fenster schließen**. Wenn es nicht reagiert, wähle **Sofort beenden …**.\n\n## Was die Zahlen bedeuten\n\n- **Wärme, Batterie und iPhone-Prozessor** sind exakt.\n- **Der Energieverbrauch** jedes Fensters ist eine Schätzung, weil iOS den genauen Verbrauch jeder Seite nicht mitteilt.\n- **Download und Upload** zeigen die Netzwerkgeschwindigkeit deines ganzen iPhones, nicht nur von ExpanseOS.\n- **Im Ruhezustand** bedeutet, dass eine Webseite ruht, um Speicher zu sparen. Sie wacht auf, wenn du ihr Fenster öffnest.\n\n## Eine App hängt\n\nDafür brauchst du den Task-Manager nicht. Drücke **⌥⌘Esc** (Alt+Win+Esc), wähle die App aus und beende sie sofort.\n\n::: more\nWeitere Tipps zum Stromsparen findest du unter [Batterie, Laden und Wärme](expanseos://guide/battery-charging-and-heat).\n:::\n"
+  },
+  {
+   "id": "browse-the-web",
+   "section": "web",
+   "symbol": "com.pocketdesktop.web",
+   "title": "Im Web surfen",
+   "summary": "Tabs, Lesezeichen, Downloads und Inkognito-Fenster in „Web“.",
+   "tags": [
+    "Browser",
+    "Web",
+    "Internet",
+    "Tabs",
+    "Lesezeichen",
+    "Favoriten",
+    "Verlauf",
+    "Inkognito",
+    "privat",
+    "Downloads",
+    "Zoom",
+    "Suchmaschine",
+    "Safari",
+    "Chrome",
+    "importieren"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "[Web](expanseos://app/com.pocketdesktop.web) ist ein vollwertiger Desktop-Browser. Gib oben im Feld eine Adresse oder einen Suchbegriff ein und drücke die **Eingabetaste**.\n\n## Tabs und Fenster\n\n- **Neuer Tab:** **⌘T** (Win+T). **Schließen:** **⌘W** (Win+W) oder mit der mittleren Maustaste auf den Tab klicken.\n- **Zuletzt geschlossenen Tab wieder öffnen:** **⇧⌘T** (Umschalt+Win+T).\n- **Nächster Tab:** **⌃Tab** (Strg+Tab).\n- **Einem Tab ein eigenes Fenster geben:** Ziehe ihn aus der Leiste. Ziehe ihn auf ein anderes Fenster, um beide zusammenzuführen.\n- **Inkognito-Fenster (privat):** **⇧⌘N** (Umschalt+Win+N). Nach dem Schließen bleiben weder Verlauf noch Cookies. Hinzugefügte Lesezeichen und geladene Dateien bleiben trotzdem gesichert.\n\n## Auf einer Seite\n\n::: cards 3 text.magnifyingglass plus.magnifyingglass arrow.clockwise\n- **Wort suchen:** **⌘F** (Win+F).\n- **Zoomen:** **⌘+** und **⌘-** (Win+Plus und Win+Minus). **⌘0** (Win+0) stellt die normale Größe wieder her.\n- **Neu laden:** **⌘R** (Win+R).\n:::\n\n## Lesezeichen\n\nDrücke **⌘D** (Win+D), um ein Lesezeichen für eine Seite zu setzen. Drücke **⇧⌘L** (Umschalt+Win+L), um deine Lesezeichen in der Seitenleiste zu zeigen.\n\nSo übernimmst du Lesezeichen aus einem anderen Browser:\n\n1. Exportiere sie dort als .html-Datei und sichere sie in iCloud Drive. In Safari auf dem iPhone verwende **Einstellungen › Apps › Safari › Exportieren** und sichere in „Dateien“.\n2. Wähle in „Web“ **Lesezeichen › Lesezeichen importieren …** und wähle die Datei aus.\n\n## Downloads\n\nGeladene Dateien landen in „Dateien“ unter **Downloads**. Mit **⇧⌘J** (Umschalt+Win+J) öffnest du diesen Ordner.\n\n## Einstellungen\n\nDrücke **⌘,** (Win+Komma), um deine Suchmaschine zu wählen, festzulegen, was neue Tabs zeigen, und ob Pop-ups blockiert werden. Um Verlauf und Cookies zu löschen, wähle **Verlauf › Browserdaten löschen …**.\n\n::: more\nWeiter: [Web-Apps](expanseos://guide/web-apps), [Passwörter](expanseos://guide/passwords) und [Erweiterungen](expanseos://guide/extensions).\n:::\n"
+  },
+  {
+   "id": "web-apps",
+   "section": "web",
+   "symbol": "macwindow.badge.plus",
+   "title": "Websites als Apps",
+   "summary": "Einer Website ein eigenes Fenster, Symbol und einen Platz im Dock geben.",
+   "tags": [
+    "Web-App",
+    "Webapp",
+    "installieren",
+    "Gmail",
+    "Spotify",
+    "ChatGPT",
+    "WhatsApp",
+    "Outlook",
+    "Symbol",
+    "weiterlaufen",
+    "deinstallieren"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "Eine Web-App ist eine Website, die in einem eigenen Fenster geöffnet wird und ein eigenes Symbol im Launcher und Dock hat.\n\n## Aus der Liste hinzufügen\n\n::: beside\n1. Öffne den [Launcher](expanseos://launcher) (**⌥Leertaste**, Alt+Leertaste).\n2. Klicke unten auf **Web-Apps hinzufügen …**.\n3. Suche eine Website und klicke auf **Hinzufügen**.\n\n![Das Fenster „Web-Apps“: ausgewählte Websites wie ChatGPT und Google Docs, ein Ort für deine eigene Website und die vollständige Liste nach Kategorie](welcome-web-apps.png)\n\nDie Website ist nicht in der Liste? Gib ihre Adresse unter **Eigene hinzufügen** ein.\n:::\n\n## Die aktuelle Website hinzufügen\n\nWähle in [Web](expanseos://app/com.pocketdesktop.web) **Lesezeichen ›** [Name der Website] **installieren …** (**⇧⌘A**, Umschalt+Win+A). Du kannst sie gleichzeitig zum Dock und zum Schreibtisch hinzufügen.\n\n## Weiterlaufen lassen\n\nAktiviere **Beim Schließen weiterlaufen lassen** im eigenen Menü der Web-App, neben dem ExpanseOS-Menü. Dann spielt Musik weiter, und Mitteilungen kommen weiter an, nachdem du das Fenster geschlossen hast.\n\n## Ändern oder entfernen\n\nKlicke das Symbol der Web-App mit der rechten Maustaste an, um:\n\n- **Umbenennen …** oder **Symbol ändern …** zu wählen\n- sie mit „[Name] **deinstallieren**“ zu entfernen\n\nEine Web-App ist weiterhin eine Website, braucht also eine Internetverbindung. Du findest die App nicht, die du auf deinem iPhone nutzt? Siehe [iPhone-Apps auf dem Monitor?](expanseos://guide/iphone-apps-on-the-monitor).\n"
+  },
+  {
+   "id": "passwords",
+   "section": "web",
+   "symbol": "key",
+   "title": "Passwörter verwenden",
+   "summary": "Passwörter aus Apples Passwörter-App übernehmen und auf Websites ausfüllen.",
+   "tags": [
+    "Passwörter",
+    "Kennwörter",
+    "Login",
+    "Anmeldung",
+    "Apple Passwörter",
+    "iCloud-Schlüsselbund",
+    "Schlüsselbund",
+    "importieren",
+    "1Password",
+    "Bitwarden",
+    "Passwort-Manager",
+    "Passkey",
+    "Autofill"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "ExpanseOS verwaltet seine eigenen gesicherten Passwörter. Du kannst deine einmal aus Apples Passwörter-App kopieren.\n\n## Passwörter übernehmen\n\n1. Öffne auf deinem iPhone die App **Passwörter**.\n2. Tippe oben auf das Dreipunktmenü und wähle **Daten in andere App exportieren**.\n3. Wähle die Passwörter zum Exportieren aus und tippe auf **Fortfahren**.\n4. Wähle **ExpanseOS** und bestätige.\n\nDiese Schritte findest du auch in „Web“ unter **Einstellungen › Passwörter › Aus der Passwörter-App importieren**.\n\nDabei entsteht eine Kopie. Sie wird nicht synchronisiert, ein später an einem Ort geändertes Passwort ändert sich am anderen also nicht. Importiere erneut, um sie zu aktualisieren. Passkeys lassen sich nicht übertragen.\n\n## Auf einer Website anmelden\n\nKlicke in das Feld für Benutzername oder Passwort und wähle deine Anmeldedaten aus der Liste. Wenn du dich mit einem neuen Passwort anmeldest, fragt „Web“: **Passwort sichern?**.\n\nUm alle Anmeldedaten für eine Website zu sehen, klicke auf den Schlüssel in der Adressleiste.\n\n## Passwort ansehen, ändern oder löschen\n\n1. Drücke in [Web](expanseos://app/com.pocketdesktop.web) **⌘,** (Win+Komma) und wähle **Passwörter**.\n2. Suche die Anmeldedaten. Mit den Tasten dort kannst du das Passwort anzeigen oder kopieren oder den Eintrag bearbeiten oder löschen.\n\n## Festlegen, wann ExpanseOS prüft, ob du es bist\n\nWähle unter **Gesicherte Passwörter ausfüllen** **Einmal pro Entsperrung fragen**, **Jedes Mal fragen** oder **Nicht fragen**. ExpanseOS verwendet deinen Schreibtisch-Code, wenn du unter [Code & Sicherheit](expanseos://settings/security) einen festgelegt hast.\n\n## Anderen Passwort-Manager verwenden\n\nBitwarden, Proton Pass und NordPass funktionieren als [Erweiterungen](expanseos://guide/extensions). Wähle in denselben Einstellungen unter **Passwort-Manager**, welcher deine Passwörter ausfüllt. Es kann immer nur einer sein.\n\nPasswörter sind nie Teil eines ExpanseOS-Backups.\n"
+  },
+  {
+   "id": "extensions",
+   "section": "web",
+   "symbol": "puzzlepiece.extension",
+   "title": "Browser-Erweiterungen hinzufügen",
+   "summary": "In „Web“ Werbung blockieren, einen Passwort-Manager nutzen oder Seiten abdunkeln.",
+   "tags": [
+    "Erweiterung",
+    "Extension",
+    "Add-on",
+    "Plugin",
+    "Werbeblocker",
+    "Adblocker",
+    "uBlock",
+    "AdGuard",
+    "Bitwarden",
+    "Dark Reader",
+    "Puzzleteil",
+    "Chrome Web Store",
+    "Firefox"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "1. Klicke in [Web](expanseos://app/com.pocketdesktop.web) in der Symbolleiste auf das Puzzleteil.\n2. Klicke auf **Erweiterungen laden …**.\n3. Klicke auf eine Erweiterung, um zu lesen, was sie tut und worauf sie zugreifen kann.\n4. Füge sie hinzu und bestätige.\n\nErweiterungen funktionieren in Browser-Fenstern und Web-Apps, aber nicht in Inkognito-Fenstern.\n\n## Erweiterung verwenden\n\nKlicke auf das Puzzleteil und wähle die Erweiterung. Um ihre Taste in der Symbolleiste zu behalten, pinne sie in diesem Menü an.\n\nKlicke eine Erweiterung mit der rechten Maustaste an, um ihre Optionen oder Details zu öffnen oder sie zu entfernen.\n\nWenn eine Seite falsch aussieht, nachdem du einen Werbeblocker hinzugefügt hast, öffne den Blocker auf dieser Seite und schalte ihn für die Website aus.\n\n## Erweiterung aktualisieren\n\nEin Punkt am Puzzleteil kann bedeuten, dass eine neue Version bereitsteht. Klicke die Erweiterung mit der rechten Maustaste an und wähle **Aktualisieren**.\n\n## Eine Erweiterung hinzufügen, die nicht in der Liste ist\n\n1. Lade in „Web“ die .zip-Datei der Erweiterung von ihrem Entwickler oder ihre .xpi-Datei von den Firefox Add-ons.\n2. Klicke auf das Puzzleteil und dann auf **Erweiterungen laden …**.\n3. Wähle **Aus Datei installieren…** und wähle die Datei in „Downloads“ aus.\n\nExpanseOS sagt dir vor dem Hinzufügen, welche Funktionen nicht gehen werden. Am besten funktionieren Erweiterungen, die es auch in einer Safari-Version gibt. Solche, die eine eigene App, Dateidownloads oder ein Seitenpanel brauchen, funktionieren auf dem iPhone nicht. Füge nur Erweiterungen von Entwicklern hinzu, denen du vertraust.\n\n::: more\nUm eine Erweiterung für deine Anmeldedaten zu verwenden, siehe [Passwörter verwenden](expanseos://guide/passwords).\n:::\n"
+  },
+  {
+   "id": "cloud-gaming",
+   "section": "web",
+   "symbol": "gamecontroller",
+   "title": "Cloud-Gaming",
+   "summary": "Spiele von GeForce NOW, Xbox Cloud Gaming oder Amazon Luna streamen.",
+   "tags": [
+    "Spiele",
+    "Gaming",
+    "zocken",
+    "GeForce NOW",
+    "Xbox",
+    "Game Pass",
+    "Amazon Luna",
+    "Boosteroid",
+    "Controller",
+    "Streaming",
+    "Vollbild"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "Cloud-Spiele laufen auf einem weit entfernten Computer und werden auf dein Display gestreamt. Du brauchst einen Account beim Spieledienst und eine gute Internetverbindung.\n\n1. Öffne den [Launcher](expanseos://launcher) und klicke auf **Web-Apps hinzufügen …**.\n2. Füge unter **Spielen** **GeForce NOW**, **Xbox Cloud Gaming**, **Amazon Luna** oder **Boosteroid** hinzu.\n3. Öffne den Dienst und melde dich an.\n4. Starte ein Spiel.\n\nMit **Esc** verlässt du das Vollbild.\n\n## Mit einem Controller spielen\n\nVerbinde einen Controller mit deinem iPhone, und das Spiel verwendet ihn. Siehe [Game-Controller verwenden](expanseos://guide/game-controllers).\n\nKein Controller? Verwende dein iPhone:\n\n1. Klicke auf das Fenster des Spiels, damit es vorn liegt.\n2. Tippe auf dem iPhone-Bildschirm unter dem Trackpad auf **Controller**. Wenn du die Taste nicht siehst, tippe auf **•••** und wähle **Als Controller verwenden**.\n3. Drehe dein iPhone quer und tippe auf **Spielen starten**.\n\nWähle unter **Layouts** ein Layout, das zu deinem Spiel passt, zum Beispiel für Rennspiele oder Shooter. Um zum Trackpad zurückzukehren, halte die Taste oben in der Mitte gedrückt.\n\nDu kannst auch mit Tastatur und Maus spielen, wenn das Spiel sie unterstützt.\n\n## Wenn das Spiel ruckelt\n\n- Gehe näher an deinen WLAN-Router. Eine ungleichmäßige Verbindung ist eine häufige Ursache.\n- Lass dein iPhone abkühlen. iOS drosselt es eventuell, wenn es heiß ist.\n- Mit AirPlay kann die Steuerung verzögert wirken. Ein Kabel reagiert schneller.\n\n::: more\nSiehe auch [Batterie, Laden und Wärme](expanseos://guide/battery-charging-and-heat).\n:::\n"
+  },
+  {
+   "id": "remote-desktop",
+   "section": "web",
+   "symbol": "desktopcomputer",
+   "title": "Anderen Computer steuern",
+   "summary": "Mac, Windows- oder Linux-Computer mit Chrome Remote Desktop aus ExpanseOS bedienen.",
+   "tags": [
+    "Remote Desktop",
+    "Fernzugriff",
+    "Fernsteuerung",
+    "Chrome Remote Desktop",
+    "Mac",
+    "Windows",
+    "PC",
+    "Linux",
+    "steuern",
+    "Bildschirm",
+    "Arbeitsrechner"
+   ],
+   "app": "com.pocketdesktop.web",
+   "body": "Mit Chrome Remote Desktop von Google siehst du den Desktop deines Computers in einem Fenster und bedienst ihn mit Maus und Tastatur.\n\n## Computer einmal einrichten\n\n1. Öffne auf dem Computer, den du steuern willst, Chrome und gehe zu [remotedesktop.google.com/access](https://remotedesktop.google.com/access).\n2. Melde dich mit deinem Google-Konto an und folge den Schritten, um den Fernzugriff einzurichten.\n\nDer Computer muss eingeschaltet, wach und mit dem Internet verbunden bleiben.\n\n## Aus ExpanseOS verbinden\n\n1. Öffne den [Launcher](expanseos://launcher) und klicke auf **Web-Apps hinzufügen …**.\n2. Füge unter **Arbeit** **Chrome Remote Desktop** hinzu und öffne ihn.\n3. Melde dich mit demselben Google-Konto an.\n4. Klicke in der Liste auf deinen Computer.\n\nWenn die Seite von Google meldet, dass sie die neuesten Webfunktionen braucht, klicke auf **Continue Anyway**.\n\n## Gut zu wissen\n\n- Im Vollbild funktionieren Mausrad, Maus und iPhone-Tastatur auf dem anderen Computer.\n- Dein iPhone behält einige Kurzbefehle für sich, etwa **⌘Q**, **⌘H**, **⌘Tab** und **⌘Leertaste**. Sie erreichen den anderen Computer nicht.\n- Wenn sich das auf einem Arbeitsrechner nicht einrichten lässt, frage die Personen, die ihn verwalten.\n\n::: more\nUm stattdessen Befehle auf einem Computer einzugeben, siehe [Per Terminal verbinden](expanseos://guide/terminal).\n:::\n"
+  },
+  {
+   "id": "using-your-iphone-while-connected",
+   "section": "iphone",
+   "symbol": "iphone",
+   "title": "iPhone bei verbundenem Display",
+   "summary": "Was der iPhone-Bildschirm währenddessen tut und was beim Öffnen anderer Apps passiert.",
+   "tags": [
+    "iPhone",
+    "Trackpad",
+    "Tastatur",
+    "Kurzeinstellungen",
+    "andere Apps",
+    "Anrufe",
+    "auf dem iPhone fortfahren",
+    "Nicht stören",
+    "Fokus"
+   ],
+   "body": "Während dein Schreibtisch auf dem Monitor läuft, ist der iPhone-Bildschirm sein Trackpad und seine Tastatur. Lass ExpanseOS die ganze Zeit auf dem iPhone geöffnet.\n\n::: beside\n![Das iPhone-Trackpad mit den Tasten „Klicken“ und „Rechtsklick“ unter dem Pad](welcome-trackpad.png)\n\n- **Tastatur** öffnet die iPhone-Tastatur zum Schreiben auf dem Schreibtisch.\n- **Launcher** öffnet den Launcher auf dem Monitor.\n- Das **Zahnrad** öffnet die Kurzeinstellungen, etwa Dunkel oder Hell, Akzentfarbe, Oberflächengröße und Displayanpassung.\n- Wenn ein Video auf dem Monitor im Vollbild läuft, zeigt das iPhone die Wiedergabesteuerung.\n\nDer iPhone-Bildschirm wird nach einer Minute dunkler, wenn du ihn nicht berührst. Das spart Strom, und dein Schreibtisch bleibt an. Berühre den iPhone-Bildschirm, um ihn wieder aufzuhellen. Die Verzögerung änderst du in den [Einstellungen für Energie sparen](expanseos://settings/energy).\n:::\n\n## Andere iPhone-App öffnen\n\niOS überlässt ExpanseOS den Monitor nur, solange ExpanseOS im Vordergrund ist. Wenn du eine andere iPhone-App öffnest, zeigt der Monitor stattdessen den Bildschirm des iPhones.\n\nÖffne ExpanseOS erneut, und dein Schreibtisch ist wieder da.\n\n## Wenn das iPhone eine Antwort braucht\n\nManche Abfragen, etwa Face ID oder die Erlaubnis für die Kamera, beantwortest du immer auf dem iPhone. Der Monitor zeigt dann an, dass du auf deinem iPhone fortfahren sollst.\n\n## Unterbrechungen vermeiden\n\n1. Öffne auf deinem iPhone das Kontrollzentrum.\n2. Tippe auf **Fokus** und dann auf **Nicht stören**.\n\nWenn du „Fokus“ nicht siehst, füge es unter Einstellungen › Kontrollzentrum hinzu.\n\n::: more\nSiehe auch: [iPhone als Trackpad und Tastatur](expanseos://guide/iphone-trackpad-and-keyboard), [Trennen und auf dem iPhone fortfahren](expanseos://guide/unplug-and-continue)\n:::\n"
+  },
+  {
+   "id": "iphone-notifications",
+   "section": "iphone",
+   "symbol": "bell.badge",
+   "title": "iPhone-Mitteilungen auf dem Monitor",
+   "summary": "Mit Apples App „Kurzbefehle“ Nachrichten, Codes und Mitteilungen auf dem Schreibtisch zeigen.",
+   "tags": [
+    "Mitteilungen",
+    "Benachrichtigungen",
+    "Nachrichten",
+    "SMS",
+    "iMessage",
+    "Bestätigungscode",
+    "Zwei-Faktor",
+    "2FA",
+    "Kurzbefehle",
+    "Shortcuts",
+    "Automation",
+    "WhatsApp",
+    "Auf Monitor anzeigen"
+   ],
+   "body": "ExpanseOS kann die Mitteilungen deines iPhones zeigen, etwa neue Nachrichten und Anmeldecodes. Dafür richtest du einmal eine Automation in Apples App „Kurzbefehle“ ein. Du brauchst iOS 27 oder neuer.\n\n## Nachrichten einrichten\n\n1. Öffne auf dem Monitor die [Einstellungen für Mitteilungen](expanseos://settings/notifications). Klicke unter **iPhone-Apps** auf **Anleitung**. **Video ansehen** zeigt die Schritte.\n2. Klicke auf **Kurzbefehl laden**. Tippe auf deinem iPhone auf **Kurzbefehl hinzufügen**.\n3. Gehe in „Kurzbefehle“ zurück zur **Mediathek** und tippe auf **Automation**.\n4. Aktiviere den Schalter für die neue Automation.\n\nWenn „Kurzbefehle“ fragt, ob der Kurzbefehl auf „Nachrichten“ zugreifen darf, tippe auf **Immer erlauben**.\n\n## Eine andere App einrichten\n\nLege für jede App eine eigene Automation an.\n\n1. Öffne in „Kurzbefehle“ auf deinem iPhone **Automation** und tippe auf die Taste zum Hinzufügen.\n2. Wähle **Mitteilung** und dann eine App.\n3. Aktiviere **Sofort ausführen** und tippe dann auf **Weiter**.\n4. Wähle **Neue leere Automation**.\n5. Füge die Aktion **Auf Monitor anzeigen** hinzu.\n6. Setze **App**, **Titel**, **Text**, **Absender** und **Empfänger** auf die passenden Werte der Mitteilung.\n7. Tippe auf **Fertig**.\n\nDie App erscheint nach ihrer ersten Mitteilung unter **iPhone-Apps**. Klicke dort darauf, um das Aussehen ihrer Mitteilungen zu ändern oder sie auszuschalten.\n\n## Mitteilung lesen und öffnen\n\nKlicke auf eine Mitteilung, um sie aufzuklappen und den ganzen Text zu lesen. **Kopieren** kopiert den Text. „**In** [Name der App] **öffnen**“ öffnet die App.\n\n- Wenn du denselben Dienst als Web-App in ExpanseOS installiert hast, wird diese auf dem Monitor geöffnet. Sonst öffnet sich die App auf deinem iPhone, und der Monitor zeigt den iPhone-Bildschirm, bis du zu ExpanseOS zurückkehrst.\n- Mit dem fertigen Kurzbefehl für „Nachrichten“ öffnet sich eine SMS in ihrer eigenen Unterhaltung. Wenn ExpanseOS den Absender nachschlagen muss, fragt dein iPhone einmal nach Zugriff auf deine Kontakte.\n- Solange derselbe Dienst in ExpanseOS geöffnet ist und Mitteilungen senden darf, siehst du nur seine eigene Mitteilung, keine zweite Kopie vom iPhone.\n\nBei anderen Apps als „Nachrichten“ gibt iOS nur die ersten 256 Zeichen weiter. Öffne die App, um den Rest zu lesen.\n\n## Anmeldecode verwenden\n\nEine Mitteilung mit Code hat eine Taste **Ausfüllen**, wenn auf einer Webseite ein Codefeld ausgewählt ist. Sonst hat sie **Code kopieren**. Die Mitteilung wird nach 3 Minuten entfernt.\n\n## Wenn auf dem Monitor nichts erscheint\n\n- Prüfe, ob die Automation in „Kurzbefehle“ aktiviert und auf **Sofort ausführen** gestellt ist.\n- Prüfe, ob die Felder von **Auf Monitor anzeigen** ausgefüllt sind.\n- Prüfe in den [Einstellungen für Mitteilungen](expanseos://settings/notifications), ob **Ruhe** ausgeschaltet ist und die App nicht deaktiviert wurde.\n- Lass deinen Schreibtisch auf dem Monitor. Mitteilungen, die ankommen, während er nicht dort ist, werden nicht nachträglich angezeigt.\n\nExpanseOS sichert keine iPhone-Mitteilungen. Sie sind weg, wenn die App geschlossen wird.\n"
+  },
+  {
+   "id": "battery-charging-and-heat",
+   "section": "iphone",
+   "symbol": "battery.75percent",
+   "title": "Batterie, Laden und Wärme",
+   "summary": "Beim Arbeiten laden, das iPhone kühl halten und sehen, was am meisten Strom braucht.",
+   "tags": [
+    "Batterie",
+    "Akku",
+    "laden",
+    "Ladegerät",
+    "heiß",
+    "warm",
+    "Wärme",
+    "Überhitzung",
+    "Strom",
+    "Energie",
+    "USB-C-Hub",
+    "20 W",
+    "Stromsparmodus"
+   ],
+   "body": "**Lade dein iPhone beim Arbeiten.** Ein ganzes Display zu betreiben verbraucht mehr Strom als die normale iPhone-Nutzung, deshalb leert sich die Batterie schneller, und das iPhone kann warm werden.\n\n::: cards 2 cable.connector bolt\n- **iPhone mit USB-C:** Verwende einen USB-C-Hub mit HDMI und Ladeanschluss, oft mit „PD“ oder „Power Pass-through“ beschriftet.\n- **iPhone mit Lightning-Anschluss:** Der Lightning Digital AV Adapter von Apple hat einen eigenen Ladeanschluss.\n:::\n\nWenn ExpanseOS **Ladegerät kommt nicht hinterher** anzeigt, verwende ein Ladegerät mit 20 W oder mehr.\n\n## iPhone kühl halten\n\n- Sorge für Luft. Eine dicke Hülle, eine weiche Unterlage oder direkte Sonne machen es heißer. Ein Ständer hilft.\n- Videoanrufe mit eingeschalteter Kamera erzeugen die meiste Wärme. Schalte bei einem langen Anruf die Kamera aus oder probiere, das Ladegerät abzuziehen.\n- Wenn dein iPhone heiß wird, drosselt iOS es eventuell oder pausiert das Laden. Das ist normal und vergeht, wenn es abkühlt.\n- Wenn du **iPhone überhitzt** siehst, trenne das Display und lass das iPhone abkühlen.\n\n## Weniger Strom verbrauchen\n\n- Öffne den [Task-Manager](expanseos://app/com.pocketdesktop.taskmanager), um zu sehen, was Energie verbraucht, und schließe, was du nicht brauchst.\n- Lege in den [Einstellungen für Energie sparen](expanseos://settings/energy) fest, wann der iPhone-Bildschirm dunkler wird und wann das Display in den Ruhezustand geht. Du kannst für Batterie und Netzbetrieb verschiedene Zeiten einstellen.\n- Wenn ExpanseOS meldet, dass eine App viel Energie verbraucht, klicke auf **Neu laden**.\n\niOS kann ein HDMI- oder AirPlay-Display nicht in den Standby versetzen. Wenn das Display in den Ruhezustand geht, wird das Bild schwarz, aber der Monitor bleibt an. Schalte den Monitor selbst aus, wenn du ihn länger nicht brauchst.\n"
+  },
+  {
+   "id": "lock-and-passcode",
+   "section": "iphone",
+   "symbol": "lock",
+   "title": "Sperren und Code festlegen",
+   "summary": "Den Monitor beim Weggehen sperren und mit Code oder iPhone entsperren.",
+   "tags": [
+    "sperren",
+    "Sperre",
+    "Code",
+    "Passcode",
+    "Kennwort",
+    "Passwort",
+    "Sicherheit",
+    "Face ID",
+    "Datenschutz",
+    "automatische Sperre",
+    "Code vergessen"
+   ],
+   "body": "Drücke **⌥⌘L** (Alt+Win+L) oder wähle **Jetzt sperren** im ExpanseOS-Menü oben links in der Menüleiste.\n\nZum Entsperren gib deinen Schreibtisch-Code auf dem Monitor ein. Wenn du keinen festgelegt hast, wähle **Mit iPhone entsperren** und bestätige mit Face ID oder deinem iPhone-Code.\n\n## Code festlegen\n\nDer Schreibtisch-Code hat sechs Ziffern. Er ist unabhängig von deinem iPhone-Code, aber dein iPhone muss zuerst einen Code haben.\n\n1. Öffne die [Einstellungen für Code & Sicherheit](expanseos://settings/security).\n2. Klicke auf **Code festlegen …** und bestätige auf deinem iPhone.\n3. Gib sechs Ziffern ein und dann noch einmal.\n\nDerselbe Code wird auf dem Monitor verwendet, um deine gesicherten Passwörter anzuzeigen und auszufüllen.\n\n## Automatisch sperren\n\nDie automatische Sperre ist aus, bis du sie wählst, entweder bei der Einrichtung oder in den [Einstellungen für Code & Sicherheit](expanseos://settings/security):\n\n- **Bei Inaktivität sperren** sperrt nach 1, 5 oder 15 Minuten oder 1 Stunde. Während eines Videos im Vollbild, einer Präsentation oder einer Aufnahme wird nicht gesperrt.\n- **Sperren, wenn der Bildschirmschoner startet oder Displays in den Ruhezustand wechseln.**\n- **Sperren, wenn ein Display verbunden wird.**\n\nWenn du das Display trennst, während der Schreibtisch gesperrt ist, ist er beim nächsten Verbinden noch gesperrt.\n\nDu kannst auch wählen, was der gesperrte Schreibtisch zeigt. Wecker, Timer und Batteriewarnungen erscheinen immer.\n\n## Wenn du deinen Code vergisst\n\nWähle auf dem gesperrten Schreibtisch **Code zurücksetzen …**. Bestätige auf deinem iPhone, dass du es bist, und lege dann einen neuen Code fest.\n"
+  },
+  {
+   "id": "unplug-and-continue",
+   "section": "iphone",
+   "symbol": "powerplug",
+   "title": "Trennen und auf dem iPhone fortfahren",
+   "summary": "Beim Trennen bleibt dein Schreibtisch erhalten, und Zuletzt Benutztes öffnet sich am iPhone.",
+   "tags": [
+    "ausstecken",
+    "abstecken",
+    "trennen",
+    "neu verbinden",
+    "weitermachen",
+    "fortfahren",
+    "gesichert",
+    "Fenster",
+    "Handoff",
+    "verlorene Arbeit"
+   ],
+   "body": "Du kannst das Display jederzeit trennen. ExpanseOS sichert deinen Schreibtisch, und deine Fenster sind wieder da, wenn du erneut verbindest.\n\nWenn du trennst:\n\n- Audio läuft weiter. Videos pausieren.\n- Präsentationen, Bildschirmaufnahmen und Bildschirmfreigaben enden.\n\n## Auf dem iPhone weitermachen\n\n::: beside\nWenn kein Display verbunden ist, zeigt ExpanseOS auf deinem iPhone **Fahre auf deinem iPhone fort**: deine letzten Dokumente, Browser-Tabs und was gerade abgespielt wird.\n\n![Der Home-Bildschirm des iPhones mit zuletzt verwendeten Dokumenten und Tabs unter „Fahre auf deinem iPhone fort“](welcome-continue.png)\n\n- Tippe auf ein Dokument, um es auf deinem iPhone zu öffnen.\n- Tippe auf einen Browser-Tab, um die Seite in ihrer eigenen App oder in Safari zu öffnen.\n- Streiche einen Eintrag weg, um ihn zu entfernen. Er wird dann auch auf deinem Schreibtisch nicht mehr erneut geöffnet.\n\nWenn ein Dokument auf dem Schreibtisch ungesicherte Änderungen hat, öffnet das iPhone die zuletzt gesicherte Version. Sichere deine Arbeit vor dem Trennen, wenn du mit der neuesten Version weitermachen willst.\n:::\n\n## Erneut verbinden\n\nÖffne ExpanseOS und schließe das Display an. Dein Schreibtisch kommt zurück. Wenn du mehrere gesicherte Schreibtische hast, kannst du wählen, welcher geöffnet wird.\n\nWenn das iPhone **Dein Schreibtisch ist weggeräumt** anzeigt, während das Display verbunden ist, tippe auf **Neu verbinden**.\n\n::: more\nSiehe auch: [Mehrere Schreibtische](expanseos://guide/saved-desktops), [Backup und Wiederherstellen](expanseos://guide/backup-and-restore)\n:::\n"
+  },
+  {
+   "id": "backup-and-restore",
+   "section": "iphone",
+   "symbol": "arrow.counterclockwise.icloud",
+   "title": "Backup und Wiederherstellen",
+   "summary": "Was automatische Backups enthalten und wie du sie wiederherstellst.",
+   "tags": [
+    "Backup",
+    "Sicherung",
+    "Datensicherung",
+    "wiederherstellen",
+    "iCloud",
+    "neues iPhone",
+    "neu installieren",
+    "Einstellungen verloren",
+    "Notizen",
+    "übertragen",
+    "umziehen"
+   ],
+   "body": "ExpanseOS sichert deine Einstellungen, Schreibtische und Notizen nach jeder Sitzung in iCloud, wenn sich etwas geändert hat. Die letzten 5 Backups bleiben erhalten. Du musst auf deinem iPhone bei iCloud angemeldet sein.\n\nZwei Dinge sind nicht im Backup:\n\n::: cards 2 key folder\n- **Passwörter und Anmeldungen.** Nach einer Wiederherstellung meldest du dich bei Websites erneut an.\n- **Deine anderen Dateien.** Liegt dein ExpanseOS-Ordner in iCloud Drive, sind sie schon dort. Liegt er auf diesem iPhone, werden sie gelöscht, wenn du die App löschst. Um den Ordner zu verschieben, öffne die [Speicher-Einstellungen](expanseos://settings/storage) und wähle **Nach iCloud verschieben …**.\n:::\n\n## Jetzt sichern\n\n1. Öffne die [Backup-Einstellungen](expanseos://settings/backup).\n2. Klicke auf **Jetzt sichern**.\n\nUm Backups in einem Ordner statt in iCloud zu sichern, klicke an derselben Stelle auf **Ändern …**.\n\n## Backup wiederherstellen\n\n1. Öffne die [Backup-Einstellungen](expanseos://settings/backup).\n2. Suche unter **Wiederherstellen** das gewünschte Backup und klicke auf **Wiederherstellen …**.\n3. Prüfe, was es enthält, und klicke dann auf **Wiederherstellen**.\n4. Schließe ExpanseOS und öffne die App erneut, um den Vorgang abzuschließen.\n\nExpanseOS sichert zuerst ein Backup von dem, was jetzt auf dem iPhone ist, damit du zurückkehren kannst.\n\n## Auf ein neues iPhone umziehen\n\nMelde dich beim selben iCloud-Account an, installiere ExpanseOS und öffne die App. Die Einrichtung bietet dein neuestes iCloud-Backup an. Wähle **Wiederherstellen**.\n\nWenn die Einrichtung es nicht anbietet, zum Beispiel nach einer Neuinstallation der App, schließe die Einrichtung ab und stelle über die [Backup-Einstellungen](expanseos://settings/backup) wieder her. Deine Backups sind noch dort.\n"
+  },
+  {
+   "id": "windows-wont-move",
+   "section": "troubleshooting",
+   "symbol": "macwindow",
+   "title": "Fenster lassen sich nicht bewegen",
+   "summary": "Berührungsgesten für die Maus ausschalten oder beim Ziehen „Klicken“ halten.",
+   "tags": [
+    "ziehen",
+    "Fenster bewegen",
+    "verschieben",
+    "Größe ändern",
+    "hängt",
+    "Maus",
+    "AssistiveTouch",
+    "Berührungsgesten",
+    "Trackpad",
+    "Titelleiste"
+   ],
+   "body": "::: columns computermouse iphone\n## Mit einer Maus\n\nSchalte auf deinem iPhone „Berührungsgesten ausführen“ aus:\n\n1. Öffne Einstellungen › Bedienungshilfen › Tippen › AssistiveTouch.\n2. Deaktiviere **Berührungsgesten ausführen**.\n3. Gehe zurück zu ExpanseOS und ziehe das Fenster an seiner Titelleiste.\n\nLass AssistiveTouch selbst aktiviert. Dein iPhone braucht es, um eine Maus zu verwenden.\n\n## Mit dem iPhone-Trackpad\n\nMit einem Finger zu streichen bewegt nur den Zeiger. So ziehst du:\n\n1. Bewege den Zeiger auf die Titelleiste des Fensters.\n2. Halte mit einem Finger **Klicken** unter dem Pad gedrückt.\n3. Streiche mit einem anderen Finger über das Pad.\n4. Lass beide los.\n\nUm die Größe eines Fensters zu ändern, mache dasselbe mit dem Zeiger am Rand des Fensters.\n:::\n\n## Wenn es sich immer noch nicht bewegt\n\n- Ziehe an einer freien Stelle der Titelleiste, nicht an einer Taste oder einem Browser-Tab.\n- Wenn das Fenster im Vollbild ist, verlasse zuerst das Vollbild mit **⌃⌘F** (Strg+Win+F).\n- Wenn ein Dialog über dem Fenster geöffnet ist, schließe den Dialog.\n\n::: more\nSiehe auch: [Fenster bewegen und anordnen](expanseos://guide/move-and-arrange-windows), [Maus verbinden](expanseos://guide/connect-a-mouse)\n:::\n"
+  },
+  {
+   "id": "pointer-slow-or-laggy",
+   "section": "troubleshooting",
+   "symbol": "cursorarrow.motionlines",
+   "title": "Zeiger langsam, schnell oder verzögert",
+   "summary": "Zeigergeschwindigkeit einstellen und Verzögerungen mit Kabel und Spielmodus beseitigen.",
+   "tags": [
+    "Zeiger",
+    "Mauszeiger",
+    "Cursor",
+    "Lag",
+    "laggt",
+    "Verzögerung",
+    "langsam",
+    "schnell",
+    "Geschwindigkeit",
+    "Zeigerbewegung",
+    "Beschleunigung",
+    "AirPlay",
+    "Spielmodus",
+    "Game-Modus",
+    "Latenz"
+   ],
+   "body": "Wenn sich der Zeiger flüssig, aber zu langsam oder zu schnell bewegt, ändere seine Geschwindigkeit. Wenn er deiner Hand hinterherhinkt, liegt die Verzögerung meist an AirPlay oder am Fernseher.\n\n## Der Zeiger hinkt hinterher\n\n1. **Verwende ein Kabel.** AirPlay verursacht eine Verzögerung. Ein USB-C- oder HDMI-Kabel reagiert am schnellsten.\n2. **Aktiviere am Fernseher den Spiel- oder PC-Modus.** Viele Fernseher bearbeiten das Bild erst, was eine Verzögerung verursacht. Sieh in den Bildeinstellungen des Fernsehers nach.\n3. **Schließe, was du nicht brauchst.** Öffne den [Task-Manager](expanseos://app/com.pocketdesktop.taskmanager), um zu sehen, was beschäftigt ist. Wenn dein iPhone heiß ist, lass es abkühlen.\n\n## Die Maus ist zu schnell oder zu langsam\n\nDein iPhone beschleunigt die Maus, bevor ExpanseOS sie bekommt, stelle also zuerst das iPhone ein.\n\n1. Öffne auf deinem iPhone Einstellungen › Bedienungshilfen › Tippen › AssistiveTouch.\n2. Stelle **Zeigerbewegung** ganz auf langsam. Ist der Zeiger dann zu langsam, erhöhe den Wert etwas.\n3. Öffne auf dem Schreibtisch die [Einstellungen für Eingabe & Tastatur](expanseos://settings/input) und stelle unter **Maus** die **Geschwindigkeit** ein.\n\n## Das iPhone-Trackpad ist zu schnell oder zu langsam\n\nÖffne die [Einstellungen für Eingabe & Tastatur](expanseos://settings/input) und ändere unter **Trackpad** **Geschwindigkeit** und **Beschleunigung**. Mit mehr Beschleunigung bewegt ein schnelles Streichen den Zeiger weiter.\n\nDu erreichst diese Regler auch, wenn du in der Menüleiste auf das Maus- oder Tastatursymbol klickst.\n\n::: more\nSiehe auch: [AirPlay verwenden](expanseos://guide/use-airplay), [Maus funktioniert nicht](expanseos://guide/mouse-not-working)\n:::\n"
+  },
+  {
+   "id": "mouse-not-working",
+   "section": "troubleshooting",
+   "symbol": "computermouse",
+   "title": "Maus funktioniert nicht",
+   "summary": "AssistiveTouch aktivieren und die Maus dort koppeln, nicht in den Bluetooth-Einstellungen.",
+   "tags": [
+    "Maus",
+    "Bluetooth",
+    "USB",
+    "koppeln",
+    "Kopplung",
+    "Pairing",
+    "AssistiveTouch",
+    "scrollen",
+    "Mausrad",
+    "Rechtsklick",
+    "Magic Mouse",
+    "nicht erkannt"
+   ],
+   "body": "## Der Zeiger bewegt sich nicht\n\nFür jede Maus muss auf deinem iPhone AssistiveTouch aktiviert sein.\n\n1. Öffne auf deinem iPhone Einstellungen › Bedienungshilfen › Tippen › AssistiveTouch.\n2. Aktiviere **AssistiveTouch**.\n3. Stecke eine USB-Maus in deinen Hub. Sie muss nicht gekoppelt werden.\n4. Versetze eine Bluetooth-Maus in den Kopplungsmodus. Tippe an derselben Stelle auf dem iPhone auf **Geräte** und dann auf **Bluetooth-Geräte** und wähle die Maus.\n\nEine Maus erscheint nicht unter Einstellungen › Bluetooth. Apple koppelt Mäuse nur in AssistiveTouch.\n\nWenn die Maus vorher funktioniert hat, schalte sie aus und wieder ein oder zieh sie ab und steck sie wieder ein.\n\n## Die Maus klickt oder öffnet Dinge von selbst\n\nDeaktiviere in den AssistiveTouch-Einstellungen **Verweilsteuerung** und **Berührungsgesten ausführen**. Die Verweilsteuerung klickt, wenn der Zeiger ruht. Ist „Berührungsgesten ausführen“ aktiviert, können sich beim Ziehen auf deinem iPhone das Kontrollzentrum oder Siri öffnen.\n\n## Rechtsklick wirkt wie ein normaler Klick\n\nDas passiert an einer Stelle: dort, wo die runde AssistiveTouch-Taste auf dem iPhone-Bildschirm sitzt, auch wenn die Taste ausgeblendet ist. iOS leitet dort die rechte Maustaste nicht durch. Aktiviere **Menü immer einblenden**, wenn du die Taste sehen musst, und ziehe sie dann in die untere rechte Ecke des iPhone-Bildschirms.\n\n## Das Mausrad scrollt nicht oder zu weit\n\n- Ändere in den [Einstellungen für Eingabe & Tastatur](expanseos://settings/input) unter **Maus** die **Radgeschwindigkeit**.\n- Eine Magic Mouse der ersten Generation bewegt und klickt, scrollt aber auf dem iPhone nicht. Neuere Magic-Mouse-Modelle verbinden sich nicht mit dem iPhone. Verwende eine Maus mit Rad.\n- Wenn eine andere Maus dieses Problem hat, scrolle ein paarmal und [sende dann gleich Feedback](expanseos://guide/contact-support).\n\n## Es ist normal, dass\n\n- auch auf dem iPhone-Bildschirm ein kleiner Cursor erscheint\n- der Home-Balken auf dem iPhone ausgeblendet ist, während eine Maus verbunden ist.\n\n::: more\nSiehe auch: [Maus verbinden](expanseos://guide/connect-a-mouse), [Fenster lassen sich nicht bewegen](expanseos://guide/windows-wont-move)\n:::\n"
+  },
+  {
+   "id": "keys-missing-or-wrong",
+   "section": "troubleshooting",
+   "symbol": "keyboard.badge.ellipsis",
+   "title": "Tasten fehlen oder tippen Falsches",
+   "summary": "Das Layout der Hardwaretastatur auf dem iPhone prüfen, dann die Tastaturmaus.",
+   "tags": [
+    "Tastatur",
+    "Layout",
+    "Tastaturbelegung",
+    "Sprache",
+    "falsche Buchstaben",
+    "fehlende Tasten",
+    "Tastaturmaus",
+    "Mouse Keys",
+    "Sonderzeichen",
+    "at-Zeichen",
+    "QWERTZ",
+    "AZERTY",
+    "Kurzbefehle"
+   ],
+   "body": "## Tasten tippen das falsche Zeichen\n\nDein iPhone legt fest, welches Layout eine verbundene Tastatur verwendet. Stimme es auf deine Tastatur ab.\n\n1. Verbinde die Tastatur.\n2. Öffne auf deinem iPhone Einstellungen › Allgemein › Tastatur › Hardwaretastatur.\n3. Wähle die Sprache und das Layout, die auf deiner Tastatur aufgedruckt sind.\n\n## Manche Buchstaben und Zahlen erscheinen gar nicht\n\nWenn 7, 8, 9, U, I, O, J, K, L und M nichts tun, ist die Tastaturmaus aktiviert. Sie verwendet diese Tasten, um den Zeiger zu bewegen. Bei manchen Layouts sind benachbarte Tasten betroffen, etwa 6 oder H.\n\n1. Öffne auf deinem iPhone Einstellungen › Bedienungshilfen › Tippen › AssistiveTouch › Tastaturmaus.\n2. Deaktiviere **Tastaturmaus**.\n3. Deaktiviere auch **Mit Option-Taste wechseln**. Ist die Option aktiviert, schaltet fünfmaliges Drücken der Option-Taste (Alt) die Tastaturmaus wieder ein.\n\n## Ein Kurzbefehl funktioniert nicht\n\n- Auf einer Windows-Tastatur ist **⌘** die Windows-Taste, **⌥** ist Alt und **⌃** ist Strg.\n- Dein iPhone behält **⌘Q** (Win+Q) für sich und wechselt zum Home-Bildschirm. Verwende **⌥Q** (Alt+Q), um eine App zu beenden.\n\n## Die Tastatur tippt nichts\n\n- Klicke auf das Fenster oder Textfeld, in das du schreiben willst.\n- Prüfe bei einer Bluetooth-Tastatur unter Einstellungen › Bluetooth, ob sie verbunden ist.\n- Ziehe eine USB-Tastatur vom Hub ab und stecke sie wieder ein.\n\n::: more\nSiehe auch: [Tastatur verbinden](expanseos://guide/connect-a-keyboard), [Tastaturkurzbefehle](expanseos://guide/keyboard-shortcuts)\n:::\n"
+  },
+  {
+   "id": "no-picture",
+   "section": "troubleshooting",
+   "symbol": "display.trianglebadge.exclamationmark",
+   "title": "Kein Bild auf dem Monitor",
+   "summary": "Kabel und Eingang prüfen und ob ExpanseOS auf deinem iPhone geöffnet ist.",
+   "tags": [
+    "kein Signal",
+    "schwarz",
+    "leer",
+    "schwarzer Bildschirm",
+    "nicht erkannt",
+    "Kabel",
+    "Adapter",
+    "HDMI",
+    "USB-C",
+    "AirPlay",
+    "Bildschirmsynchronisierung",
+    "Dock",
+    "DisplayLink"
+   ],
+   "body": "Die häufigste Ursache ist ein USB-C-Kabel, das nur lädt. Probiere Folgendes der Reihe nach:\n\n1. **Verwende ein Kabel, das Video überträgt.** Viele USB-C-Kabel, auch manche, die Ladegeräten beiliegen, tun das nicht.\n2. **Wähle den richtigen Eingang** am Monitor oder Fernseher.\n3. **Öffne ExpanseOS auf deinem iPhone** und lass die App im Vordergrund.\n4. **Ziehe das Kabel oder den Adapter** vom iPhone ab, warte ein paar Sekunden und stecke es wieder ein.\n5. **Verbinde direkt.** Lass Docks, Verlängerungskabel und Umschalter weg, um zu sehen, welches Teil das Problem verursacht.\n\n## Prüfen, ob iPhone und Adapter Video ausgeben können\n\n- iPhone Air, iPhone 17e und iPhone 16e können kein Video über ihren USB-C-Anschluss ausgeben. [Verwende stattdessen AirPlay](expanseos://guide/use-airplay).\n- iPhones mit Lightning-Anschluss brauchen den Lightning Digital AV Adapter von Apple oder AirPlay.\n- Ein USB-C-Dock oder -Hub muss den DisplayPort Alt Mode unterstützen. DisplayLink-Docks funktionieren nicht mit dem iPhone.\n\n## Der Monitor zeigt den iPhone-Bildschirm statt des Schreibtischs\n\nDie Verbindung funktioniert, aber ExpanseOS ist nicht im Vordergrund. Öffne ExpanseOS auf deinem iPhone. Wenn dort **Dein Schreibtisch ist weggeräumt** steht, tippe auf **Neu verbinden**.\n\n## Das Bild wurde beim Arbeiten schwarz\n\nVielleicht ist das Display im Ruhezustand. Bewege den Zeiger oder drücke eine Taste. Wann es in den Ruhezustand geht, änderst du in den [Einstellungen für Energie sparen](expanseos://settings/energy).\n\n## Wenn du immer noch nichts siehst\n\nÖffne auf deinem iPhone ExpanseOS und tippe auf **Hilfe**. Wähle, wie du dich verbindest, um die Schritte zu sehen, oder tippe auf **Support kontaktieren**, um uns zu schreiben. Das geht auch ohne Display.\n\n::: more\nSiehe auch: [Was du brauchst](expanseos://guide/what-you-need), [Adapter, Hub oder Dock wählen](expanseos://guide/adapters-hubs-and-docks)\n:::\n"
+  },
+  {
+   "id": "picture-dim-flickers-or-wrong-size",
+   "section": "troubleshooting",
+   "symbol": "sun.min",
+   "title": "Bild dunkel, flackert oder falsch groß",
+   "summary": "Kurze Aussetzer, blasse Farben, abgeschnittene Ränder und ein gestrecktes Bild beheben.",
+   "tags": [
+    "Flackern",
+    "flimmern",
+    "Aussetzer",
+    "dunkel",
+    "blass",
+    "flau",
+    "HDR",
+    "unscharf",
+    "verzerrt",
+    "gestreckt",
+    "Ultrawide",
+    "Overscan",
+    "abgeschnitten",
+    "Auflösung",
+    "1080p",
+    "4K"
+   ],
+   "body": "## Das Bild wird kurz schwarz\n\nDas liegt meist am Adapter oder Kabel.\n\n1. Wenn der Adapter oder Hub einen Ladeanschluss hat, schließe ein Ladegerät an. Manche brauchen den zusätzlichen Strom.\n2. Probiere ein anderes HDMI-Kabel. Verwende für 4K ein zertifiziertes Premium-High-Speed- oder Ultra-High-Speed-Kabel.\n3. Öffne die [Einstellungen für Display & Darstellung](expanseos://settings/display) und wähle eine 1080p-Größe (1920 × 1080), falls **Auflösung** eine Auswahl bietet. Wenn die Aussetzer aufhören, kommt das Kabel oder der Adapter mit der höheren Auflösung nicht mit.\n\nWenn die neue Auflösung nicht richtig aussieht, warte. ExpanseOS kehrt von selbst zur vorherigen zurück, wenn du sie nicht behältst.\n\n## Das Bild ist dunkel oder die Farben wirken blass\n\nDas ist meist eine Einstellung am Monitor oder Fernseher.\n\n- Ändere den Bildmodus. Eco- und Filmmodus sind oft dunkel.\n- Erhöhe die Helligkeit und schalte die automatische Helligkeit aus.\n- Wenn es für den Eingang eine HDR-Einstellung gibt, schalte sie aus und vergleiche.\n\nDass der iPhone-Bildschirm abgedunkelt ist, ist normal und wirkt sich nicht auf den Monitor aus.\n\n## Die Ränder sind abgeschnitten\n\nViele Fernseher vergrößern das Bild. Suche in den Bildeinstellungen des Fernsehers nach „Just Scan“, „Screen Fit“ oder einer ähnlichen Option. Wenn das nicht hilft, erhöhe in den [Einstellungen für Display & Darstellung](expanseos://settings/display) unter **Erweiterte Einstellungen** den Wert für **Sicherer Rand**.\n\n## Das Bild ist auf einem Ultrawide-Monitor gestreckt\n\nDas iPhone kann nur ein 16:9-Bild senden, deshalb streckt ein breiterer Monitor es. Öffne in den [Einstellungen für Display & Darstellung](expanseos://settings/display) die **Erweiterten Einstellungen** und wähle unter **Monitorform** die Form deines Monitors. Der Text wirkt etwas weicher. Für ein schärferes Bild mit schwarzen Balken an den Seiten stelle stattdessen am Monitor selbst das Seitenverhältnis auf 16:9.\n\n## Text und Tasten sind zu klein oder zu groß\n\nÄndere in denselben Einstellungen die **Oberflächengröße**. Um alles zu skalieren, auch Webseiten, verwende unter **Erweiterte Einstellungen** die **Displayskalierung**.\n\n::: more\nSiehe auch: [Auflösung und Größe](expanseos://guide/resolution-and-size), [Kein Bild auf dem Monitor](expanseos://guide/no-picture)\n:::\n"
+  },
+  {
+   "id": "video-and-sound",
+   "section": "troubleshooting",
+   "symbol": "speaker.wave.2",
+   "title": "Probleme mit Video und Ton",
+   "summary": "Tonausgabe wählen, Lautstärke ändern und eine stehen gebliebene Seite neu laden.",
+   "tags": [
+    "Ton",
+    "Sound",
+    "Audio",
+    "Lautstärke",
+    "stumm",
+    "Lautsprecher",
+    "Kopfhörer",
+    "HDMI",
+    "AirPods",
+    "Ausgabe",
+    "Video",
+    "Seite funktioniert nicht mehr",
+    "Speicher",
+    "kein Ton"
+   ],
+   "body": "## Der Ton kommt aus dem falschen Gerät\n\n1. Klicke in der Menüleiste auf das Tonsymbol.\n2. Klicke auf **Ausgabe wählen …**.\n3. Wähle auf deinem iPhone, wo der Ton wiedergegeben werden soll.\n\nBluetooth-Kopfhörer erscheinen dort, nachdem du sie auf deinem iPhone unter Einstellungen › Bluetooth gekoppelt hast.\n\nWenn der Monitor schwarz wird, nachdem du den Lautsprecher des iPhones gewählt hast, wähle für den Ton stattdessen das Display oder deine Kopfhörer und [sende Feedback](expanseos://guide/contact-support).\n\n## Die Lautstärke ändert sich nicht\n\nWenn das Tonmenü sagt, dass die Lautstärke am Display eingestellt wird, verwende die Tasten oder die Fernbedienung deines Monitors oder Fernsehers. Über HDMI steuert das Display die Lautstärke, und die Tasten des iPhones ändern sie nicht.\n\n## Es gibt keinen Ton\n\n- Prüfe, ob der Monitor Lautsprecher hat. Viele haben keine. Wenn deiner keine hat, verwende Kopfhörer oder schließe Lautsprecher an.\n- Prüfe, ob der Monitor oder Fernseher nicht stummgeschaltet ist.\n- Prüfe, ob das Video oder die Website selbst nicht stummgeschaltet ist.\n\n## „Diese Seite funktioniert nicht mehr“\n\nDie Seite hat zu viel Speicher verbraucht oder ist auf ein Problem gestoßen. iOS begrenzt, wie viel Speicher jede Webseite nutzen darf, und stoppt eine Seite, die darüber liegt.\n\n1. Klicke auf **Neu laden**.\n2. Wenn es wieder passiert, schließe andere Tabs und Fenster, die du nicht brauchst, und lade die Seite neu.\n3. Ist die Seite immer noch zu aufwendig, schalte Erweiterungen aus, die du nicht brauchst.\n\n## Das Video ruckelt\n\n- Wähle im Videoplayer eine niedrigere Qualität.\n- Wenn du AirPlay verwendest, probiere ein Kabel.\n- Wenn dein iPhone heiß ist, lass es abkühlen. iOS drosselt es, wenn es zu warm ist.\n\n::: more\nSiehe auch: [Im Web surfen](expanseos://guide/browse-the-web), [Batterie, Laden und Wärme](expanseos://guide/battery-charging-and-heat)\n:::\n"
+  },
+  {
+   "id": "dropbox-files-missing",
+   "section": "troubleshooting",
+   "symbol": "questionmark.folder",
+   "title": "Dropbox-Dateien fehlen",
+   "summary": "Die Dropbox-App öffnen, um ihre Dateien zu aktualisieren, oder ihren Cache leeren.",
+   "tags": [
+    "Dropbox",
+    "Cloud",
+    "Dateien",
+    "fehlen",
+    "verschwunden",
+    "laden",
+    "Download",
+    "Cache",
+    "Zwischenspeicher",
+    "synchronisieren",
+    "Sync",
+    "öffnet nicht"
+   ],
+   "body": "Beim Öffnen einer Dropbox-Datei siehst du eventuell diese Meldung, und die Datei verschwindet vielleicht aus der Liste:\n\n> „photo.png“ konnte nicht geladen werden, weil der Cloud-Dienst es nicht findet. Das Öffnen der App des Dienstes kann diesen Ordner aktualisieren.\n\n**Die Datei wird dadurch nicht aus Dropbox gelöscht.** ExpanseOS holt deine Dateien über die Dropbox-App auf deinem iPhone. Die Meldung kann erscheinen, wenn die gespeicherte Dateiliste dieser App veraltet ist.\n\n## So behebst du es\n\n1. Öffne auf deinem iPhone die Dropbox-App und prüfe, ob die Datei dort ist. Wenn nicht, sieh auf dropbox.com bei den gelöschten Dateien nach.\n2. Gehe zurück zu ExpanseOS und öffne die Datei erneut.\n\nWenn das nicht hilft, leere den Cache der Dropbox-App:\n\n1. Wenn du auf deinem iPhone Dropbox-Dateien geändert hast, lass sie zuerst vollständig hochladen.\n2. Tippe in der Dropbox-App auf **Personal** und dann auf das Zahnrad für die Einstellungen.\n3. Tippe auf **Native Files Integration** und dann auf **Clear Cache**.\n4. Öffne in ExpanseOS [Dateien](expanseos://app/com.pocketdesktop.files), wähle in der Seitenleiste **Dropbox** aus und öffne die Datei erneut.\n\nDropbox kann diese Namen in seiner App ändern.\n\n## Wenn es immer noch nicht funktioniert\n\n- Melde dich in der Dropbox-App ab und wieder an.\n- Wähle in „Dateien“ **Ablage › Ort hinzufügen …** und wähle deinen Dropbox-Ordner erneut aus.\n- Öffne dieselbe Datei auf deinem iPhone in Apples App „Dateien“. Schlägt es auch dort fehl, liegt das Problem bei Dropbox. Öffnet sie sich dort, [kontaktiere uns](expanseos://guide/contact-support) und nenne die Meldung, die du siehst.\n\n::: more\nSiehe auch: [Cloud-Speicher](expanseos://guide/cloud-storage)\n:::\n"
+  },
+  {
+   "id": "iphone-apps-on-the-monitor",
+   "section": "limits",
+   "symbol": "apps.iphone",
+   "title": "iPhone-Apps auf dem Monitor?",
+   "summary": "iOS lässt keine App eine andere zeigen, aber die meisten Dienste gibt es im Web.",
+   "tags": [
+    "iPhone-Apps",
+    "App Store",
+    "Apps ausführen",
+    "WhatsApp",
+    "Instagram",
+    "spiegeln",
+    "Einschränkungen",
+    "Web-Apps"
+   ],
+   "body": "Nicht innerhalb von ExpanseOS. iOS lässt keine App andere iPhone-Apps in ihren Fenstern zeigen. ExpanseOS hat stattdessen eigene Desktop-Apps, und die meisten Dienste, die du nutzt, haben auch eine Website.\n\n## Den Dienst als Web-App verwenden\n\nEine Web-App hat ein eigenes Fenster und ein eigenes Symbol im Dock, ähnlich wie eine Desktop-App.\n\n::: beside\n1. Klicke unten im [Launcher](expanseos://launcher) auf **Web-Apps hinzufügen …**.\n2. Wähle einen Dienst aus der Liste oder füge eine beliebige Website hinzu.\n\n![Das Fenster „Web-Apps“ mit ausgewählten Websites und einer vollständigen Liste nach Kategorie](welcome-web-apps.png)\n:::\n\n## Nutzen, was schon auf deinem iPhone ist\n\n- Kalender, Erinnerungen, Kontakte und Fotos zeigen, was auf deinem iPhone ist.\n- [Dateien](expanseos://guide/files) öffnet Dokumente aus iCloud Drive und aus Diensten wie Dropbox.\n- [Nachrichten und andere Mitteilungen](expanseos://guide/iphone-notifications) können auf deinem Schreibtisch erscheinen.\n- Klicke eine Datei mit der rechten Maustaste an und wähle **Auf dem iPhone öffnen**, um sie an dein iPhone zu übergeben.\n\n## Die iPhone-App selbst verwenden\n\nDu kannst jede iPhone-App öffnen, während das Display verbunden ist. iOS zeigt dann den Bildschirm des iPhones auf dem Monitor, in der Form des iPhones. Öffne ExpanseOS erneut, um deinen Schreibtisch zurückzubekommen.\n\n::: more\nSiehe auch: [Web-Apps](expanseos://guide/web-apps), [Einschränkungen des iPhones](expanseos://guide/known-limits)\n:::\n"
+  },
+  {
+   "id": "known-limits",
+   "section": "limits",
+   "symbol": "hand.raised",
+   "title": "Einschränkungen des iPhones",
+   "summary": "Grenzen, die von iPhone und iOS kommen, und was du stattdessen tun kannst.",
+   "tags": [
+    "Grenzen",
+    "Einschränkungen",
+    "Limits",
+    "zwei Monitore",
+    "Dual-Monitor",
+    "erweitern",
+    "16:9",
+    "Ultrawide",
+    "Google Drive",
+    "OneDrive",
+    "Apple-Notizen",
+    "Chromecast",
+    "DisplayLink"
+   ],
+   "body": "ExpanseOS arbeitet innerhalb der Regeln, die iOS für jede App festlegt. Nach diesen Grenzen wird am häufigsten gefragt.\n\n## Displays\n\n- **Immer nur ein Display.** iOS gibt Apps ein externes Display. Ein Dock mit zwei Ausgängen zeigt auf beiden dasselbe Bild.\n- **16:9-Bild.** Breitere Monitore strecken es. Du kannst [die Form korrigieren](expanseos://guide/picture-dim-flickers-or-wrong-size).\n- **1080p bei iPhones mit Lightning-Anschluss.**\n- **Kein Standby.** Eine App kann das Bild schwarz schalten, aber den Monitor nicht ausschalten.\n- **Kein Chromecast und keine DisplayLink-Docks.** Verwende ein Kabel oder AirPlay.\n\n## iPhone-Apps\n\n- iOS lässt ExpanseOS keine [anderen iPhone-Apps](expanseos://guide/iphone-apps-on-the-monitor) in seinen Fenstern zeigen.\n- Wenn eine andere iPhone-App nach vorn kommt, zeigt iOS den iPhone-Bildschirm auf dem Monitor, bis du zu ExpanseOS zurückkehrst.\n\n## Maus, Tastatur und Ton\n\n- Eine Maus braucht AssistiveTouch.\n- An der Stelle, wo die AssistiveTouch-Taste sitzt, wirkt ein Rechtsklick wie ein normaler Klick.\n- **⌘Q** (Win+Q) führt zum Home-Bildschirm des iPhones. Verwende **⌥Q** (Alt+Q).\n- Über HDMI änderst du die Lautstärke am Display.\n\n## Dateien, Notizen und Passwörter\n\n- Die Apps von Google Drive und OneDrive geben anderen Apps keinen Zugriff auf ihre Ordner. Verwende sie in [Web](expanseos://app/com.pocketdesktop.web).\n- Apps können Apple-Notizen nicht lesen. Öffne stattdessen in „Web“ [icloud.com/notes](https://www.icloud.com/notes).\n- Aus Apples Passwörter-App importierte Passwörter sind eine Kopie. Spätere Änderungen dort erscheinen nicht in ExpanseOS.\n\n## Mitteilungen\n\n- iPhone-Mitteilungen brauchen iOS 27 und eine [einmalige Einrichtung in „Kurzbefehle“](expanseos://guide/iphone-notifications).\n- Bei anderen Apps als „Nachrichten“ gibt iOS nur die ersten 256 Zeichen weiter.\n"
+  },
+  {
+   "id": "privacy",
+   "section": "support",
+   "symbol": "hand.raised.fill",
+   "title": "Datenschutz in ExpanseOS",
+   "summary": "Was auf deinem iPhone bleibt, was ins Internet geht und was du uns sendest.",
+   "tags": [
+    "Datenschutz",
+    "Privatsphäre",
+    "Daten",
+    "Tracking",
+    "Analyse",
+    "Werbung",
+    "Berechtigungen",
+    "Sicherheit",
+    "Diagnose",
+    "iCloud"
+   ],
+   "body": "ExpanseOS hat keine Analysefunktionen, kein Nutzungstracking und keine Werbung. Wir sehen weder deine Dateien noch dein Surfen, deine Notizen oder Passwörter.\n\n## Wo deine Sachen liegen\n\nDeine Dateien liegen im ExpanseOS-Ordner, in deinem iCloud Drive oder auf deinem iPhone. Du wählst das in den [Speicher-Einstellungen](expanseos://settings/storage). ExpanseOS öffnet außerdem Ordner und Dienste, die du selbst hinzufügst.\n\n## Berechtigungen\n\nExpanseOS fragt, bevor es deine Fotos, Kontakte, Kalender, Erinnerungen, Kamera, dein Mikrofon, deinen Standort oder das Diktat verwendet, und nur, wenn du etwas nutzt, das sie braucht. Jede Berechtigung kannst du auf deinem iPhone in den Einstellungen deaktivieren.\n\nUm zu sehen, was jede App in ExpanseOS verwenden darf, öffne die [Einstellungen für Datenschutz](expanseos://settings/privacy). Klicke auf **Widerrufen**, um eine Berechtigung zurückzunehmen.\n\n## Was ins Internet geht\n\nManche Dinge brauchen das Internet. ExpanseOS verbindet sich dann mit dem Dienst selbst, nicht mit uns:\n\n- Websites, die du besuchst, und die Suchmaschine, die du wählst\n- Cloud-Accounts, bei denen du dich anmeldest\n- iCloud, für deine Dateien und Backups\n- Apples Spracherkennung, wenn dein iPhone ein Diktat nicht selbst erkennen kann.\n\nJeder Dienst hat seine eigene Datenschutzrichtlinie.\n\n## Was du uns sendest\n\nWir erhalten nur dann etwas, wenn du Feedback sendest oder dem Support schreibst: deine Nachricht, deine E-Mail-Adresse, damit wir antworten können, und, wenn du sie eingeschaltet lässt, ein Bildschirmfoto und Diagnosedaten. Die Diagnosedaten beschreiben deine Ausstattung, etwa iPhone-Modell, iOS-Version, Display, Batterie und die Namen deiner Maus und Tastatur. Sie enthalten nie, was du getippt oder angeklickt hast.\n\nWenn du eine TestFlight-Version nutzt, teilt Apple je nach den Einstellungen deines iPhones eventuell auch Absturzberichte mit uns.\n\nDie vollständige Richtlinie findest du unter [expanseos.app/privacy](https://www.expanseos.app/privacy).\n"
+  },
+  {
+   "id": "contact-support",
+   "section": "support",
+   "symbol": "questionmark.bubble",
+   "title": "Feedback und Support",
+   "summary": "Schreib uns vom Schreibtisch aus oder vom iPhone, wenn kein Display funktioniert.",
+   "tags": [
+    "Support",
+    "Hilfe",
+    "Feedback",
+    "Bug",
+    "Fehler",
+    "melden",
+    "Problem",
+    "Kontakt",
+    "Idee",
+    "Diagnose",
+    "Bildschirmfoto",
+    "Screenshot"
+   ],
+   "body": "::: columns desktopcomputer iphone\n## Vom Schreibtisch aus\n\n1. Wähle im Menü **Hilfe** **Support kontaktieren …**. Während der Beta kannst du auch in der Menüleiste auf **Feedback** klicken.\n2. Beschreibe, was passiert ist oder was du dir wünschst.\n3. Gib deine E-Mail-Adresse ein, damit wir antworten können.\n4. Klicke auf **Senden**.\n\n**Bildschirmfoto einbeziehen** fügt ein Bild deines Schreibtischs und iPhone-Bildschirms hinzu, aufgenommen kurz bevor sich das Fenster geöffnet hat. Schalte es aus, wenn darauf etwas Privates zu sehen ist. **Diagnosedaten einbeziehen** fügt Angaben zu iPhone, Display, Maus und Tastatur hinzu. Lass es wenn möglich eingeschaltet, denn es hilft uns, die Ursache zu finden.\n\n## Vom iPhone aus, wenn das Display nicht funktioniert\n\n1. Öffne ExpanseOS auf deinem iPhone.\n2. Tippe auf **Hilfe** und dann auf **Support kontaktieren**.\n3. Wähle, wie du dich verbindest, und gib deine E-Mail-Adresse und eine Nachricht ein.\n4. Tippe auf **Senden**.\n:::\n\n## Hilf uns, das Problem zu finden\n\n- Sende dein Feedback gleich, nachdem es passiert ist.\n- Schreib, was du getan hast, was du erwartet hast und was stattdessen passiert ist.\n- Schreib, ob es jedes Mal passiert oder nur manchmal.\n- Nenne bei einem Displayproblem den Monitor und den Adapter oder das Dock.\n\nWir antworten per E-Mail.\n\n::: more\nSiehe auch: [Datenschutz in ExpanseOS](expanseos://guide/privacy)\n:::\n"
+  }
+ ],
+ "images": {
+  "hero-desktop.jpg": {
+   "path": "images/en/hero-desktop.jpg",
+   "sha256": "372c8c599579d01b4103cd44a614864baece65534dc38df48bea011ab3022759",
+   "bytes": 272212
+  },
+  "welcome-continue.png": {
+   "path": "images/de/welcome-continue.png",
+   "sha256": "ff6eaf51aaa00737f171945f908ef2dd9f43d66bc07b5a370caab1dfd4564969",
+   "bytes": 91676
+  },
+  "welcome-files.png": {
+   "path": "images/de/welcome-files.png",
+   "sha256": "5e3906ba571690a6dac2517acca52211537b173747a93e3bf17531668b0cc206",
+   "bytes": 80243
+  },
+  "welcome-launcher.png": {
+   "path": "images/de/welcome-launcher.png",
+   "sha256": "ba7ee2e63c8abafe3f4cc97df525edc958d77442732f790e8581483f712bdcde",
+   "bytes": 208241
+  },
+  "welcome-tiling.png": {
+   "path": "images/de/welcome-tiling.png",
+   "sha256": "3f2686014aa8a0080869e1283d675c8c0ca8763cce3a754eb178be5b31d114ad",
+   "bytes": 606710
+  },
+  "welcome-trackpad.png": {
+   "path": "images/de/welcome-trackpad.png",
+   "sha256": "8173b5fa3e68476ee696898fd004600fa8931bb8799722613a93d1b6261ca4df",
+   "bytes": 53083
+  },
+  "welcome-web-apps.png": {
+   "path": "images/de/welcome-web-apps.png",
+   "sha256": "bdb63a0ad8a365784d80ee7315c3eb743dd5ed5da617c9a8251982e585d6d7bf",
+   "bytes": 474244
+  }
+ },
+ "sections": [
+  {
+   "id": "get-started",
+   "title": "Erste Schritte",
+   "symbol": "sparkles"
+  },
+  {
+   "id": "displays",
+   "title": "Display anschließen",
+   "symbol": "display"
+  },
+  {
+   "id": "input",
+   "title": "Maus, Trackpad und Tastatur",
+   "symbol": "computermouse"
+  },
+  {
+   "id": "windows",
+   "title": "Fenster und Schreibtische",
+   "symbol": "macwindow.on.rectangle"
+  },
+  {
+   "id": "apps",
+   "title": "Apps",
+   "symbol": "square.grid.2x2"
+  },
+  {
+   "id": "web",
+   "title": "Web, Web-Apps und Passwörter",
+   "symbol": "globe"
+  },
+  {
+   "id": "iphone",
+   "title": "Dein iPhone am Display",
+   "symbol": "iphone"
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Probleme beheben",
+   "symbol": "wrench.and.screwdriver"
+  },
+  {
+   "id": "limits",
+   "title": "Was das iPhone nicht erlaubt",
+   "symbol": "hand.raised"
+  },
+  {
+   "id": "support",
+   "title": "Datenschutz, Support, Feedback",
+   "symbol": "questionmark.bubble"
+  }
+ ]
+}

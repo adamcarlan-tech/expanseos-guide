@@ -27,4 +27,6 @@ When you open Settings, iOS shows it on the monitor in place of your desktop. Op
 
 Open [Input & Keyboard](expanseos://settings/input). **Devices** shows whether a mouse and a keyboard are connected.
 
+::: more
 More about each one: [Connect a mouse](expanseos://guide/connect-a-mouse), [Connect a keyboard](expanseos://guide/connect-a-keyboard), [Use a game controller](expanseos://guide/game-controllers)
+:::

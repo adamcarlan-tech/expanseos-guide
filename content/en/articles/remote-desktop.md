@@ -29,4 +29,6 @@ If Google's page says it needs the latest web features, click **Continue Anyway*
 - Your iPhone keeps some shortcuts for itself, such as **⌘Q**, **⌘H**, **⌘Tab** and **⌘Space**. They don't reach the other computer.
 - If a work computer doesn't let you set this up, ask the people who manage it.
 
+::: more
 To type commands on a computer instead, see [Connect to a computer with Terminal](expanseos://guide/terminal).
+:::

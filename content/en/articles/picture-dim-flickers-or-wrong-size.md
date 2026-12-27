@@ -36,4 +36,6 @@ iPhone can only send a 16:9 picture, so a wider monitor stretches it. In [Displa
 
 Change **Interface Size** in the same settings. To scale everything, web pages included, use **Display Scale** under **Advanced settings**.
 
+::: more
 See also: [Resolution and size](expanseos://guide/resolution-and-size), [Nothing shows on the monitor](expanseos://guide/no-picture)
+:::

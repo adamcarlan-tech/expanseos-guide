@@ -32,4 +32,6 @@ A dot on the puzzle-piece button can mean that an update is ready. Right-click t
 
 ExpanseOS tells you which features won't work before you add it. Extensions that also come in a Safari version work best. Those that need their own app, file downloads or a side panel won't work on iPhone. Only add extensions from developers you trust.
 
+::: more
 To use an extension for your logins, see [Use your passwords](expanseos://guide/passwords).
+:::

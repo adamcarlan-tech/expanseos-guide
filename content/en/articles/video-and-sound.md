@@ -38,4 +38,6 @@ The page used too much memory or ran into a problem. iOS limits how much memory 
 - If you use AirPlay, try a cable.
 - If your iPhone is hot, let it cool down. iOS slows it down when it is too warm.
 
+::: more
 See also: [Browse the web](expanseos://guide/browse-the-web), [Battery, charging and heat](expanseos://guide/battery-charging-and-heat)
+:::

@@ -4,6 +4,7 @@ summary: Turn off Perform Touch Gestures for a mouse, or hold Click while you dr
 tags: [drag, move window, resize, stuck, mouse, AssistiveTouch, Perform Touch Gestures, trackpad, title bar]
 ---
 
+::: columns computermouse iphone
 ## With a mouse
 
 Turn off Perform Touch Gestures on your iPhone:
@@ -24,6 +25,7 @@ Sliding one finger only moves the pointer. To drag:
 4. Let go of both.
 
 To resize a window, do the same with the pointer on the window's edge.
+:::
 
 ## If it still doesn't move
 
@@ -31,4 +33,6 @@ To resize a window, do the same with the pointer on the window's edge.
 - If the window is in full screen, leave full screen first with **⌃⌘F** (Ctrl+Win+F).
 - If a dialog is open on top of the window, close the dialog.
 
+::: more
 See also: [Move and arrange windows](expanseos://guide/move-and-arrange-windows), [Connect a mouse](expanseos://guide/connect-a-mouse)
+:::

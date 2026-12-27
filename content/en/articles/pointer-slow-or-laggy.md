@@ -26,4 +26,6 @@ Open [Input & Keyboard settings](expanseos://settings/input) and change **Speed*
 
 You can also reach these sliders by clicking the mouse or keyboard icon in the menu bar.
 
+::: more
 See also: [Use AirPlay](expanseos://guide/use-airplay), [Mouse not working](expanseos://guide/mouse-not-working)
+:::

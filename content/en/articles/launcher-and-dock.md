@@ -8,6 +8,7 @@ Press **⌥Space** (Alt+Space) to open the [Launcher](expanseos://launcher). It 
 
 ## Find something with the Launcher
 
+::: beside
 1. Press **⌥Space** (Alt+Space), or click the Launcher in the Dock.
 2. Start typing the name of an app, file, folder, contact, note, event, reminder or setting.
 3. Use **↑** and **↓** to choose a result, then press Return to open it.
@@ -19,6 +20,7 @@ To see a file in its folder, press **⌘Return** (Win+Enter) instead. Press **Es
 Type a sum, such as 18*24, to see the answer. Press Return to copy it.
 
 While you share your display, personal results such as contacts and notes are hidden.
+:::
 
 Drag apps to change their order. **Add Web Apps…** at the bottom turns websites into apps. See [Use websites as apps](expanseos://guide/web-apps).
 
