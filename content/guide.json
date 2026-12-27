@@ -1,14 +1,106 @@
 {
   "sections": [
-    {"id": "get-started", "articles": []},
-    {"id": "displays", "articles": []},
-    {"id": "input", "articles": []},
-    {"id": "windows", "articles": []},
-    {"id": "apps", "articles": []},
-    {"id": "web", "articles": []},
-    {"id": "iphone", "articles": []},
-    {"id": "troubleshooting", "articles": []},
-    {"id": "limits", "articles": []},
-    {"id": "support", "articles": []}
+    {
+      "id": "get-started",
+      "articles": [
+        "welcome",
+        "learn-the-basics",
+        "find-your-way-around",
+        "keyboard-shortcuts"
+      ]
+    },
+    {
+      "id": "displays",
+      "articles": [
+        "what-you-need",
+        "connect-a-display",
+        "adapters-hubs-and-docks",
+        "use-airplay",
+        "resolution-and-size"
+      ]
+    },
+    {
+      "id": "input",
+      "articles": [
+        "iphone-trackpad-and-keyboard",
+        "connect-a-mouse",
+        "connect-a-keyboard",
+        "bluetooth-devices",
+        "game-controllers"
+      ]
+    },
+    {
+      "id": "windows",
+      "articles": [
+        "move-and-arrange-windows",
+        "launcher-and-dock",
+        "saved-desktops",
+        "personalize-your-desktop"
+      ]
+    },
+    {
+      "id": "apps",
+      "articles": [
+        "built-in-apps",
+        "files",
+        "cloud-storage",
+        "notes",
+        "office-documents",
+        "present-slides",
+        "calendar-reminders-contacts",
+        "photos-and-media",
+        "terminal",
+        "task-manager"
+      ]
+    },
+    {
+      "id": "web",
+      "articles": [
+        "browse-the-web",
+        "web-apps",
+        "passwords",
+        "extensions",
+        "cloud-gaming",
+        "remote-desktop"
+      ]
+    },
+    {
+      "id": "iphone",
+      "articles": [
+        "using-your-iphone-while-connected",
+        "iphone-notifications",
+        "battery-charging-and-heat",
+        "lock-and-passcode",
+        "unplug-and-continue",
+        "backup-and-restore"
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "articles": [
+        "windows-wont-move",
+        "pointer-slow-or-laggy",
+        "mouse-not-working",
+        "keys-missing-or-wrong",
+        "no-picture",
+        "picture-dim-flickers-or-wrong-size",
+        "video-and-sound",
+        "dropbox-files-missing"
+      ]
+    },
+    {
+      "id": "limits",
+      "articles": [
+        "iphone-apps-on-the-monitor",
+        "known-limits"
+      ]
+    },
+    {
+      "id": "support",
+      "articles": [
+        "privacy",
+        "contact-support"
+      ]
+    }
   ]
 }
