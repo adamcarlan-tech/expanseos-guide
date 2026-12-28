@@ -7,10 +7,6 @@ tags: [시작, 처음, 사용법, 튜토리얼, 소개, 개요, ExpanseOS]
 ::: hero
 ![브라우저, 메모, 파일 윈도우가 열린 디스플레이의 ExpanseOS 데스크탑](hero-desktop.jpg)
 ![트랙패드가 된 iPhone](welcome-trackpad.png)
-
-## 생각의 폭을 *iPhone 밖으로.*
-
-[기본 사항 익히기](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOS는 iPhone을 데스크탑 컴퓨터로 바꿔 줍니다. 디스플레이나 TV를 연결하면 윈도우, Dock, 메뉴 막대, 파일, 완전한 데스크탑 브라우저를 모두 iPhone에서 사용할 수 있습니다.

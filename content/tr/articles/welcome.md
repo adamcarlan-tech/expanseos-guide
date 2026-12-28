@@ -7,10 +7,6 @@ tags: [başlangıç, baslangic, tanıtım, tanitim, rehber, kılavuz, genel bak�
 ::: hero
 ![Monitörde ExpanseOS masaüstü: bir tarayıcı, bir not ve Dosyalar penceresi](hero-desktop.jpg)
 ![İzleme dörtgeni olarak iPhone](welcome-trackpad.png)
-
-## Telefonun *ötesine geçin.*
-
-[Temel bilgileri öğrenin](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOS, iPhone’unuzu bir masaüstü bilgisayara dönüştürür. Bir monitör veya TV bağlayın: pencereler, Dock, menü çubuğu, dosyalar ve tam bir masaüstü tarayıcısı, hepsi iPhone’unuzda çalışır.

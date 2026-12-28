@@ -7,10 +7,6 @@ tags: [start, samouczek, tutorial, wprowadzenie, przegląd, początek, jak zacz�
 ::: hero
 ![Pulpit ExpanseOS na monitorze z przeglądarką, notatką i oknem Plików](hero-desktop.jpg)
 ![iPhone jako gładzik](welcome-trackpad.png)
-
-## Myśl szerzej *niż telefon.*
-
-[Poznaj podstawy](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOS zamienia iPhone’a w komputer z pulpitem. Podłącz monitor lub telewizor, a dostaniesz okna, Dock, pasek menu, pliki i pełną przeglądarkę pulpitową. Wszystko działa na Twoim iPhonie.

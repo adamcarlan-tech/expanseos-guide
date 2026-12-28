@@ -7,10 +7,6 @@ tags: [start, beginnen, uitleg, tutorial, introductie, overzicht, handleiding]
 ::: hero
 ![Het bureaublad van ExpanseOS op een monitor, met een browser, een notitie en het venster Bestanden](hero-desktop.jpg)
 ![De iPhone als trackpad](welcome-trackpad.png)
-
-## Denk verder dan *je telefoon.*
-
-[De basis leren](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOS maakt van je iPhone een desktopcomputer. Sluit een monitor of tv aan en je krijgt vensters, een Dock, een menubalk, bestanden en een volwaardige bureaubladbrowser, allemaal op je iPhone.

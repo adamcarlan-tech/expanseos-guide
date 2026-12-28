@@ -7,10 +7,6 @@ tags: [开始, 入门, 教程, 介绍, 简介, 概览, 新手, 使用指南]
 ::: hero
 ![显示器上的ExpanseOS桌面，打开了浏览器、一份备忘录和“文件”窗口](hero-desktop.jpg)
 ![用作触控板的iPhone](welcome-trackpad.png)
-
-## 跳出手机，*大有可为。*
-
-[掌握基本操作](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOS让你的iPhone变身台式电脑。连接显示器或电视，即可拥有窗口、程序坞、菜单栏、文件和完整的桌面浏览器，全部在你的iPhone上运行。

@@ -7,10 +7,6 @@ tags: [démarrer, commencer, tutoriel, tuto, introduction, présentation, début
 ::: hero
 ![Le bureau ExpanseOS sur un moniteur, avec un navigateur, une note et la fenêtre Fichiers](hero-desktop.jpg)
 ![L’iPhone utilisé comme trackpad](welcome-trackpad.png)
-
-## Voyez plus grand *que l’iPhone.*
-
-[Découvrir les bases](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOS transforme votre iPhone en ordinateur de bureau. Connectez un moniteur ou un téléviseur et vous avez des fenêtres, un Dock, une barre des menus, des fichiers et un vrai navigateur de bureau, le tout sur votre iPhone.

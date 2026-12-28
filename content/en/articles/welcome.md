@@ -7,10 +7,6 @@ tags: [start, tutorial, introduction, overview, begin]
 ::: hero
 ![The ExpanseOS desktop on a monitor, with a browser, a note and the Files window](hero-desktop.jpg)
 ![The iPhone as the trackpad](welcome-trackpad.png)
-
-## Think outside *the phone.*
-
-[Learn the basics](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOS turns your iPhone into a desktop computer. Connect a monitor or TV and you get windows, a Dock, a menu bar, files and a full desktop browser, all running on your iPhone.

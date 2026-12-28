@@ -7,10 +7,6 @@ tags: [iniziare, per iniziare, tutorial, introduzione, panoramica, guida]
 ::: hero
 ![La scrivania di ExpanseOS su un monitor, con un browser, una nota e la finestra File](hero-desktop.jpg)
 ![L’iPhone usato come trackpad](welcome-trackpad.png)
-
-## Guarda *oltre il telefono.*
-
-[Impara le basi](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOS trasforma il tuo iPhone in un computer da scrivania. Collega un monitor o una TV e hai finestre, un Dock, una barra dei menu, i file e un vero browser desktop, tutto in esecuzione sul tuo iPhone.

@@ -7,10 +7,6 @@ tags: [はじめ方, 使い方, チュートリアル, 入門, 概要, 始める
 ::: hero
 ![ブラウザ、メモ、“ファイル”のウインドウが表示された、ディスプレイ上のExpanseOSのデスクトップ](hero-desktop.jpg)
 ![トラックパッドとして使っているiPhone](welcome-trackpad.png)
-
-## 電話の枠を、*飛び出そう。*
-
-[基本を覚える](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOSは、iPhoneをデスクトップコンピュータに変えます。ディスプレイやテレビを接続すれば、ウインドウ、Dock、メニューバー、ファイル、本格的なデスクトップブラウザが使えます。すべてiPhone上で動いています。

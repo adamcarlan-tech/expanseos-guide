@@ -7,10 +7,6 @@ tags: [Start, Anleitung, Tutorial, Einführung, Überblick, Anfang, erste Schrit
 ::: hero
 ![Der Schreibtisch von ExpanseOS auf einem Monitor, mit einem Browser, einer Notiz und dem Fenster „Dateien“](hero-desktop.jpg)
 ![Das iPhone als Trackpad](welcome-trackpad.png)
-
-## Denk größer *als dein iPhone.*
-
-[Die Grundlagen lernen](expanseos://guide/learn-the-basics)
 :::
 
 ExpanseOS macht aus deinem iPhone einen Desktop-Computer. Schließe einen Monitor oder Fernseher an, und du bekommst Fenster, ein Dock, eine Menüleiste, Dateien und einen vollwertigen Desktop-Browser, und alles läuft auf deinem iPhone.
