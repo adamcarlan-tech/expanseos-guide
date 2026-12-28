@@ -10,7 +10,7 @@ ExpanseOS kendi kayıtlı parolalarını tutar. Apple’ın Parolalar uygulamas�
 ## Parolalarınızı getirme
 
 1. iPhone’unuzda **Parolalar** uygulamasını açın.
-2. Üstteki üç nokta menüsüne dokunup **Verileri Başka Uygulamaya Aktar**’ı seçin.
+2. Üstteki üç nokta menüsüne dokunup **Verileri Başka Bir Uygulamaya Aktar**’ı seçin.
 3. Aktarılacak parolaları seçip **Devam**’a dokunun.
 4. **ExpanseOS**’u seçip onaylayın.
 

@@ -19,7 +19,7 @@ Se não ajudar, limpe o cache do app Dropbox:
 
 1. Se você alterou arquivos do Dropbox no iPhone, deixe o envio deles terminar primeiro.
 2. No app Dropbox, toque em **Personal** e depois na engrenagem dos ajustes.
-3. Toque em **Native Files Integration** e depois em **Clear Cache**.
+3. Toque em **Native Files Integration** e depois em **Limpar cache**.
 4. No ExpanseOS, abra o [Arquivos](expanseos://app/com.pocketdesktop.files), selecione **Dropbox** na barra lateral e abra o arquivo de novo.
 
 O Dropbox pode mudar esses nomes no app dele.

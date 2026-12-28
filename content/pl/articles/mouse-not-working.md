@@ -8,7 +8,7 @@ tags: [mysz, myszka, Bluetooth, USB, parowanie, AssistiveTouch, przewijanie, kó
 
 iPhone wymaga włączonego AssistiveTouch, aby obsługiwać jakąkolwiek mysz.
 
-1. Na iPhonie otwórz Ustawienia › Dostępność › Dotyk › AssistiveTouch.
+1. Na iPhonie otwórz Ustawienia › Dostępność › Dotknięcie › AssistiveTouch.
 2. Włącz **AssistiveTouch**.
 3. Mysz USB podłącz do huba. Nie wymaga parowania.
 4. W myszy Bluetooth włącz tryb parowania. W tym samym miejscu na iPhonie stuknij **Urządzenia**, potem **Urządzenia Bluetooth** i wybierz mysz.

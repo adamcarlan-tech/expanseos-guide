@@ -13,7 +13,7 @@ O ExpanseOS pode mostrar as notificações que o iPhone recebe, como mensagens n
 3. No Atalhos, volte à **Biblioteca** e toque em **Automação**.
 4. Ative o botão da nova automação.
 
-Se o Atalhos pedir para deixar o atalho acessar o Mensagens, toque em **Sempre Permitir**.
+Se o Atalhos pedir para deixar o atalho acessar o Mensagens, toque em **Permitir Sempre**.
 
 ## Configurar outro app
 
@@ -21,7 +21,7 @@ Crie uma automação para cada app.
 
 1. No Atalhos do iPhone, abra **Automação** e toque no botão de adicionar.
 2. Escolha **Notificação** e depois um app.
-3. Ative **Executar Imediatamente** e toque em **Próximo**.
+3. Ative **Executar Imediatamente** e toque em **Seguinte**.
 4. Escolha **Nova Automação em Branco**.
 5. Adicione a ação **Mostrar no monitor**.
 6. Defina **App**, **Título**, **Corpo**, **Remetente** e **Destinatários** com os valores correspondentes da notificação.

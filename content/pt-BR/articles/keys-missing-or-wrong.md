@@ -18,7 +18,7 @@ Se 7, 8, 9, U, I, O, J, K, L e M não fazem nada, as Teclas do Mouse estão ativ
 
 1. No iPhone, abra Ajustes › Acessibilidade › Toque › AssistiveTouch › Teclas do Mouse.
 2. Desative **Teclas do Mouse**.
-3. Desative também **Alternar com a Tecla Option**. Com essa opção ativada, pressionar a tecla Option (Alt) cinco vezes ativa as Teclas do Mouse de novo.
+3. Desative também **Alternar Tecla Option**. Com essa opção ativada, pressionar a tecla Option (Alt) cinco vezes ativa as Teclas do Mouse de novo.
 
 ## Um atalho não funciona
 

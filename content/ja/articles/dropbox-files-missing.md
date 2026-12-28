@@ -19,7 +19,7 @@ Dropboxのファイルを開くと、次のメッセージが表示され、フ�
 
 1. iPhoneでDropboxのファイルを変更した場合は、アップロードが終わるまで待ちます。
 2. Dropbox Appで、**Personal**をタップして、設定の歯車をタップします。
-3. **Native Files Integration**、**Clear Cache**の順にタップします。
+3. **Native Files Integration**、**キャッシュを消去**の順にタップします。
 4. ExpanseOSで[ファイル](expanseos://app/com.pocketdesktop.files)を開き、サイドバーの**Dropbox**を選択して、もう一度ファイルを開きます。
 
 これらの名前は、Dropbox側で変更される場合があります。

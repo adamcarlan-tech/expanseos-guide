@@ -10,7 +10,7 @@ ExpanseOS bewaart zijn eigen wachtwoorden. Je kunt de jouwe eenmalig overzetten 
 ## Je wachtwoorden overzetten
 
 1. Open op je iPhone de app **Wachtwoorden**.
-2. Tik bovenaan op het menu met drie stippen en kies **Exporteer gegevens naar andere app**.
+2. Tik bovenaan op het menu met drie stippen en kies **Exporteer gegevens naar een andere app**.
 3. Kies de wachtwoorden die je wilt exporteren en tik op **Ga door**.
 4. Kies **ExpanseOS** en bevestig.
 

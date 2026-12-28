@@ -9,7 +9,7 @@ Urządzenia Bluetooth łączą się z iPhone’em, więc parujesz je w Ustawieni
 | Urządzenie | Gdzie sparować je na iPhonie |
 |---|---|
 | Klawiatura | Ustawienia › Bluetooth |
-| Mysz | Ustawienia › Dostępność › Dotyk › AssistiveTouch › Urządzenia › Urządzenia Bluetooth |
+| Mysz | Ustawienia › Dostępność › Dotknięcie › AssistiveTouch › Urządzenia › Urządzenia Bluetooth |
 | Kontroler do gier | Ustawienia › Bluetooth |
 | Słuchawki i głośniki | Ustawienia › Bluetooth |
 

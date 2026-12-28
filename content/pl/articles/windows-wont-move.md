@@ -9,7 +9,7 @@ tags: [przeciąganie, przesuwanie okna, zmiana rozmiaru, zablokowane, mysz, Assi
 
 Wyłącz na iPhonie Wykonywanie gestów (dotyk):
 
-1. Otwórz Ustawienia › Dostępność › Dotyk › AssistiveTouch.
+1. Otwórz Ustawienia › Dostępność › Dotknięcie › AssistiveTouch.
 2. Wyłącz **Wykonywanie gestów (dotyk)**.
 3. Wróć do ExpanseOS i przeciągnij okno za pasek tytułu.
 

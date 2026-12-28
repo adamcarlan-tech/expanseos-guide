@@ -29,7 +29,7 @@ app: com.pocketdesktop.web
 
 別のブラウザからブックマークを移すには:
 
-1. そのブラウザで.htmlファイルとして書き出し、iCloud Driveに保存します。iPhoneのSafariでは、**設定 › App › Safari › 書き出す**で“ファイル”に保存します。
+1. そのブラウザで.htmlファイルとして書き出し、iCloud Driveに保存します。iPhoneのSafariでは、**設定 › アプリ › Safari › 書き出す**で“ファイル”に保存します。
 2. Webで**ブックマーク › ブックマークを読み込む…**を選択し、ファイルを選びます。
 
 ## ダウンロード

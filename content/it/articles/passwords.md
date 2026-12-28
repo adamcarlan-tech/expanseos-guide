@@ -10,7 +10,7 @@ ExpanseOS conserva le proprie password salvate. Puoi copiare le tue una volta da
 ## Porta le tue password
 
 1. Sull’iPhone, apri l’app **Password**.
-2. Tocca il menu con i tre puntini in alto, poi scegli **Esporta dati in un’altra app**.
+2. Tocca il menu con i tre puntini in alto, poi scegli **Esporta i dati su un’altra app**.
 3. Scegli le password da esportare, poi tocca **Continua**.
 4. Scegli **ExpanseOS** e conferma.
 

@@ -18,7 +18,7 @@ Nic nie jest kopiowane ani przesyłane. Nowe zdjęcia pojawiają się same.
 - **Większe lub mniejsze miniatury:** naciśnij **⌘+** lub **⌘-** (Win+plus lub Win+minus).
 :::
 
-Zdjęcia tylko pokazują Twoją bibliotekę. Aby edytować lub usunąć zdjęcie, użyj aplikacji Zdjęcia na iPhonie. Aby popracować tutaj na kopii zdjęcia, otwórz je i wybierz **Otwórz w Podgląd** w menu **Plik**.
+Zdjęcia tylko pokazują Twoją bibliotekę. Aby edytować lub usunąć zdjęcie, użyj aplikacji Zdjęcia na iPhonie. Aby popracować tutaj na kopii zdjęcia, otwórz je i wybierz **Otwórz w aplikacji Podgląd** w menu **Plik**.
 
 Jeśli udostępniasz tylko część zdjęć, wybierz **Zarządzaj zaznaczeniem…**, aby dodać więcej. Albumy pojawiają się, gdy udostępniasz wszystkie zdjęcia.
 

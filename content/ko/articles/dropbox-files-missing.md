@@ -19,7 +19,7 @@ Dropbox 파일을 열 때 다음 메시지가 나타나고 파일이 목록에�
 
 1. iPhone에서 Dropbox 파일을 변경했다면 업로드가 끝날 때까지 기다립니다.
 2. Dropbox 앱에서 **Personal**을 탭한 다음 설정 톱니바퀴를 탭합니다.
-3. **Native Files Integration**을 탭한 다음 **Clear Cache**를 탭합니다.
+3. **Native Files Integration**을 탭한 다음 **캐시 지우기**를 탭합니다.
 4. ExpanseOS에서 [파일](expanseos://app/com.pocketdesktop.files)을 열고 사이드바의 **Dropbox**를 선택해 파일을 다시 엽니다.
 
 Dropbox 앱의 이 이름들은 바뀔 수 있습니다.

@@ -8,7 +8,7 @@ Aby iPhone obsługiwał mysz, musi mieć włączone AssistiveTouch. Najpierw je 
 
 ## Włącz AssistiveTouch
 
-1. Na iPhonie otwórz **Ustawienia › Dostępność › Dotyk › AssistiveTouch**.
+1. Na iPhonie otwórz **Ustawienia › Dostępność › Dotknięcie › AssistiveTouch**.
 2. Włącz **AssistiveTouch**.
 
 ## Podłącz mysz
@@ -18,7 +18,7 @@ Aby iPhone obsługiwał mysz, musi mieć włączone AssistiveTouch. Najpierw je 
 **Mysz Bluetooth:**
 
 1. Włącz w myszy tryb parowania. Często służy do tego przycisk od spodu.
-2. Na iPhonie otwórz **Ustawienia › Dostępność › Dotyk › AssistiveTouch › Urządzenia › Urządzenia Bluetooth**.
+2. Na iPhonie otwórz **Ustawienia › Dostępność › Dotknięcie › AssistiveTouch › Urządzenia › Urządzenia Bluetooth**.
 3. Stuknij swoją mysz.
 
 > Paruj mysz w AssistiveTouch, a nie w Ustawieniach › Bluetooth.

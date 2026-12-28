@@ -19,7 +19,7 @@ Fare daha önce çalışıyordu ama artık çalışmıyorsa kapatıp açın veya
 
 ## Fare kendiliğinden tıklıyor veya bir şeyler açıyor
 
-AssistiveTouch ayarlarında **Duraklamayla Denetim** ve **Dokunma Hareketlerini Gerçekleştir** ayarlarını kapatın. Duraklamayla Denetim, imleç durduğunda tıklar. Dokunma Hareketlerini Gerçekleştir açıkken sürükleme, iPhone’unuzda Denetim Merkezi’ni veya Siri’yi açabilir.
+AssistiveTouch ayarlarında **Duraklamayla Denetim** ve **Dokunma Hareketleri Gerçekleştir** ayarlarını kapatın. Duraklamayla Denetim, imleç durduğunda tıklar. Dokunma Hareketleri Gerçekleştir açıkken sürükleme, iPhone’unuzda Denetim Merkezi’ni veya Siri’yi açabilir.
 
 ## Sağ tıklama normal tıklama gibi davranıyor
 

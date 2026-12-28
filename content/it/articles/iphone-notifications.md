@@ -9,7 +9,7 @@ ExpanseOS può mostrare le notifiche che riceve l’iPhone, come nuovi messaggi 
 ## Configura Messaggi
 
 1. Sul monitor, apri le [impostazioni di Notifiche](expanseos://settings/notifications). In **App per iPhone**, fai clic su **Come configurare**. **Guarda video** mostra i passaggi.
-2. Fai clic su **Ottieni comando**. Sull’iPhone, tocca **Aggiungi comando**.
+2. Fai clic su **Ottieni comando**. Sull’iPhone, tocca **Aggiungi comando rapido**.
 3. In Comandi Rapidi, torna a **Libreria** e tocca **Automazione**.
 4. Attiva l’interruttore della nuova automazione.
 

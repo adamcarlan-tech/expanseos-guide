@@ -9,13 +9,13 @@ AirPlay pokazuje pulpit na Apple TV, Macu lub telewizorze zgodnym z AirPlay bez 
 1. Upewnij się, że iPhone i telewizor lub Mac są w tej samej sieci Wi-Fi.
 2. Otwórz ExpanseOS na iPhonie.
 3. Otwórz Centrum sterowania: przesuń w dół od prawego górnego rogu iPhone’a.
-4. Stuknij **Dublowanie ekranu**, a potem wybierz Apple TV, Maca lub telewizor.
+4. Stuknij **Klonowanie ekranu**, a potem wybierz Apple TV, Maca lub telewizor.
 5. Jeśli na wyświetlaczu pojawi się kod, wpisz go na iPhonie.
 6. Wróć do ExpanseOS i go nie zamykaj.
 
 ## Rozłączanie
 
-Otwórz Centrum sterowania, stuknij **Dublowanie ekranu**, a potem **Zatrzymaj dublowanie**.
+Otwórz Centrum sterowania, stuknij **Klonowanie ekranu**, a potem **Zakończ klonowanie**.
 
 ## Czego się spodziewać
 
@@ -24,4 +24,4 @@ Otwórz Centrum sterowania, stuknij **Dublowanie ekranu**, a potem **Zatrzymaj d
 
 ## Czy mogę użyć Chromecasta?
 
-Nie. Dublowanie ekranu iPhone’a działa przez AirPlay, a Chromecast nie odbiera AirPlay. Użyj kabla, Apple TV lub telewizora zgodnego z AirPlay.
+Nie. Klonowanie ekranu iPhone’a działa przez AirPlay, a Chromecast nie odbiera AirPlay. Użyj kabla, Apple TV lub telewizora zgodnego z AirPlay.

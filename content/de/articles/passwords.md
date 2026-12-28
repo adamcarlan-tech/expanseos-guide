@@ -10,7 +10,7 @@ ExpanseOS verwaltet seine eigenen gesicherten Passwörter. Du kannst deine einma
 ## Passwörter übernehmen
 
 1. Öffne auf deinem iPhone die App **Passwörter**.
-2. Tippe oben auf das Dreipunktmenü und wähle **Daten in andere App exportieren**.
+2. Tippe oben auf das Dreipunktmenü und wähle **Daten in eine andere App exportieren**.
 3. Wähle die Passwörter zum Exportieren aus und tippe auf **Fortfahren**.
 4. Wähle **ExpanseOS** und bestätige.
 

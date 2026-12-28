@@ -9,7 +9,7 @@ ExpanseOS peut afficher les notifications que reçoit votre iPhone, comme les no
 ## Configurer Messages
 
 1. Sur le moniteur, ouvrez les [réglages Notifications](expanseos://settings/notifications). Sous **Apps iPhone**, cliquez sur **Comment configurer**. **Voir la vidéo** montre les étapes.
-2. Cliquez sur **Obtenir le raccourci**. Sur votre iPhone, touchez **Ajouter le raccourci**.
+2. Cliquez sur **Obtenir le raccourci**. Sur votre iPhone, touchez **Ajouter ce raccourci**.
 3. Dans Raccourcis, revenez à **Bibliothèque** et touchez **Automatisation**.
 4. Activez l’interrupteur de la nouvelle automatisation.
 

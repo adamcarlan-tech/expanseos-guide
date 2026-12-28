@@ -16,9 +16,9 @@ O układzie podłączonej klawiatury decyduje iPhone. Dopasuj go do swojej klawi
 
 Jeśli 7, 8, 9, U, I, O, J, K, L i M nic nie robią, włączone są Klawisze myszy. Używają tych klawiszy do poruszania wskaźnikiem. W niektórych układach dotyczy to też klawiszy obok, np. 6 lub H.
 
-1. Na iPhonie otwórz Ustawienia › Dostępność › Dotyk › AssistiveTouch › Klawisze myszy.
+1. Na iPhonie otwórz Ustawienia › Dostępność › Dotknięcie › AssistiveTouch › Klawisze myszy.
 2. Wyłącz **Klawisze myszy**.
-3. Wyłącz też **Przełączanie klawiszem Option**. Przy włączonej opcji pięciokrotne naciśnięcie klawisza Option (Alt) ponownie włącza Klawisze myszy.
+3. Wyłącz też **Używaj klawisza Option**. Przy włączonej opcji pięciokrotne naciśnięcie klawisza Option (Alt) ponownie włącza Klawisze myszy.
 
 ## Skrót nie działa
 

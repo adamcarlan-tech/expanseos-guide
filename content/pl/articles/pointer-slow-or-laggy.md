@@ -16,7 +16,7 @@ Jeśli wskaźnik porusza się płynnie, ale za wolno lub za szybko, zmień jego 
 
 iPhone przyspiesza mysz, zanim dostanie ją ExpanseOS, więc najpierw ustaw iPhone’a.
 
-1. Na iPhonie otwórz Ustawienia › Dostępność › Dotyk › AssistiveTouch.
+1. Na iPhonie otwórz Ustawienia › Dostępność › Dotknięcie › AssistiveTouch.
 2. Ustaw **Szybkość śledzenia** na najmniejszą. Jeśli wskaźnik będzie wtedy za wolny, trochę ją zwiększ.
 3. Na pulpicie otwórz [ustawienia Wprowadzania i klawiatury](expanseos://settings/input) i ustaw **Prędkość** w sekcji **Mysz**.
 

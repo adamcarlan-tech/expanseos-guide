@@ -30,7 +30,7 @@ Nella stessa pagina di AssistiveTouch:
 ::: cards 2 hand.tap timer circle.circle tortoise
 - **Esegui gesti a tocco:** disattivato. Se è attivo, le finestre potrebbero non spostarsi e un trascinamento può aprire il Centro di Controllo o Siri sull’iPhone.
 - **Controllo con ritardo:** disattivato, così il puntatore non fa clic da solo.
-- **Mostra sempre il menu:** disattivato, così il pulsante rotondo compare solo quando è collegato un mouse.
+- **Mostra sempre menu:** disattivato, così il pulsante rotondo compare solo quando è collegato un mouse.
 - **Velocità di spostamento:** la più lenta. Se è troppo lenta, aumentala un po’.
 :::
 

@@ -15,7 +15,7 @@ AirPlay affiche votre bureau sur une Apple TV, un Mac ou un téléviseur compati
 
 ## Se déconnecter
 
-Ouvrez le Centre de contrôle, touchez **Recopie de l’écran**, puis touchez **Arrêter la recopie**.
+Ouvrez le Centre de contrôle, touchez **Recopie de l’écran**, puis touchez **Ne plus recopier**.
 
 ## À quoi vous attendre
 

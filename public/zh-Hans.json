@@ -639,7 +639,7 @@
     "自动填充"
    ],
    "app": "com.pocketdesktop.web",
-   "body": "ExpanseOS单独保存自己的密码。你可以从Apple的“密码”App一次性拷贝过来。\n\n## 带入你的密码\n\n1. 在iPhone上，打开“**密码**”App。\n2. 轻点顶部的三点菜单，然后选取“**将数据导出到其他App**”。\n3. 选取要导出的密码，然后轻点“**继续**”。\n4. 选取“**ExpanseOS**”并确认。\n\n在“网页”的“**设置 › 密码 › 从Apple“密码”导入**”中也可以看到这些步骤。\n\n这样做只是制作一份副本，不会保持同步，因此之后在一处更改的密码不会在另一处跟着改变。重新导入即可更新。通行密钥无法转移。\n\n## 登录网站\n\n点按用户名或密码栏，从列表中选取你的登录信息。如果用新密码登录，“网页”会询问“**要保存密码吗**？”。\n\n若要查看某个网站的所有登录信息，请点按地址栏中的钥匙图标。\n\n## 查看、更改或删除密码\n\n1. 在“[网页](expanseos://app/com.pocketdesktop.web)”中，按 **⌘,**（Win+逗号），然后选取“**密码**”。\n2. 找到登录信息。使用其按钮可显示或拷贝密码，也可编辑或删除。\n\n## 选取何时验证身份\n\n在“**填写已保存的密码**”下，选取“**每次解锁询问一次**”、“**每次都询问**”或“**不询问**”。如果你在“[密码与安全性](expanseos://settings/security)”中设定了桌面密码，ExpanseOS会使用它。\n\n## 使用其他密码管理器\n\nBitwarden、Proton Pass和NordPass可作为[扩展](expanseos://guide/extensions)使用。在同一设置中的“**密码管理器**”下选取由哪一个填写密码。一次只能有一个负责填写。\n\nExpanseOS备份中绝不包含密码。\n"
+   "body": "ExpanseOS单独保存自己的密码。你可以从Apple的“密码”App一次性拷贝过来。\n\n## 带入你的密码\n\n1. 在iPhone上，打开“**密码**”App。\n2. 轻点顶部的三点菜单，然后选取“**将数据导出至其他App**”。\n3. 选取要导出的密码，然后轻点“**继续**”。\n4. 选取“**ExpanseOS**”并确认。\n\n在“网页”的“**设置 › 密码 › 从Apple“密码”导入**”中也可以看到这些步骤。\n\n这样做只是制作一份副本，不会保持同步，因此之后在一处更改的密码不会在另一处跟着改变。重新导入即可更新。通行密钥无法转移。\n\n## 登录网站\n\n点按用户名或密码栏，从列表中选取你的登录信息。如果用新密码登录，“网页”会询问“**要保存密码吗**？”。\n\n若要查看某个网站的所有登录信息，请点按地址栏中的钥匙图标。\n\n## 查看、更改或删除密码\n\n1. 在“[网页](expanseos://app/com.pocketdesktop.web)”中，按 **⌘,**（Win+逗号），然后选取“**密码**”。\n2. 找到登录信息。使用其按钮可显示或拷贝密码，也可编辑或删除。\n\n## 选取何时验证身份\n\n在“**填写已保存的密码**”下，选取“**每次解锁询问一次**”、“**每次都询问**”或“**不询问**”。如果你在“[密码与安全性](expanseos://settings/security)”中设定了桌面密码，ExpanseOS会使用它。\n\n## 使用其他密码管理器\n\nBitwarden、Proton Pass和NordPass可作为[扩展](expanseos://guide/extensions)使用。在同一设置中的“**密码管理器**”下选取由哪一个填写密码。一次只能有一个负责填写。\n\nExpanseOS备份中绝不包含密码。\n"
   },
   {
    "id": "extensions",
@@ -998,7 +998,7 @@
     "缓存",
     "同步"
    ],
-   "body": "打开Dropbox文件时，你可能会看到以下信息，同时该文件可能从列表中消失：\n\n> 无法下载“photo.png”，因为其云服务找不到它。打开该服务的App可能会刷新此文件夹。\n\n**这不会将文件从Dropbox中删除**。ExpanseOS通过iPhone上的Dropbox App获取你的文件。当该App保存的文件列表过期时，就可能出现这条信息。\n\n## 解决方法\n\n1. 在iPhone上打开Dropbox App，检查文件是否还在。如果不在，请到dropbox.com的已删除文件中查找。\n2. 回到ExpanseOS，再次打开该文件。\n\n如果没有效果，请清除Dropbox App的缓存：\n\n1. 如果你在iPhone上更改过Dropbox文件，请先等它们上传完毕。\n2. 在Dropbox App中轻点“**Personal**”，然后轻点设置齿轮。\n3. 轻点“**Native Files Integration**”，然后轻点“**Clear Cache**”。\n4. 在ExpanseOS中打开“[文件](expanseos://app/com.pocketdesktop.files)”，在边栏中选择 **Dropbox**，再次打开该文件。\n\nDropbox可能会在其App中更改这些名称。\n\n## 如果仍然无效\n\n- 退出登录Dropbox App，然后重新登录。\n- 在“文件”中选取“**文件 › 添加位置…**”，重新选取Dropbox文件夹。\n- 在iPhone上用Apple的“文件”App打开同一文件。如果那里也打不开，问题出在Dropbox。如果能打开，请[联系我们](expanseos://guide/contact-support)，并附上你看到的信息。\n\n::: more\n另请参阅：[云储存](expanseos://guide/cloud-storage)\n:::\n"
+   "body": "打开Dropbox文件时，你可能会看到以下信息，同时该文件可能从列表中消失：\n\n> 无法下载“photo.png”，因为其云服务找不到它。打开该服务的App可能会刷新此文件夹。\n\n**这不会将文件从Dropbox中删除**。ExpanseOS通过iPhone上的Dropbox App获取你的文件。当该App保存的文件列表过期时，就可能出现这条信息。\n\n## 解决方法\n\n1. 在iPhone上打开Dropbox App，检查文件是否还在。如果不在，请到dropbox.com的已删除文件中查找。\n2. 回到ExpanseOS，再次打开该文件。\n\n如果没有效果，请清除Dropbox App的缓存：\n\n1. 如果你在iPhone上更改过Dropbox文件，请先等它们上传完毕。\n2. 在Dropbox App中轻点“**Personal**”，然后轻点设置齿轮。\n3. 轻点“**Native Files Integration**”，然后轻点“**清除缓存**”。\n4. 在ExpanseOS中打开“[文件](expanseos://app/com.pocketdesktop.files)”，在边栏中选择 **Dropbox**，再次打开该文件。\n\nDropbox可能会在其App中更改这些名称。\n\n## 如果仍然无效\n\n- 退出登录Dropbox App，然后重新登录。\n- 在“文件”中选取“**文件 › 添加位置…**”，重新选取Dropbox文件夹。\n- 在iPhone上用Apple的“文件”App打开同一文件。如果那里也打不开，问题出在Dropbox。如果能打开，请[联系我们](expanseos://guide/contact-support)，并附上你看到的信息。\n\n::: more\n另请参阅：[云储存](expanseos://guide/cloud-storage)\n:::\n"
   },
   {
    "id": "iphone-apps-on-the-monitor",

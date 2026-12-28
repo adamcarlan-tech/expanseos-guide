@@ -9,7 +9,7 @@ tags: [clavier, disposition, langue, mauvaises lettres, touches inactives, Touch
 C’est votre iPhone qui décide de la disposition d’un clavier connecté. Faites-la correspondre à votre clavier.
 
 1. Connectez le clavier.
-2. Sur votre iPhone, ouvrez Réglages › Général › Clavier › Clavier matériel.
+2. Sur votre iPhone, ouvrez Réglages › Général › Clavier › Clavier physique.
 3. Choisissez la langue et la disposition imprimées sur votre clavier.
 
 ## Certaines lettres et certains chiffres ne s’écrivent pas
@@ -18,7 +18,7 @@ Si 7, 8, 9, U, I, O, J, K, L et M ne font rien, l’option Touches de souris est
 
 1. Sur votre iPhone, ouvrez Réglages › Accessibilité › Toucher › AssistiveTouch › Touches de souris.
 2. Désactivez **Touches de souris**.
-3. Désactivez aussi **Option Key Toggle**. Quand elle est activée, appuyer cinq fois sur la touche Option (Alt) réactive Touches de souris.
+3. Désactivez aussi **Activer avec la touche Option**. Quand elle est activée, appuyer cinq fois sur la touche Option (Alt) réactive Touches de souris.
 
 ## Un raccourci ne fonctionne pas
 

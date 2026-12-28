@@ -28,7 +28,7 @@ iPhone’un fare kullanabilmesi için AssistiveTouch açık olmalıdır. Önce o
 Aynı AssistiveTouch sayfasında:
 
 ::: cards 2 hand.tap timer circle.circle tortoise
-- **Dokunma Hareketlerini Gerçekleştir:** kapalı. Açıkken pencereler taşınmayabilir ve sürükleme, iPhone’unuzda Denetim Merkezi’ni veya Siri’yi açabilir.
+- **Dokunma Hareketleri Gerçekleştir:** kapalı. Açıkken pencereler taşınmayabilir ve sürükleme, iPhone’unuzda Denetim Merkezi’ni veya Siri’yi açabilir.
 - **Duraklamayla Denetim:** kapalı; böylece imleç kendiliğinden tıklamaz.
 - **Menüyü Her Zaman Göster:** kapalı; böylece yuvarlak düğme yalnızca fare bağlıyken görünür.
 - **İzleme Hızı:** en yavaş. Çok yavaş gelirse biraz artırın.

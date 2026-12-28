@@ -23,7 +23,7 @@ Nelle impostazioni di AssistiveTouch, disattiva **Controllo con ritardo** e **Es
 
 ## Il clic destro agisce come un clic normale
 
-Succede in un solo punto: dove si trova il pulsante rotondo di AssistiveTouch sullo schermo dell’iPhone, anche quando il pulsante è nascosto. Lì iOS non trasmette il clic destro. Se ti serve vedere il pulsante, attiva **Mostra sempre il menu**, poi trascinalo nell’angolo in basso a destra dello schermo dell’iPhone.
+Succede in un solo punto: dove si trova il pulsante rotondo di AssistiveTouch sullo schermo dell’iPhone, anche quando il pulsante è nascosto. Lì iOS non trasmette il clic destro. Se ti serve vedere il pulsante, attiva **Mostra sempre menu**, poi trascinalo nell’angolo in basso a destra dello schermo dell’iPhone.
 
 ## La rotellina non scorre o scorre troppo
 

@@ -19,7 +19,7 @@ tags: [Dropbox, дропбокс, облако, файлы, пропали, ис
 
 1. Если вы меняли файлы Dropbox на iPhone, дождитесь окончания их загрузки в облако.
 2. В приложении Dropbox нажмите **Personal**, затем значок настроек (шестерёнку).
-3. Нажмите **Native Files Integration**, затем **Clear Cache**.
+3. Нажмите **Native Files Integration**, затем **Очистить кэш**.
 4. В ExpanseOS откройте [«Файлы»](expanseos://app/com.pocketdesktop.files), выберите **Dropbox** в боковом меню и снова откройте файл.
 
 Dropbox может изменить эти названия в своём приложении.

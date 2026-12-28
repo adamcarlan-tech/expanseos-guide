@@ -1,16 +1,16 @@
 ---
 title: Pencereler taşınmıyor
-summary: Fare için Dokunma Hareketlerini Gerçekleştir’i kapatın veya dörtgende sürüklerken Tıkla’yı basılı tutun.
-tags: [sürükleme, surukleme, pencere taşıma, boyutlandırma, takıldı, fare, AssistiveTouch, Dokunma Hareketlerini Gerçekleştir, izleme dörtgeni, başlık çubuğu]
+summary: Fare için Dokunma Hareketleri Gerçekleştir’i kapatın veya dörtgende sürüklerken Tıkla’yı basılı tutun.
+tags: [sürükleme, surukleme, pencere taşıma, boyutlandırma, takıldı, fare, AssistiveTouch, Dokunma Hareketleri Gerçekleştir, izleme dörtgeni, başlık çubuğu]
 ---
 
 ::: columns computermouse iphone
 ## Fareyle
 
-iPhone’unuzda Dokunma Hareketlerini Gerçekleştir’i kapatın:
+iPhone’unuzda Dokunma Hareketleri Gerçekleştir’i kapatın:
 
 1. Ayarlar › Erişilebilirlik › Dokunma › AssistiveTouch bölümünü açın.
-2. **Dokunma Hareketlerini Gerçekleştir**’i kapatın.
+2. **Dokunma Hareketleri Gerçekleştir**’i kapatın.
 3. ExpanseOS’a dönüp pencereyi başlık çubuğundan sürükleyin.
 
 AssistiveTouch’ın kendisini açık bırakın. iPhone’unuzun fare kullanabilmesi için gereklidir.
