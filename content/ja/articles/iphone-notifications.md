@@ -2,6 +2,7 @@
 title: iPhoneの通知をディスプレイに表示する
 summary: Appleのショートカットで、メッセージや確認コードなどの通知をデスクトップに表示します。
 tags: [通知, メッセージ, SMS, 確認コード, 認証コード, 二要素認証, 2FA, ショートカット, オートメーション, WhatsApp, ディスプレイに表示]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOSは、新しいメッセージや確認コードなど、iPhoneに届く通知を表示できます。AppleのショートカットAppで、一度だけオートメーションを設定します。iOS 27以降が必要です。

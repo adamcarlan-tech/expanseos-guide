@@ -2,6 +2,7 @@
 title: Schreibtisch anpassen
 summary: Hintergrund, Farben, Symbole und Dock ändern.
 tags: [Hintergrundbild, Wallpaper, Hintergrund, Dunkelmodus, Dark Mode, Hellmodus, Akzentfarbe, Design, Theme, Symbole, Icons]
+apps: [com.pocketdesktop.system]
 ---
 
 Das Aussehen stellst du vor allem an zwei Orten ein: [Display & Darstellung](expanseos://settings/display) und [Schreibtisch & Dock](expanseos://settings/desktopDock).

@@ -173,6 +173,9 @@
     "拉伸",
     "画面被裁切"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "若要放大或缩小菜单、按钮和文字，请打开“[显示与外观](expanseos://settings/display)”，在“**界面大小**”下选取一种大小。\n\n## 整体放大或缩小\n\n“**界面大小**”仅更改桌面自身的控件和文字。若要缩放所有内容（包括网页）：\n\n1. 打开“[显示与外观](expanseos://settings/display)”。\n2. 在“**高级设置**”下找到“**显示器缩放**”。\n3. 更改“**标度**”。ExpanseOS会为这台显示器记住此设置。\n\n这两项也可以在iPhone上更改。请轻点齿轮。\n\n## 更改分辨率\n\n1. 打开“[显示与外观](expanseos://settings/display)”。\n2. 在“**显示器**”下，在“**分辨率**”旁选取一种尺寸。当显示器提供多种尺寸时，此菜单才会出现。\n3. 如果画面正常，请点按“**保留**”。如果不执行任何操作，15秒后会恢复原来的分辨率。\n\niPhone最高输出4K。带Lightning端口的iPhone最高输出1080p。\n\n> iOS可能会列出显示器实际无法切换到的尺寸。如果没有任何变化，请选取其他尺寸。\n\n## 边缘被裁掉\n\n有些电视会裁切画面。请在“**过扫描边距**”下增大“**安全边距**”，直到能看到整个桌面。\n\n## 超宽显示器上画面被拉伸\n\niPhone输出的画面宽高比不超过16:9，因此超宽显示器会将其拉伸。这是iOS的限制。可以用以下两种方法之一解决：\n\n- 在“**显示器形状**”下选取你的显示器形状。桌面会以正确的比例填满显示器，但文字和图像会略显模糊。\n- 在显示器自带的菜单中，将宽高比设为16:9。画面更清晰，但两侧会有黑边。\n"
   },
   {
@@ -338,6 +341,9 @@
     "主题",
     "图标"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "大部分外观设置集中在两处：“[显示与外观](expanseos://settings/display)”和“[桌面与程序坞](expanseos://settings/desktopDock)”。\n\n::: columns photo circle.lefthalf.filled\n## 更改背景\n\n1. 右键点按桌面，选取“**更改背景…**”。\n2. 点按图片，在显示器上预览。\n3. 点按“**应用**”保留，或点按“**取消**”返回。\n\n若要使用自己的图片，请点按“**从“照片”添加…**”或“**从“文件”添加…**”。“照片”会在iPhone上打开，请在那里选取图片。“**填充**”和“**适合**”决定图片在显示器上的摆放方式。\n\n## 选取深色或浅色\n\n1. 打开“[显示与外观](expanseos://settings/display)”。\n2. 在“**模式**”旁选取“**深色**”、“**浅色**”或“**自动**”。“自动”会跟随iPhone。\n3. 为按钮和所选内容选取“**强调色**”。\n\n背景在“桌面与程序坞”中有单独的“**外观**”设置，因此可以在浅色窗口下保留深色图片。\n:::\n\n## 排列桌面图标\n\n右键点按桌面即可：\n\n- 用“**整理**”理顺图标\n- 按名称或种类排列图标\n- 打开或关闭“**对齐到网格**”\n- 用“**隐藏桌面快捷方式**”将它们隐藏\n\n图标大小、标签大小和间距可在“[桌面与程序坞](expanseos://settings/desktopDock)”中调整。\n\n## 在桌面上添加项目\n\n右键点按程序坞或Launcher中的App，或“文件”中的文件，然后选取“**添加到桌面**”。若要移除，请右键点按并选取“**从桌面移除**”。App或文件本身不会被删除。\n\n::: more\n另请参阅：[使用Launcher和程序坞](expanseos://guide/launcher-and-dock)、[更改分辨率和大小](expanseos://guide/resolution-and-size)\n:::\n"
   },
   {
@@ -434,6 +440,32 @@
    "body": "打开“[备忘录](expanseos://app/com.pocketdesktop.text)”，按 **⌘N**（Win+N），然后键入。备忘录会自动保存。\n\n## 设置备忘录格式\n\n选择一些文字，然后使用“**格式**”菜单或快捷键：\n\n- **粗体**、*斜体*和下划线：**⌘B**、**⌘I**、**⌘U**（Win+B、Win+I、Win+U）\n- 标题：**⌘1**、**⌘2**、**⌘3**，正文为 **⌘0**\n- 核对清单：**⇧⌘L**（Shift+Win+L）\n- 链接：**⌘K**（Win+K）\n\n若要添加图片或文件，请选取“**插入图像/附件…**”。\n\n## 保持备忘录井井有条\n\n右键点按备忘录，可将其置顶、重新命名、复制或删除。文件夹位于边栏中。\n\n删除的备忘录会留在废纸篓中，直到你将其移除。在“备忘录”中打开废纸篓即可恢复。\n\n::: columns iphone laptopcomputer\n## 在iPhone上使用备忘录\n\n- **没有显示器时**：在iPhone上打开ExpanseOS，阅读和撰写相同的备忘录。\n- **连接显示器时**：选取“**在iPhone上编辑**”，在iPhone屏幕上继续编辑备忘录。\n\n## 在Mac上使用备忘录\n\n将ExpanseOS文件夹保存在iCloud云盘中（[储存空间设置](expanseos://settings/storage)）。这样备忘录就是iCloud云盘“**ExpanseOS › Notes**”中的普通文本文件。可用任何文本编辑器打开。\n:::\n\n## 你的Apple备忘录\n\niOS不允许其他App读取iPhone自带的备忘录，因此它们不会显示在这里。若要访问，请在“网页”中打开[icloud.com/notes](https://www.icloud.com/notes)，并使用你的Apple账户登录。你在那里所做的更改会同步回iPhone。\n"
   },
   {
+   "id": "viewer",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.pdf",
+   "title": "打开和标记PDF与图像",
+   "summary": "在“查看器”中阅读、标记、填写和保存PDF与图片。",
+   "tags": [
+    "查看器",
+    "PDF",
+    "图像",
+    "图片",
+    "标记",
+    "注释",
+    "签名",
+    "表单",
+    "高亮",
+    "裁剪",
+    "旋转",
+    "调整大小",
+    "导出",
+    "密码",
+    "预览"
+   ],
+   "app": "com.pocketdesktop.pdf",
+   "body": "在“[文件](expanseos://app/com.pocketdesktop.files)”中连按PDF或图片，或者打开“[查看器](expanseos://app/com.pocketdesktop.pdf)”并按 **⌘O**（Win+O）。\n\n## 阅读\n\n- **在PDF中查找文字**：按 **⌘F**（Win+F）。\n- **前往页面**：按 **⌥⌘G**（Alt+Win+G）。\n- **缩放**：按 **⌘+** 或 **⌘-**（Win+加号或Win+减号）。**⌘0**（Win+0）显示实际大小。\n- **缩略图、大纲、单页或连续显示**：在“**显示**”菜单中选取。\n\n如果PDF设有密码，请键入密码并点按“**解锁**”。\n\n## 标记\n\n按 **⇧⌘A**（Shift+Win+A）显示标记工具栏。你可以绘图、高亮标记，添加线条、形状和文本，在PDF中还可以添加批注。若要填写PDF表单，请点按栏位并键入。“**显示**”菜单中的“**高亮显示表单栏位**”可显示栏位所在位置。\n\n## 修改图片\n\n使用“**工具**”菜单：\n\n- **裁剪**：按 **⌘K**（Win+K），拖移边框，然后按 **Return 键**。\n- **旋转**：按 **⌘L** 或 **⌘R**（Win+L或Win+R）。\n- **调整大小**：选取“**调整大小…**”。\n- **详细信息**：选取“**显示简介**”。\n\n某些图片（例如动画GIF）只能查看。\n\n## 保存\n\n按 **⌘S**（Win+S）保存，或按 **⇧⌘S**（Shift+Win+S）保存副本。若要以其他格式保存图片，请在“**文件**”菜单中选取“**导出…**”。\n\n::: more\n若要向观众展示PDF，请参阅[演示幻灯片](expanseos://guide/present-slides)。\n:::\n"
+  },
+  {
    "id": "office-documents",
    "section": "apps",
    "symbol": "doc.text",
@@ -480,6 +512,9 @@
     "投影仪"
    ],
    "app": "com.pocketdesktop.office",
+   "apps": [
+    "com.pocketdesktop.pdf"
+   ],
    "body": "幻灯片会填满显示器，iPhone屏幕则显示备注和下一张幻灯片。\n\n1. 从“[文件](expanseos://app/com.pocketdesktop.files)”中打开PowerPoint或Keynote文件。它会在“演示文稿”中打开。\n2. 选取“**显示 › 从头开始演示**”（**⇧⌘Return**，Shift+Win+Enter）。若要从当前幻灯片开始，请按 **⌥⌘Return**（Alt+Win+Enter）。\n3. 若要停止，请按 **Esc**，或在iPhone上结束放映。\n\nPDF的操作方式相同。在“查看器”中打开PDF，然后选取“**从头开始演示**”。PDF没有演讲者备注。\n\n## 控制放映\n\n| 要执行的操作 | 在iPhone屏幕上 | 在键盘上 |\n|---|---|---|\n| 下一张幻灯片 | 向左轻扫 | **→** 或**空格键** |\n| 上一张幻灯片 | 向右轻扫 | **←** |\n| 显示器黑屏 | 轻点“**黑色**” | **B** |\n| 跳到某张幻灯片 | | 键入其编号，然后按 **Return** 键 |\n\niPhone还会显示计时器。用两个文字大小按钮可放大或缩小备注。\n\n若要指向幻灯片上的内容，请轻点iPhone上的指针按钮。iPhone会变成触控板，直到你返回演讲者视图。\n\n## 须知\n\n- 演示期间，通知会隐藏内容。可在“[通知](expanseos://settings/notifications)”中更改。\n- 在Keynote文件中，分部分构件出现的表格和图表会整体显示。\n- 无法打开设有密码的Keynote文件。请先在Keynote中移除密码。\n\n::: more\n若要更改演示文稿，请参阅[打开和编辑Office文稿](expanseos://guide/office-documents)。\n:::\n"
   },
   {
@@ -501,7 +536,80 @@
     "权限",
     "邀请"
    ],
+   "apps": [
+    "com.pocketdesktop.calendar",
+    "com.pocketdesktop.reminders",
+    "com.pocketdesktop.contacts"
+   ],
    "body": "这三个App显示的是iPhone上已有的内容。你在这里所做的更改，iPhone上也会随之更改。\n\n首次打开每个App时，请点按“**继续**”，并在iPhone屏幕上允许访问。\n\n## 日历\n\n打开“[日历](expanseos://app/com.pocketdesktop.calendar)”，查看你的iCloud、Google、Exchange及其他日历。\n\n::: cards 2 calendar.badge.plus arrow.up.and.down.and.arrow.left.and.right calendar 1.square\n- **添加日程**：在某个时间上连按两下，或按 **⌘N**（Win+N）。\n- **移动日程**：拖移日程。\n- **切换视图**：按 **⌘1** 到 **⌘4**（Win+1到Win+4）。\n- **回到今天**：按 **⌘T**（Win+T）。\n:::\n\n邀请他人需在iPhone上操作。ExpanseOS会先保存日程，然后你在iPhone上添加受邀人。\n\n## 提醒事项\n\n打开“[提醒事项](expanseos://app/com.pocketdesktop.reminders)”查看你的列表。\n\n- **添加提醒事项**：按 **⌘N**（Win+N）。\n- **添加日期、重复或优先级**：选择提醒事项，按 **⌘I**（Win+I）查看其详细信息。\n- **完成提醒事项**：按 **⌘Return**（Win+Enter）。\n\n## 联系人\n\n打开“[联系人](expanseos://app/com.pocketdesktop.contacts)”，可搜索、添加、编辑和删除联系人，并用列表给他们分组。\n\n电话和信息会转到iPhone上继续。点按“**呼叫**”或“**信息**”，然后在iPhone屏幕上完成。\n\n删除联系人也会将其从iPhone以及使用同一账户的其他设备上移除。此操作无法撤销。\n\n## 如果App什么都不显示\n\n可能是访问权限已关闭。在iPhone上打开“**设置”>“ExpanseOS**”，允许完全访问“日历”、“提醒事项”或“通讯录”。\n"
+  },
+  {
+   "id": "calendar",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calendar",
+   "title": "用日历安排时间",
+   "summary": "添加、移动和查找iPhone日历中的日程。",
+   "tags": [
+    "日历",
+    "日程",
+    "事件",
+    "约会",
+    "会议",
+    "安排",
+    "日",
+    "周",
+    "月",
+    "列表",
+    "重复",
+    "提醒",
+    "提醒事项",
+    "邀请"
+   ],
+   "app": "com.pocketdesktop.calendar",
+   "body": "[日历](expanseos://app/com.pocketdesktop.calendar)显示iPhone上的日历，你所做的更改也保存在那里。\n\n## 添加日程\n\n- **快速添加**：连按某个时间，或拖过所需的时段。键入标题，然后点按“**添加**”。\n- **填写全部详细信息**：按 **⌘N**（Win+N）。设定地点、重复、提醒和日历，然后点按“**保存**”。\n\n## 更改日程\n\n- **打开**：连按日程，或选择后按 **⌘E**（Win+E）。\n- **移动**：拖移日程。拖移其下边缘可延长或缩短时间。\n- **拷贝**：按 **⌘C** 和 **⌘V**（Win+C和Win+V），或按 **⌘D**（Win+D）复制一份。\n- **删除**：选择日程并按 **⌫**（Backspace）。\n- **撤销**：按 **⌘Z**（Win+Z）。\n\n## 查找和切换\n\n- **日、周、月或列表视图**：按 **⌘1** 到 **⌘4**（Win+1到Win+4）。\n- **往前或往后**：按 **⌘←** 或 **⌘→**（Win+←或Win+→）。**⌘T**（Win+T）回到今天。\n- **搜索**：按 **⌘F**（Win+F）。\n- **隐藏日历**：在边栏中点按该日历。按住 **⌥**（Alt）点按，则只显示该日历。\n\n::: more\n有关权限和邀请，请参阅[日历、提醒事项和联系人](expanseos://guide/calendar-reminders-contacts)。\n:::\n"
+  },
+  {
+   "id": "reminders",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.reminders",
+   "title": "用提醒事项管理待办",
+   "summary": "添加提醒事项，设定日期和优先级，并将其勾选完成。",
+   "tags": [
+    "提醒事项",
+    "待办",
+    "待办事项",
+    "任务",
+    "核对清单",
+    "列表",
+    "到期日期",
+    "重复",
+    "优先级",
+    "已完成"
+   ],
+   "app": "com.pocketdesktop.reminders",
+   "body": "[提醒事项](expanseos://app/com.pocketdesktop.reminders)显示iPhone上的列表，你所做的更改也保存在那里。\n\n## 添加和完成\n\n1. 在边栏中选取列表。\n2. 按 **⌘N**（Win+N），键入提醒事项，然后按 **Return 键**。\n3. 若要勾选完成，请选择它并按 **⌘Return**（Win+Enter）。\n\n若要新建列表，请按 **⇧⌘N**（Shift+Win+N）。\n\n## 添加详细信息\n\n请先选择一个提醒事项。\n\n- **到期日期**：按 **⌘D**（Win+D）。\n- **备注、时间和重复**：按 **⌘I**（Win+I）显示其详细信息。\n- **优先级**：按 **⌥1**、**⌥2** 或 **⌥3**（Alt+1、2或3）设为低、中或高。**⌥0**（Alt+0）移除优先级。\n- **其他列表**：右键点按并选取“**移到列表**”。\n\n## 查看待办事项\n\n按 **⌘1** 到 **⌘4**（Win+1到Win+4）查看“**今天**”、“**已安排**”、“**全部**”和“**已完成**”。若要搜索，请按 **⌘F**（Win+F）。\n\n## 纠正错误\n\n按 **⌘Z**（Win+Z）撤销。你也可以剪切、拷贝和粘贴提醒事项，或按 **⌫**（Backspace）删除。\n\n::: more\n有关使用提醒事项的权限，请参阅[日历、提醒事项和联系人](expanseos://guide/calendar-reminders-contacts)。\n:::\n"
+  },
+  {
+   "id": "contacts",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.contacts",
+   "title": "管理联系人",
+   "summary": "查找联系人、编辑名片，并给他们发邮件、发信息或打电话。",
+   "tags": [
+    "联系人",
+    "通讯录",
+    "人",
+    "电话号码",
+    "电子邮件",
+    "电话",
+    "信息",
+    "列表",
+    "群组",
+    "生日",
+    "照片"
+   ],
+   "app": "com.pocketdesktop.contacts",
+   "body": "[联系人](expanseos://app/com.pocketdesktop.contacts)显示iPhone上的联系人，你所做的更改也保存在那里。\n\n## 添加和编辑\n\n- **查找某人**：按 **⌘F**（Win+F）并键入。\n- **新建联系人**：按 **⌘N**（Win+N）。\n- **编辑名片**：选择联系人并按 **⌘E**（Win+E）。你可以添加照片、号码、地址、生日等。\n- **拷贝某项信息**：点按该项，然后按 **⌘C**（Win+C）。\n\n## 取得联系\n\n选择一位联系人，然后使用“**联系人**”菜单：\n\n- **新建电子邮件**：**⇧⌘E**（Shift+Win+E）\n- **在iPhone上发信息**：**⇧⌘M**（Shift+Win+M）\n- **在iPhone上呼叫**：**⇧⌘C**（Shift+Win+C）\n\n你还可以选取“**打开网站**”或“**在地图中显示地址**”。\n\n## 创建列表\n\n在“**文件**”菜单中选取“**新建列表…**”。右键点按联系人并选取“**列表**”，即可将其添加到列表。按住 **⌘**（Win）点按可选择多个联系人。\n\n## 删除\n\n选择联系人并按 **⌫**（Backspace）。这也会将其从iPhone以及使用同一账户的其他设备上移除，且无法撤销。\n\n::: more\n有关使用联系人的权限，请参阅[日历、提醒事项和联系人](expanseos://guide/calendar-reminders-contacts)。\n:::\n"
   },
   {
    "id": "photos-and-media",
@@ -523,7 +631,126 @@
     "实况照片",
     "相簿"
    ],
+   "apps": [
+    "com.pocketdesktop.photos",
+    "com.pocketdesktop.media"
+   ],
    "body": "## 查看照片\n\n1. 打开“[照片](expanseos://app/com.pocketdesktop.photos)”并点按“**继续**”。\n2. 在iPhone屏幕上，选取共享所有照片还是仅部分照片。\n3. 连按照片两下可放大查看。用 **←** 和 **→** 切换到下一张。\n\n不会拷贝或上传任何内容。新拍的照片会自动显示。\n\n::: cards 3 play.rectangle.on.rectangle info.circle photo.on.rectangle\n- **幻灯片显示**：按 **⌥⌘S**（Alt+Win+S）。\n- **照片详细信息**：按 **⌘I**（Win+I）。\n- **放大或缩小缩略图**：按 **⌘+** 或 **⌘-**（Win+加号或Win+减号）。\n:::\n\n“照片”仅显示你的图库。若要编辑或删除照片，请使用iPhone上的“照片”App。若要在这里处理照片副本，请打开照片，然后在“**文件**”菜单中选取“**在查看器中打开**”。\n\n如果只共享了部分照片，选取“**管理所选内容…**”可添加更多。共享所有照片时才会显示相簿。\n\n## 播放视频或音频文件\n\n在“[文件](expanseos://app/com.pocketdesktop.files)”中连按文件两下。它会在“[媒体播放器](expanseos://app/com.pocketdesktop.media)”中打开，该App可播放MP4、MOV、M4V、MP3、M4A、WAV和AIFF文件。\n\n::: cards 2 playpause arrow.up.left.and.arrow.down.right gauge.with.dots.needle.67percent captions.bubble\n- **播放或暂停**：按**空格键**。\n- **全屏幕**：按 **⌃⌘F**（Ctrl+Win+F）。\n- **加快或减慢**：按 **⌘]** 或 **⌘[**（Win+] 或 Win+[）。\n- **字幕和语言**：如果文件带有字幕和其他语言，可在“**播放**”菜单中选取。\n:::\n\n流媒体服务请使用“[网页](expanseos://app/com.pocketdesktop.web)”或[网页App](expanseos://guide/web-apps)。如果无法播放，请参阅[视频和声音问题](expanseos://guide/video-and-sound)。\n"
+  },
+  {
+   "id": "photos",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.photos",
+   "title": "浏览照片",
+   "summary": "在显示器上查找、缩放和播放iPhone中的照片。",
+   "tags": [
+    "照片",
+    "图片",
+    "相簿",
+    "个人收藏",
+    "视频",
+    "截屏",
+    "幻灯片放映",
+    "缩放",
+    "实况照片",
+    "全景"
+   ],
+   "app": "com.pocketdesktop.photos",
+   "body": "[照片](expanseos://app/com.pocketdesktop.photos)显示iPhone上的照片图库。\n\n## 查找照片\n\n- **边栏**：选取整个图库、“**个人收藏**”、某种媒体类型（例如“**视频**”或“**截屏**”）或某个相簿。\n- **按日期**：按 **⌃⌘2**、**⌃⌘3** 或 **⌃⌘4**（Ctrl+Win+2、3或4）可按年、月或日分组图库。**⌃⌘1**（Ctrl+Win+1）显示所有照片。\n- **键盘**：用方向键移动，按 **Return 键**打开。\n\n## 仔细查看\n\n连按照片将其打开。\n\n- **下一张或上一张**：按 **←** 或 **→**。\n- **缩放**：按 **⌘+** 或 **⌘-**（Win+加号或Win+减号）。**⌘0**（Win+0）显示实际大小，**⌘9**（Win+9）适合窗口。\n- **详细信息**：按 **⌘I**（Win+I）。\n- **返回图库**：按 **Esc**。\n\n## 播放幻灯片放映\n\n按 **⌥⌘S**（Alt+Win+S）。按**空格键**暂停，按 **Esc** 停止。你可以选取每个项目停留的时间。\n\n::: more\n有关只共享部分照片以及在副本上操作，请参阅[照片、视频和音乐](expanseos://guide/photos-and-media)。\n:::\n"
+  },
+  {
+   "id": "media-player",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.media",
+   "title": "播放视频和音频",
+   "summary": "在“媒体播放器”中控制播放、速度、声音和字幕。",
+   "tags": [
+    "媒体播放器",
+    "视频",
+    "音频",
+    "音乐",
+    "电影",
+    "MP4",
+    "MOV",
+    "MP3",
+    "字幕",
+    "播放速度",
+    "全屏幕",
+    "重复"
+   ],
+   "app": "com.pocketdesktop.media",
+   "body": "[媒体播放器](expanseos://app/com.pocketdesktop.media)可播放MP4、MOV、M4V、MP3、M4A、WAV和AIFF文件。在“[文件](expanseos://app/com.pocketdesktop.files)”中连按文件，或在“媒体播放器”中按 **⌘O**（Win+O）。你也可以用“**从“照片”中选取**”来挑选视频。\n\n## 控制播放\n\n| 快捷键 | Windows键盘 | 功能 |\n|---|---|---|\n| **空格键** | 空格键 | 播放或暂停 |\n| **←** 和 **→** | ← 和 → | 快退或快进5秒 |\n| **J** 和 **L** | J 和 L | 快退或快进10秒 |\n| **↑** 和 **↓** | ↑ 和 ↓ | 调节音量 |\n| **M** | M | 静音 |\n| **F** | F | 全屏幕 |\n| **⌘]** 和 **⌘[** | Win+] 和 Win+[ | 加快或减慢 |\n| **⌘0** | Win+0 | 正常速度 |\n| **⌘I** | Win+I | 显示文件的详细信息 |\n\n## 重复、声音和字幕\n\n“**播放**”菜单中有“**重复**”。如果文件有多条音轨或带有字幕，也在该菜单中选取。\n\n## 从上次停止处继续\n\n“媒体播放器”会记住文件的播放位置。最近使用的文件在“**文件**”菜单中。\n\n::: more\n如果听不到声音，请参阅[视频和声音问题](expanseos://guide/video-and-sound)。\n:::\n"
+  },
+  {
+   "id": "capture",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.capture",
+   "title": "截屏和录制",
+   "summary": "截取桌面，或录制屏幕、相机或麦克风。",
+   "tags": [
+    "捕捉",
+    "截屏",
+    "截图",
+    "屏幕录制",
+    "录屏",
+    "录制",
+    "录音",
+    "相机",
+    "摄像头",
+    "麦克风",
+    "语音备忘录",
+    "音频",
+    "倒计时",
+    "PNG",
+    "JPEG"
+   ],
+   "app": "com.pocketdesktop.capture",
+   "body": "打开“[捕捉](expanseos://app/com.pocketdesktop.capture)”，或按 **⌃⇧⌘5**（Ctrl+Shift+Win+5）显示其工具栏。\n\n## 截屏\n\n- **整个桌面**：按 **⌃⇧⌘3**（Ctrl+Shift+Win+3）。\n- **某个区域**：按 **⌃⇧⌘4**（Ctrl+Shift+Win+4）并拖移。按**空格键**可改为选取窗口。\n\n截屏保存到“**我的iPhone › ExpanseOS › 截屏**”。在“**选项**”中，你可以选取其他文件夹、选择PNG或JPEG、包含指针，或选取“**保存前先检查**”。\n\n## 录制桌面\n\n1. 在工具栏中选取“**录制屏幕**”、“**录制窗口**”或“**录制所选区域**”。\n2. 如有需要，在“**选项**”中选取麦克风和倒计时。\n3. 点按“**录制**”。\n4. 若要停止，请按 **⌃⌘Esc**（Ctrl+Win+Esc）。\n\n## 用相机录制或录音\n\n在工具栏中选取“**相机**”或“**音频**”，点按“**打开相机**”或“**打开音频**”，然后在“**录制**”菜单中选取“**开始录制**”。出现提示时，在iPhone屏幕上允许访问。\n\n## 保存录制内容\n\n完成的录制会在“媒体播放器”中打开，此时尚未保存。选取“**保存…**”；如果不需要，请选取“**删除…**”。\n\n> 如果ExpanseOS进入后台或显示器断开连接，录制会停止。已录制的内容会保留。\n"
+  },
+  {
+   "id": "calculator",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calculator",
+   "title": "计算和单位换算",
+   "summary": "基本和科学计算、单位换算以及结果历史记录。",
+   "tags": [
+    "计算器",
+    "计算",
+    "数学",
+    "求和",
+    "科学计算器",
+    "换算",
+    "单位",
+    "长度",
+    "重量",
+    "温度",
+    "数据大小",
+    "百分比",
+    "历史记录"
+   ],
+   "app": "com.pocketdesktop.calculator",
+   "body": "打开“[计算器](expanseos://app/com.pocketdesktop.calculator)”并键入。按 **Return 键**得出结果。\n\n## 选取模式\n\n- **基本**：**⌘1**（Win+1）\n- **科学**：**⌘2**（Win+2）。按 **⌘R**（Win+R）在角度和弧度之间切换。\n- **换算**：**⌘3**（Win+3）\n\n## 换算单位\n\n可换算长度、面积、体积、质量、温度、速度和数据大小。按 **⌘F**（Win+F）搜索单位，按 **⇧⌘S**（Shift+Win+S）互换两个单位。“**显示**”菜单中的“**高精度**”可显示更多位数。\n\n## 使用历史记录\n\n按 **⌘Y**（Win+Y）显示或隐藏历史记录。右键点按某个条目，选取“**使用结果**”或“**使用表达式**”即可再次使用。“**清除历史记录…**”位于“**编辑**”菜单中。\n\n## 拷贝和粘贴\n\n- **拷贝结果**：**⌘C**（Win+C）\n- **拷贝表达式**：**⇧⌘C**（Shift+Win+C）\n- **粘贴**：**⌘V**（Win+V）\n\n简单的计算也可以直接在[Launcher](expanseos://launcher)中键入。\n"
+  },
+  {
+   "id": "clock",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.clock",
+   "title": "世界时钟、秒表和计时器",
+   "summary": "查看其他城市的时间、为某件事计时或设定倒计时。",
+   "tags": [
+    "时钟",
+    "时间",
+    "世界时钟",
+    "时区",
+    "城市",
+    "秒表",
+    "计次",
+    "计时器",
+    "倒计时",
+    "闹铃声"
+   ],
+   "app": "com.pocketdesktop.clock",
+   "body": "[时钟](expanseos://app/com.pocketdesktop.clock)有三个视图。按 **⌘1**、**⌘2** 和 **⌘3**（Win+1、2和3）切换。\n\n## 世界时钟\n\n按 **⌘N**（Win+N），键入城市或国家并选取。拖移城市可更改顺序。右键点按城市可移动或移除它。\n\n## 秒表\n\n- **开始或停止**：按**空格键**。\n- **计次**：运行时按 **L**。\n- **还原**：停止时按 **R**。\n\n## 计时器\n\n1. 打开“**计时器**”。\n2. 点按1分钟到1小时的预设，或选取“**自定…**”（**⌘N**，Win+N）并键入时长。\n3. 在“**计时器结束时**”下选取声音。\n\n你可以同时运行多个计时器。即使关闭“时钟”窗口，计时结束时ExpanseOS仍会通知你。\n\n若要让菜单栏中的时间按12小时制或24小时制显示，请打开[日期与时间设置](expanseos://settings/dateTime)。\n"
   },
   {
    "id": "terminal",
@@ -571,6 +798,30 @@
    ],
    "app": "com.pocketdesktop.taskmanager",
    "body": "如果iPhone发热或耗电很快，请在“[任务管理器](expanseos://app/com.pocketdesktop.taskmanager)”中找出最繁忙的窗口，将其关闭或重新载入。\n\n1. 打开“任务管理器”。\n2. 选取“**显示 › 按能耗影响排序**”。最繁忙的窗口排在顶部。\n3. 右键点按该窗口，选取“**重新载入**”。这通常能解决网页占用过高的问题。\n4. 仍然繁忙？再次右键点按，选取“**关闭窗口**”。如果没有响应，请选取“**强制退出…**”。\n\n## 数字的含义\n\n- **发热、电池和iPhone处理器**为精确值。\n- 每个窗口的**能耗影响**是估计值，因为iOS不提供每个页面的确切用量。\n- **下载和上传**显示整部iPhone的网络速度，而不仅是ExpanseOS。\n- “**休眠中**”表示网页正在休息以节省内存。打开其窗口时它会恢复运行。\n\n## 某个App卡住了\n\n这种情况不需要“任务管理器”。按 **⌥⌘Esc**（Alt+Win+Esc），选择该App并强制退出。\n\n::: more\n有关更多省电方法，请参阅[电池、充电和发热](expanseos://guide/battery-charging-and-heat)。\n:::\n"
+  },
+  {
+   "id": "system-settings",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.system",
+   "title": "在“系统”中更改设置",
+   "summary": "查找显示器、指针、键盘、声音、锁定等所需的设置。",
+   "tags": [
+    "系统",
+    "系统设置",
+    "设置",
+    "偏好设置",
+    "选项",
+    "控制面板",
+    "时间格式",
+    "时区",
+    "拼写",
+    "滚动",
+    "隐私",
+    "权限",
+    "储存空间"
+   ],
+   "app": "com.pocketdesktop.system",
+   "body": "从ExpanseOS菜单中选取“**系统设置…**”，或打开“[系统](expanseos://app/com.pocketdesktop.system)”。在边栏或“**显示**”菜单中选取主题。\n\n你也可以在[Launcher](expanseos://launcher)中键入想要更改的内容，例如*深色模式*。\n\n## 设置位置一览\n\n| 设置 | 可在其中更改的内容 |\n|---|---|\n| [显示与外观](expanseos://settings/display) | 浅色或深色、强调色、文本和控件大小、显示形状 |\n| [桌面与Dock](expanseos://settings/desktopDock) | 背景、桌面图标、Dock的位置和大小 |\n| [输入与键盘](expanseos://settings/input) | 触控板和鼠标速度、滚动、拼写 |\n| [声音](expanseos://settings/sound) | 音量和输出 |\n| [节能](expanseos://settings/energy) | 屏幕保护程序、iPhone调暗、显示器睡眠 |\n| [日期与时间](expanseos://settings/dateTime) | 12小时制或24小时制、时区 |\n| [通知](expanseos://settings/notifications) | 横幅、免打扰时段、iPhone App通知 |\n| [密码与安全](expanseos://settings/security) | 桌面密码、锁定、已保存的密码 |\n| [隐私](expanseos://settings/privacy) | App可以使用的内容 |\n| [储存空间](expanseos://settings/storage) | 已用空间、文件搜索、新文件的保存位置 |\n| [备份](expanseos://settings/backup) | 备份和恢复ExpanseOS |\n\n::: more\n另请参阅：[个性化桌面](expanseos://guide/personalize-your-desktop)、[更改分辨率和大小](expanseos://guide/resolution-and-size)、[锁定桌面和设定密码](expanseos://guide/lock-and-passcode)、[备份和恢复](expanseos://guide/backup-and-restore)\n:::\n"
   },
   {
    "id": "browse-the-web",
@@ -745,6 +996,9 @@
     "WhatsApp",
     "在显示器上显示"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "ExpanseOS可以显示iPhone收到的通知，例如新信息和验证码。这需要在Apple的“快捷指令”App中设置一次自动化。需要iOS 27或更高版本。\n\n## 设置“信息”\n\n1. 在显示器上打开“[通知设置](expanseos://settings/notifications)”。在“**iPhone App**”下点按“**设置方法**”。“**观看视频**”会演示步骤。\n2. 点按“**获取快捷指令**”。在iPhone上轻点“**添加快捷指令**”。\n3. 在“快捷指令”中，返回“**资料库**”并轻点“**自动化**”。\n4. 打开新自动化的开关。\n\n如果“快捷指令”询问是否允许该快捷指令访问“信息”，请轻点“**始终允许**”。\n\n## 设置其他App\n\n为每个App各创建一个自动化。\n\n1. 在iPhone上的“快捷指令”中，打开“**自动化**”并轻点添加按钮。\n2. 选取“**通知**”，然后选取一个App。\n3. 打开“**立即运行**”，然后轻点“**下一步**”。\n4. 选取“**新建空白自动化**”。\n5. 添加“**在显示器上显示**”操作。\n6. 将“**App**”、“**标题**”、“**正文**”、“**发件人**”和“**收件人**”设为通知中对应的值。\n7. 轻点“**完成**”。\n\n该App收到第一条通知后，会出现在“**iPhone App**”下。在那里点按它，可更改其通知的显示方式或将其关闭。\n\n## 阅读和打开通知\n\n点按通知可将其展开并阅读全文。“**拷贝**”可拷贝文字。“**在…中打开**”（后接App名称）可打开该App。\n\n- 如果你已将同一服务作为网页App安装在ExpanseOS中，它会在显示器上打开。否则App会在iPhone上打开，显示器将显示iPhone的屏幕，直到你返回ExpanseOS。\n- 使用现成的“信息”快捷指令时，短信会在其对话中打开。如果ExpanseOS需要查找发件人，iPhone会请求一次通讯录访问权限。\n- 当同一服务在ExpanseOS中打开且获准发送通知时，你只会看到它自己的通知，而不会再看到来自iPhone的第二份。\n\n对于“信息”以外的App，iOS只传递前256个字符。请打开App阅读其余内容。\n\n## 使用验证码\n\n当网页上选中了验证码栏时，带验证码的通知会有“**填写**”按钮。否则会显示“**拷贝验证码**”。通知会在3分钟后移除。\n\n## 如果显示器上什么都没显示\n\n- 检查该自动化在“快捷指令”中已打开，并设为“**立即运行**”。\n- 检查“**在显示器上显示**”的各项字段均已填写。\n- 在“[通知设置](expanseos://settings/notifications)”中，检查“**安静**”已关闭，且该App未被关闭。\n- 让桌面保持在显示器上。桌面不在显示器上时到达的通知，之后不会再显示。\n\nExpanseOS不保存iPhone通知。关闭后即消失。\n"
   },
   {
@@ -786,6 +1040,9 @@
     "忘记密码",
     "离开"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "按 **⌥⌘L**（Alt+Win+L），或从菜单栏左上角的ExpanseOS菜单中选取“**立即锁定**”。\n\n若要解锁，请在显示器上键入桌面密码。如果尚未设定，请选取“**使用iPhone解锁**”，并用面容ID或iPhone密码确认。\n\n## 设定密码\n\n桌面密码为六位数字。它与iPhone密码是分开的，但iPhone必须先设有密码。\n\n1. 打开“[密码与安全性设置](expanseos://settings/security)”。\n2. 点按“**设定密码…**”，并在iPhone上确认。\n3. 键入六位数字，然后再键入一次。\n\n在显示器上查看和填写已保存的密码时，使用的也是这个密码。\n\n## 自动锁定\n\n自动锁定默认关闭，需在设置过程中或在“[密码与安全性设置](expanseos://settings/security)”中选择开启：\n\n- “**闲置时锁定**”会在1、5或15分钟或1小时后锁定。播放全屏视频、演示或录制期间不会锁定。\n- **屏幕保护程序启动或显示器睡眠时锁定**。\n- **连接显示器时锁定**。\n\n如果在桌面锁定时拔掉显示器，再次连接时它仍处于锁定状态。\n\n你还可以选取锁定的桌面上显示哪些内容。闹钟、计时器和电池提醒始终会出现。\n\n## 如果忘记密码\n\n在锁定的桌面上，选取“**重置密码…**”。在iPhone上确认是你本人，然后选取新密码。\n"
   },
   {
@@ -824,6 +1081,9 @@
     "设置丢失",
     "备忘录",
     "迁移"
+   ],
+   "apps": [
+    "com.pocketdesktop.system"
    ],
    "body": "每次使用结束后，如有更改，ExpanseOS会将你的设置、桌面和备忘录备份到iCloud。它保留最近5个备份。你需要在iPhone上登录iCloud。\n\n有两样东西不在备份中：\n\n::: cards 2 key folder\n- **密码和登录状态**。恢复后需要重新登录网站。\n- **其他文件**。如果ExpanseOS文件夹在iCloud云盘中，文件已经在那里。如果在本机iPhone上，删除App时它们也会被删除。若要移动该文件夹，请打开“[储存空间设置](expanseos://settings/storage)”，选取“**移到iCloud…**”。\n:::\n\n## 立即备份\n\n1. 打开“[备份设置](expanseos://settings/backup)”。\n2. 点按“**立即备份**”。\n\n若要将备份保存到文件夹而不是iCloud，请在同一处点按“**更改…**”。\n\n## 恢复备份\n\n1. 打开“[备份设置](expanseos://settings/backup)”。\n2. 在“**恢复**”下找到所需备份，点按“**恢复…**”。\n3. 查看其包含的内容，然后点按“**恢复**”。\n4. 关闭ExpanseOS再重新打开，即可完成。\n\nExpanseOS会先为iPhone上现有的内容保存一个备份，以便你退回。\n\n## 换用新iPhone\n\n登录同一个iCloud账户，安装并打开ExpanseOS。设置过程中会提供你最新的iCloud备份。选取“**恢复**”。\n\n如果设置过程中没有提供（例如重新安装App之后），请完成设置，然后在“[备份设置](expanseos://settings/backup)”中恢复。你的备份仍在那里。\n"
   },
@@ -979,6 +1239,10 @@
     "视频",
     "此页面已停止运行",
     "内存"
+   ],
+   "apps": [
+    "com.pocketdesktop.web",
+    "com.pocketdesktop.media"
    ],
    "body": "## 声音从错误的设备播放\n\n1. 点按菜单栏中的声音图标。\n2. 点按“**选取输出…**”。\n3. 在iPhone上选取声音播放位置。\n\n蓝牙耳机在iPhone的“设置”>“蓝牙”中配对后会出现在那里。\n\n如果选取iPhone自带扬声器后显示器黑屏，请改为选取显示器或耳机播放声音，并[发送反馈](expanseos://guide/contact-support)。\n\n## 音量无法改变\n\n如果声音菜单提示音量在显示器上设置，请使用显示器或电视的按钮或遥控器。通过HDMI连接时，音量由显示器控制，iPhone的按钮无法改变它。\n\n## 没有声音\n\n- 检查显示器是否带扬声器。许多显示器没有。如果没有，请使用耳机或连接扬声器。\n- 检查显示器或电视没有静音。\n- 检查视频或网站本身没有静音。\n\n## “此页面已停止运行”\n\n该页面占用内存过多或遇到了问题。iOS限制每个网页可使用的内存，超出的页面会被停止。\n\n1. 点按“**重新载入**”。\n2. 如果再次发生，请关闭不需要的其他标签页和窗口，然后重新载入页面。\n3. 如果页面仍然负担过重，请关闭不需要的扩展。\n\n## 视频卡顿\n\n- 在视频播放器中选取较低画质。\n- 如果使用AirPlay，请尝试线缆。\n- 如果iPhone发热，请让它降温。温度过高时iOS会降低其速度。\n\n::: more\n另请参阅：[浏览网页](expanseos://guide/browse-the-web)、[电池、充电和发热](expanseos://guide/battery-charging-and-heat)\n:::\n"
   },

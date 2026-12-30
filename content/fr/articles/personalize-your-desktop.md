@@ -2,6 +2,7 @@
 title: Personnaliser le bureau
 summary: Changer l’arrière-plan, les couleurs, les icônes et le Dock.
 tags: [fond d’écran, arrière-plan, mode sombre, mode clair, couleur d’accentuation, thème, icônes, wallpaper]
+apps: [com.pocketdesktop.system]
 ---
 
 L’essentiel de l’apparence se règle à deux endroits : [Écran et apparence](expanseos://settings/display) et [Bureau et Dock](expanseos://settings/desktopDock).

@@ -2,6 +2,7 @@
 title: Mude a resolução e o tamanho
 summary: Deixe o texto maior ou menor e corrija uma imagem que não cabe.
 tags: [escala, zoom, tamanho do texto, letra pequena, overscan, ultrawide, 4k, esticado, cortado, resolução]
+apps: [com.pocketdesktop.system]
 ---
 
 Para deixar menus, botões e texto maiores ou menores, abra [Monitor e Aparência](expanseos://settings/display) e escolha um tamanho em **Tamanho da Interface**.

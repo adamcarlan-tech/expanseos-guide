@@ -174,6 +174,9 @@
     "coupé",
     "rogné"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "Pour agrandir ou réduire les menus, les boutons et le texte, ouvrez [Écran et apparence](expanseos://settings/display) et choisissez une taille sous **Taille de l’interface**.\n\n## Tout agrandir ou réduire\n\n**Taille de l’interface** ne modifie que les commandes et le texte du bureau. Pour mettre tout à l’échelle, pages web comprises :\n\n1. Ouvrez [Écran et apparence](expanseos://settings/display).\n2. Sous **Réglages avancés**, repérez **Échelle de l’écran**.\n3. Modifiez **Échelle**. ExpanseOS la mémorise pour cet écran.\n\nVous pouvez aussi modifier les deux depuis votre iPhone. Touchez la roue dentée.\n\n## Modifier la résolution\n\n1. Ouvrez [Écran et apparence](expanseos://settings/display).\n2. Sous **Écran**, choisissez une taille à côté de **Résolution**. Ce menu apparaît quand votre écran propose plusieurs tailles.\n3. Cliquez sur **Conserver** si l’image est correcte. Si vous ne faites rien, l’ancienne résolution revient après 15 secondes.\n\nL’iPhone envoie jusqu’à la 4K. Les iPhone avec port Lightning envoient jusqu’à 1080p.\n\n> iOS peut proposer une taille que votre écran n’adopte pas ensuite. Si rien ne change, choisissez-en une autre.\n\n## Les bords sont coupés\n\nCertains téléviseurs rognent l’image. Sous **Marge de surbalayage**, augmentez **Marge de sécurité** jusqu’à voir tout le bureau.\n\n## L’image paraît étirée sur un écran ultralarge\n\nL’iPhone envoie une image pas plus large que 16:9 ; un écran ultralarge l’étire donc. C’est une limite d’iOS. Vous pouvez y remédier de deux façons :\n\n- Sous **Forme du moniteur**, choisissez la forme de votre écran. Le bureau le remplit avec les bonnes proportions, mais le texte et les images sont un peu moins nets.\n- Dans le menu de l’écran lui-même, réglez le format sur 16:9. L’image est plus nette, avec des bandes noires sur les côtés.\n"
   },
   {
@@ -336,6 +339,9 @@
     "icônes",
     "wallpaper"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "L’essentiel de l’apparence se règle à deux endroits : [Écran et apparence](expanseos://settings/display) et [Bureau et Dock](expanseos://settings/desktopDock).\n\n::: columns photo circle.lefthalf.filled\n## Changer l’arrière-plan\n\n1. Faites un clic droit sur le bureau et choisissez **Changer d’arrière-plan…**.\n2. Cliquez sur une image pour l’afficher en aperçu sur votre écran.\n3. Cliquez sur **Appliquer** pour la garder, ou sur **Annuler** pour revenir en arrière.\n\nPour utiliser votre propre image, cliquez sur **Ajouter depuis Photos…** ou **Ajouter depuis Fichiers…**. Photos s’ouvre sur votre iPhone ; choisissez-y l’image. **Remplir** et **Ajuster** déterminent sa disposition à l’écran.\n\n## Choisir sombre ou clair\n\n1. Ouvrez [Écran et apparence](expanseos://settings/display).\n2. À côté de **Mode**, choisissez **Sombre**, **Clair** ou **Auto**. Auto suit votre iPhone.\n3. Choisissez une **Couleur d’accentuation** pour les boutons et les sélections.\n\nL’arrière-plan a son propre réglage **Apparence** dans Bureau et Dock ; vous pouvez donc garder une image sombre avec des fenêtres claires.\n:::\n\n## Organiser les icônes du bureau\n\nFaites un clic droit sur le bureau pour :\n\n- Ranger les icônes avec **Ranger**\n- Les organiser par nom ou par type\n- Activer ou désactiver **Aligner sur la grille**\n- Les masquer avec **Masquer les raccourcis du bureau**\n\nLa taille des icônes, celle des étiquettes et l’espacement se règlent dans [Bureau et Dock](expanseos://settings/desktopDock).\n\n## Ajouter un élément au bureau\n\nFaites un clic droit sur une app dans le Dock ou le Launcher, ou sur un fichier dans Fichiers, et choisissez **Ajouter au bureau**. Pour l’enlever, faites un clic droit dessus et choisissez **Retirer du bureau**. L’app ou le fichier n’est pas supprimé.\n\n::: more\nVoir aussi : [Utiliser le Launcher et le Dock](expanseos://guide/launcher-and-dock), [Modifier la résolution et la taille](expanseos://guide/resolution-and-size)\n:::\n"
   },
   {
@@ -429,6 +435,32 @@
    "body": "Ouvrez [Notes](expanseos://app/com.pocketdesktop.text), appuyez sur **⌘N** (Win+N), puis tapez. Votre note s’enregistre toute seule.\n\n## Mettre une note en forme\n\nSélectionnez du texte, puis utilisez le menu **Format** ou un raccourci :\n\n- **Gras**, *italique* et souligné : **⌘B**, **⌘I**, **⌘U** (Win+B, Win+I, Win+U)\n- Titres : **⌘1**, **⌘2**, **⌘3**, et **⌘0** pour le texte normal\n- Liste à cocher : **⇧⌘L** (Maj+Win+L)\n- Lien : **⌘K** (Win+K)\n\nPour ajouter une image ou un fichier, choisissez **Insérer une image/pièce jointe…**.\n\n## Garder ses notes en ordre\n\nFaites un clic droit sur une note pour l’épingler en haut, la renommer, la dupliquer ou la supprimer. Les dossiers sont dans la barre latérale.\n\nLes notes supprimées restent dans la Corbeille jusqu’à ce que vous les effaciez. Ouvrez la Corbeille dans Notes pour en restaurer une.\n\n::: columns iphone laptopcomputer\n## Utiliser vos notes sur votre iPhone\n\n- **Sans écran :** ouvrez ExpanseOS sur votre iPhone pour lire et écrire les mêmes notes.\n- **Avec le moniteur connecté :** choisissez **Modifier sur l’iPhone** pour continuer la note sur l’écran de l’iPhone.\n\n## Utiliser vos notes sur un Mac\n\nGardez le dossier ExpanseOS dans iCloud Drive ([réglages Stockage](expanseos://settings/storage)). Vos notes sont alors de simples fichiers texte dans iCloud Drive, dans **ExpanseOS › Notes**. Ouvrez-les dans n’importe quel éditeur de texte.\n:::\n\n## Vos notes Apple\n\niOS ne laisse pas les autres apps lire les Notes de l’iPhone ; elles n’apparaissent donc pas ici. Pour y accéder, ouvrez [icloud.com/notes](https://www.icloud.com/notes) dans Web et connectez-vous avec votre compte Apple. Les modifications que vous y faites se synchronisent avec votre iPhone.\n"
   },
   {
+   "id": "viewer",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.pdf",
+   "title": "Ouvrir et annoter des PDF et des images",
+   "summary": "Lire, annoter, remplir et enregistrer des PDF et des images dans Visionneuse.",
+   "tags": [
+    "visionneuse",
+    "PDF",
+    "image",
+    "photo",
+    "annotation",
+    "annoter",
+    "signer",
+    "formulaire",
+    "surligner",
+    "rogner",
+    "pivoter",
+    "redimensionner",
+    "exporter",
+    "mot de passe",
+    "aperçu"
+   ],
+   "app": "com.pocketdesktop.pdf",
+   "body": "Double-cliquez sur un PDF ou une image dans [Fichiers](expanseos://app/com.pocketdesktop.files), ou ouvrez [Visionneuse](expanseos://app/com.pocketdesktop.pdf) et appuyez sur **⌘O** (Win+O).\n\n## Lire\n\n- **Chercher du texte dans un PDF :** appuyez sur **⌘F** (Win+F).\n- **Aller à une page :** appuyez sur **⌥⌘G** (Alt+Win+G).\n- **Zoomer :** appuyez sur **⌘+** ou **⌘-** (Win+plus ou Win+moins). **⌘0** (Win+0) affiche la taille réelle.\n- **Vignettes, plan, page simple ou défilement continu :** choisissez-les dans le menu **Présentation**.\n\nSi un PDF est protégé par un mot de passe, saisissez-le et cliquez sur **Déverrouiller**.\n\n## Annoter\n\nAppuyez sur **⇧⌘A** (Maj+Win+A) pour afficher la barre d’outils d’annotation. Vous pouvez dessiner, surligner, ajouter des traits, des formes et du texte et, dans un PDF, des commentaires. Pour remplir un formulaire PDF, cliquez sur un champ et tapez. **Surligner les champs de formulaire**, dans le menu **Présentation**, montre où ils se trouvent.\n\n## Modifier une image\n\nUtilisez le menu **Outils** :\n\n- **Rogner :** appuyez sur **⌘K** (Win+K), faites glisser le cadre, puis appuyez sur **Retour**.\n- **Pivoter :** appuyez sur **⌘L** ou **⌘R** (Win+L ou Win+R).\n- **Redimensionner :** choisissez **Ajuster la taille…**.\n- **Détails :** choisissez **Afficher les informations**.\n\nCertaines images, comme les GIF animés, peuvent seulement être affichées.\n\n## Enregistrer\n\nAppuyez sur **⌘S** (Win+S) pour enregistrer, ou sur **⇧⌘S** (Maj+Win+S) pour enregistrer une copie. Pour enregistrer une image dans un autre format, choisissez **Exporter…** dans le menu **Fichier**.\n\n::: more\nPour montrer un PDF à un public, consultez [Présenter des diapositives](expanseos://guide/present-slides).\n:::\n"
+  },
+  {
    "id": "office-documents",
    "section": "apps",
    "symbol": "doc.text",
@@ -472,6 +504,9 @@
     "projecteur"
    ],
    "app": "com.pocketdesktop.office",
+   "apps": [
+    "com.pocketdesktop.pdf"
+   ],
    "body": "Vos diapositives remplissent l’écran, et celui de l’iPhone affiche vos notes et la diapositive suivante.\n\n1. Ouvrez un fichier PowerPoint ou Keynote depuis [Fichiers](expanseos://app/com.pocketdesktop.files). Il s’ouvre dans Présentations.\n2. Choisissez **Présentation › Présenter depuis le début** (**⇧⌘Return**, Maj+Win+Entrée). Pour commencer à la diapositive actuelle, appuyez sur **⌥⌘Return** (Alt+Win+Entrée).\n3. Pour arrêter, appuyez sur **Esc**, ou terminez la présentation sur votre iPhone.\n\nLes PDF fonctionnent de la même façon. Ouvrez-en un dans Visionneuse et choisissez **Présenter depuis le début**. Les PDF n’ont pas de notes du présentateur.\n\n## Contrôler la présentation\n\n| Pour | Sur l’écran de l’iPhone | Sur un clavier |\n|---|---|---|\n| Diapositive suivante | Balayez vers la gauche | **→** ou **Espace** |\n| Diapositive précédente | Balayez vers la droite | **←** |\n| Écran noir | Touchez **Noir** | **B** |\n| Aller à une diapositive | | Tapez son numéro, puis **Retour** |\n\nVotre iPhone affiche aussi un minuteur. Agrandissez ou réduisez les notes avec les deux boutons de taille du texte.\n\nPour montrer quelque chose sur la diapositive, touchez le bouton du pointeur sur votre iPhone. L’iPhone devient un trackpad jusqu’à ce que vous reveniez à la vue du présentateur.\n\n## Bon à savoir\n\n- Les notifications masquent leur contenu pendant la présentation. Vous pouvez changer cela dans [Notifications](expanseos://settings/notifications).\n- Dans les fichiers Keynote, les tableaux et les graphiques qui se construisent par étapes apparaissent entiers.\n- Les fichiers Keynote protégés par un mot de passe ne peuvent pas être ouverts. Retirez d’abord le mot de passe dans Keynote.\n\n::: more\nPour modifier une présentation, consultez [Ouvrir et modifier des documents Office](expanseos://guide/office-documents).\n:::\n"
   },
   {
@@ -494,7 +529,81 @@
     "autorisation",
     "invitation"
    ],
+   "apps": [
+    "com.pocketdesktop.calendar",
+    "com.pocketdesktop.reminders",
+    "com.pocketdesktop.contacts"
+   ],
    "body": "Ces trois apps affichent ce qui se trouve déjà sur votre iPhone. Ce que vous modifiez ici change aussi sur votre iPhone.\n\nLa première fois que vous ouvrez chaque app, cliquez sur **Continuer** et autorisez l’accès sur l’écran de votre iPhone.\n\n## Calendrier\n\nOuvrez [Calendrier](expanseos://app/com.pocketdesktop.calendar) pour voir vos calendriers iCloud, Google, Exchange et autres.\n\n::: cards 2 calendar.badge.plus arrow.up.and.down.and.arrow.left.and.right calendar 1.square\n- **Ajouter un événement :** double-cliquez sur une heure, ou appuyez sur **⌘N** (Win+N).\n- **Déplacer un événement :** faites-le glisser.\n- **Changer la présentation :** appuyez sur **⌘1** à **⌘4** (Win+1 à Win+4).\n- **Aller à aujourd’hui :** appuyez sur **⌘T** (Win+T).\n:::\n\nLes invitations se font sur votre iPhone. ExpanseOS enregistre d’abord l’événement, puis vous ajoutez les personnes sur l’iPhone.\n\n## Rappels\n\nOuvrez [Rappels](expanseos://app/com.pocketdesktop.reminders) pour voir vos listes.\n\n- **Ajouter un rappel :** appuyez sur **⌘N** (Win+N).\n- **Ajouter une date, une répétition ou une priorité :** sélectionnez le rappel et appuyez sur **⌘I** (Win+I) pour voir ses détails.\n- **Terminer un rappel :** appuyez sur **⌘Return** (Win+Entrée).\n\n## Contacts\n\nOuvrez [Contacts](expanseos://app/com.pocketdesktop.contacts) pour chercher, ajouter, modifier et supprimer des contacts, et les regrouper dans des listes.\n\nLes appels et les messages se poursuivent sur votre iPhone. Cliquez sur **Appeler** ou **Message**, puis terminez sur l’écran de l’iPhone.\n\nSupprimer un contact le retire aussi de votre iPhone et des autres appareils qui utilisent le même compte. Cette action est irréversible.\n\n## Si une app n’affiche rien\n\nL’accès est peut-être désactivé. Sur votre iPhone, ouvrez **Réglages › ExpanseOS** et autorisez l’accès complet aux Calendriers, aux Rappels ou aux Contacts.\n"
+  },
+  {
+   "id": "calendar",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calendar",
+   "title": "Organiser son temps avec Calendrier",
+   "summary": "Ajouter, déplacer et retrouver les événements des calendriers de votre iPhone.",
+   "tags": [
+    "calendrier",
+    "agenda",
+    "événement",
+    "rendez-vous",
+    "réunion",
+    "planning",
+    "jour",
+    "semaine",
+    "mois",
+    "liste",
+    "répétition",
+    "alerte",
+    "rappel",
+    "invitation"
+   ],
+   "app": "com.pocketdesktop.calendar",
+   "body": "[Calendrier](expanseos://app/com.pocketdesktop.calendar) affiche les calendriers de votre iPhone, et vos modifications y sont enregistrées.\n\n## Ajouter un événement\n\n- **Rapidement :** double-cliquez sur une heure, ou faites glisser sur les heures voulues. Saisissez un titre et cliquez sur **Ajouter**.\n- **Avec tous les détails :** appuyez sur **⌘N** (Win+N). Définissez le lieu, la répétition, les alertes et le calendrier, puis cliquez sur **Enregistrer**.\n\n## Modifier un événement\n\n- **L’ouvrir :** double-cliquez dessus, ou sélectionnez-le et appuyez sur **⌘E** (Win+E).\n- **Le déplacer :** faites-le glisser. Faites glisser son bord inférieur pour l’allonger ou le raccourcir.\n- **Le copier :** appuyez sur **⌘C** et **⌘V** (Win+C et Win+V), ou sur **⌘D** (Win+D) pour le dupliquer.\n- **Le supprimer :** sélectionnez-le et appuyez sur **⌫** (Retour arrière).\n- **Annuler :** appuyez sur **⌘Z** (Win+Z).\n\n## S’y retrouver\n\n- **Jour, semaine, mois ou liste :** appuyez sur **⌘1** à **⌘4** (Win+1 à Win+4).\n- **Avant ou après :** appuyez sur **⌘←** ou **⌘→** (Win+← ou Win+→). **⌘T** (Win+T) revient à aujourd’hui.\n- **Rechercher :** appuyez sur **⌘F** (Win+F).\n- **Masquer un calendrier :** cliquez dessus dans la barre latérale. Maintenez **⌥** (Alt) en cliquant pour n’afficher que celui-là.\n\n::: more\nPour l’autorisation d’accès et les invitations, consultez [Calendrier, Rappels et Contacts](expanseos://guide/calendar-reminders-contacts).\n:::\n"
+  },
+  {
+   "id": "reminders",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.reminders",
+   "title": "Noter ses tâches dans Rappels",
+   "summary": "Ajouter des rappels, leur donner une date et une priorité, et les cocher.",
+   "tags": [
+    "rappels",
+    "à faire",
+    "tâche",
+    "todo",
+    "liste à cocher",
+    "liste",
+    "échéance",
+    "date limite",
+    "répétition",
+    "priorité",
+    "terminé"
+   ],
+   "app": "com.pocketdesktop.reminders",
+   "body": "[Rappels](expanseos://app/com.pocketdesktop.reminders) affiche les listes de votre iPhone, et vos modifications y sont enregistrées.\n\n## Ajouter et terminer\n\n1. Choisissez une liste dans la barre latérale.\n2. Appuyez sur **⌘N** (Win+N), saisissez le rappel et appuyez sur **Retour**.\n3. Pour le cocher, sélectionnez-le et appuyez sur **⌘Return** (Win+Entrée).\n\nPour créer une liste, appuyez sur **⇧⌘N** (Maj+Win+N).\n\n## Ajouter des détails\n\nSélectionnez d’abord un rappel.\n\n- **Échéance :** appuyez sur **⌘D** (Win+D).\n- **Notes, heure et répétition :** appuyez sur **⌘I** (Win+I) pour afficher ses détails.\n- **Priorité :** appuyez sur **⌥1**, **⌥2** ou **⌥3** (Alt+1, 2 ou 3) pour basse, moyenne ou haute. **⌥0** (Alt+0) la retire.\n- **Autre liste :** faites un clic droit dessus et choisissez **Déplacer vers la liste**.\n\n## Voir ce qui est à faire\n\nAppuyez sur **⌘1** à **⌘4** (Win+1 à Win+4) pour **Aujourd’hui**, **Planifiés**, **Tout** et **Terminés**. Pour chercher, appuyez sur **⌘F** (Win+F).\n\n## Corriger une erreur\n\nAppuyez sur **⌘Z** (Win+Z) pour annuler. Vous pouvez aussi couper, copier et coller des rappels, ou les supprimer avec **⌫** (Retour arrière).\n\n::: more\nPour l’autorisation d’accès à vos rappels, consultez [Calendrier, Rappels et Contacts](expanseos://guide/calendar-reminders-contacts).\n:::\n"
+  },
+  {
+   "id": "contacts",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.contacts",
+   "title": "Gérer ses contacts",
+   "summary": "Trouver des personnes, modifier leur fiche et leur écrire ou les appeler.",
+   "tags": [
+    "contacts",
+    "carnet d’adresses",
+    "personnes",
+    "numéro de téléphone",
+    "e-mail",
+    "appel",
+    "message",
+    "liste",
+    "groupe",
+    "anniversaire",
+    "photo"
+   ],
+   "app": "com.pocketdesktop.contacts",
+   "body": "[Contacts](expanseos://app/com.pocketdesktop.contacts) affiche les contacts de votre iPhone, et vos modifications y sont enregistrées.\n\n## Ajouter et modifier\n\n- **Trouver quelqu’un :** appuyez sur **⌘F** (Win+F) et tapez.\n- **Nouveau contact :** appuyez sur **⌘N** (Win+N).\n- **Modifier une fiche :** sélectionnez la personne et appuyez sur **⌘E** (Win+E). Vous pouvez ajouter une photo, des numéros, des adresses, un anniversaire et plus encore.\n- **Copier une information :** cliquez dessus, puis appuyez sur **⌘C** (Win+C).\n\n## Prendre contact\n\nSélectionnez une personne, puis utilisez le menu **Contact** :\n\n- **Nouvel e-mail :** **⇧⌘E** (Maj+Win+E)\n- **Message sur l’iPhone :** **⇧⌘M** (Maj+Win+M)\n- **Appeler sur l’iPhone :** **⇧⌘C** (Maj+Win+C)\n\nVous pouvez aussi choisir **Ouvrir le site web** ou **Afficher l’adresse sur la carte**.\n\n## Créer des listes\n\nChoisissez **Nouvelle liste…** dans le menu **Fichier**. Faites un clic droit sur un contact et choisissez **Listes** pour l’ajouter à une liste. Maintenez **⌘** (Win) en cliquant pour sélectionner plusieurs personnes.\n\n## Supprimer\n\nSélectionnez un contact et appuyez sur **⌫** (Retour arrière). Il est aussi retiré de votre iPhone et des autres appareils qui utilisent le même compte, et cette action est irréversible.\n\n::: more\nPour l’autorisation d’accès à vos contacts, consultez [Calendrier, Rappels et Contacts](expanseos://guide/calendar-reminders-contacts).\n:::\n"
   },
   {
    "id": "photos-and-media",
@@ -515,7 +624,123 @@
     "live photo",
     "albums"
    ],
+   "apps": [
+    "com.pocketdesktop.photos",
+    "com.pocketdesktop.media"
+   ],
    "body": "## Voir vos photos\n\n1. Ouvrez [Photos](expanseos://app/com.pocketdesktop.photos) et cliquez sur **Continuer**.\n2. Sur l’écran de votre iPhone, choisissez de partager toutes les photos ou seulement certaines.\n3. Double-cliquez sur une photo pour la voir en grand. Utilisez **←** et **→** pour passer à la suivante.\n\nRien n’est copié ni envoyé. Les nouvelles photos que vous prenez apparaissent d’elles-mêmes.\n\n::: cards 3 play.rectangle.on.rectangle info.circle photo.on.rectangle\n- **Diaporama :** appuyez sur **⌥⌘S** (Alt+Win+S).\n- **Détails d’une photo :** appuyez sur **⌘I** (Win+I).\n- **Vignettes plus grandes ou plus petites :** appuyez sur **⌘+** ou **⌘-** (Win+plus ou Win+moins).\n:::\n\nPhotos se contente d’afficher votre photothèque. Pour modifier ou supprimer une photo, utilisez l’app Photos sur votre iPhone. Pour travailler ici sur une copie d’une photo, ouvrez-la et choisissez **Ouvrir dans Visionneuse** dans le menu **Fichier**.\n\nSi vous n’avez partagé que certaines photos, choisissez **Gérer la sélection…** pour en ajouter. Les albums apparaissent quand vous partagez toutes les photos.\n\n## Lire un fichier vidéo ou audio\n\nDouble-cliquez sur le fichier dans [Fichiers](expanseos://app/com.pocketdesktop.files). Il s’ouvre dans [Lecteur multimédia](expanseos://app/com.pocketdesktop.media), qui lit les fichiers MP4, MOV, M4V, MP3, M4A, WAV et AIFF.\n\n::: cards 2 playpause arrow.up.left.and.arrow.down.right gauge.with.dots.needle.67percent captions.bubble\n- **Lecture ou pause :** appuyez sur **Espace**.\n- **Plein écran :** appuyez sur **⌃⌘F** (Ctrl+Win+F).\n- **Plus vite ou plus lentement :** appuyez sur **⌘]** ou **⌘[** (Win+] ou Win+[).\n- **Sous-titres et langues :** choisissez-les dans le menu **Lecture**, si le fichier en contient.\n:::\n\nPour les services de streaming, utilisez [Web](expanseos://app/com.pocketdesktop.web) ou une [app web](expanseos://guide/web-apps). Si la lecture échoue, consultez [Problèmes de vidéo et de son](expanseos://guide/video-and-sound).\n"
+  },
+  {
+   "id": "photos",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.photos",
+   "title": "Parcourir ses photos",
+   "summary": "Trouver, agrandir et faire défiler les photos de votre iPhone sur le moniteur.",
+   "tags": [
+    "photos",
+    "images",
+    "albums",
+    "favoris",
+    "vidéos",
+    "captures d’écran",
+    "diaporama",
+    "zoom",
+    "live photo",
+    "panorama"
+   ],
+   "app": "com.pocketdesktop.photos",
+   "body": "[Photos](expanseos://app/com.pocketdesktop.photos) affiche la photothèque de votre iPhone.\n\n## Trouver une photo\n\n- **Barre latérale :** choisissez toute la photothèque, **Favoris**, un type de contenu comme **Vidéos** ou **Captures d’écran**, ou un album.\n- **Par date :** appuyez sur **⌃⌘2**, **⌃⌘3** ou **⌃⌘4** (Ctrl+Win+2, 3 ou 4) pour regrouper la photothèque par années, mois ou jours. **⌃⌘1** (Ctrl+Win+1) affiche toutes les photos.\n- **Clavier :** déplacez-vous avec les flèches et appuyez sur **Retour** pour ouvrir.\n\n## Regarder de plus près\n\nDouble-cliquez sur une photo pour l’ouvrir.\n\n- **Suivante ou précédente :** appuyez sur **←** ou **→**.\n- **Zoomer :** appuyez sur **⌘+** ou **⌘-** (Win+plus ou Win+moins). **⌘0** (Win+0) affiche la taille réelle et **⌘9** (Win+9) adapte à la fenêtre.\n- **Détails :** appuyez sur **⌘I** (Win+I).\n- **Revenir à la photothèque :** appuyez sur **Esc**.\n\n## Lancer un diaporama\n\nAppuyez sur **⌥⌘S** (Alt+Win+S). Appuyez sur **Espace** pour mettre en pause et sur **Esc** pour arrêter. Vous pouvez choisir la durée d’affichage de chaque élément.\n\n::: more\nPour ne partager que certaines photos, et pour travailler sur une copie, consultez [Photos, vidéos et musique](expanseos://guide/photos-and-media).\n:::\n"
+  },
+  {
+   "id": "media-player",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.media",
+   "title": "Lire des vidéos et de l’audio",
+   "summary": "Contrôler la lecture, la vitesse, le son et les sous-titres dans Lecteur multimédia.",
+   "tags": [
+    "lecteur multimédia",
+    "vidéo",
+    "audio",
+    "musique",
+    "film",
+    "MP4",
+    "MOV",
+    "MP3",
+    "sous-titres",
+    "vitesse de lecture",
+    "plein écran",
+    "répéter"
+   ],
+   "app": "com.pocketdesktop.media",
+   "body": "[Lecteur multimédia](expanseos://app/com.pocketdesktop.media) lit les fichiers MP4, MOV, M4V, MP3, M4A, WAV et AIFF. Double-cliquez sur un fichier dans [Fichiers](expanseos://app/com.pocketdesktop.files), ou appuyez sur **⌘O** (Win+O) dans Lecteur multimédia. Vous pouvez aussi prendre une vidéo avec **Choisir dans Photos**.\n\n## Contrôler la lecture\n\n| Raccourci | Clavier Windows | Effet |\n|---|---|---|\n| **Espace** | Espace | Lire ou mettre en pause |\n| **←** et **→** | ← et → | Sauter de 5 secondes |\n| **J** et **L** | J et L | Sauter de 10 secondes |\n| **↑** et **↓** | ↑ et ↓ | Régler le volume |\n| **M** | M | Couper le son |\n| **F** | F | Plein écran |\n| **⌘]** et **⌘[** | Win+] et Win+[ | Plus vite ou plus lentement |\n| **⌘0** | Win+0 | Vitesse normale |\n| **⌘I** | Win+I | Afficher les détails du fichier |\n\n## Répétition, son et sous-titres\n\nLe menu **Lecture** contient **Répéter**. Si un fichier a plusieurs pistes audio ou des sous-titres, choisissez-les aussi dans ce menu.\n\n## Reprendre là où vous en étiez\n\nLecteur multimédia retient où vous en êtes dans un fichier. Les fichiers récents sont dans le menu **Fichier**.\n\n::: more\nSi vous n’entendez rien, consultez [Problèmes de vidéo et de son](expanseos://guide/video-and-sound).\n:::\n"
+  },
+  {
+   "id": "capture",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.capture",
+   "title": "Faire des captures d’écran et enregistrer",
+   "summary": "Capturer le bureau, ou l’enregistrer, ainsi que votre caméra ou votre micro.",
+   "tags": [
+    "capture",
+    "capture d’écran",
+    "enregistrement d’écran",
+    "enregistrer",
+    "caméra",
+    "micro",
+    "mémo vocal",
+    "audio",
+    "compte à rebours",
+    "PNG",
+    "JPEG"
+   ],
+   "app": "com.pocketdesktop.capture",
+   "body": "Ouvrez [Capture](expanseos://app/com.pocketdesktop.capture), ou appuyez sur **⌃⇧⌘5** (Ctrl+Maj+Win+5) pour afficher sa barre d’outils.\n\n## Faire une capture d’écran\n\n- **Tout le bureau :** appuyez sur **⌃⇧⌘3** (Ctrl+Maj+Win+3).\n- **Une zone :** appuyez sur **⌃⇧⌘4** (Ctrl+Maj+Win+4) et faites glisser. Appuyez sur **Espace** pour choisir plutôt une fenêtre.\n\nLes captures sont enregistrées dans **Sur mon iPhone › ExpanseOS › Captures d’écran**. Dans **Options**, vous pouvez choisir un autre dossier, le format PNG ou JPEG, inclure le pointeur ou choisir **Vérifier avant d’enregistrer**.\n\n## Enregistrer le bureau\n\n1. Dans la barre d’outils, choisissez **Enregistrer l’écran**, **Enregistrer la fenêtre** ou **Enregistrer la zone sélectionnée**.\n2. Dans **Options**, choisissez un micro et un compte à rebours si vous en voulez.\n3. Cliquez sur **Enregistrer**.\n4. Pour arrêter, appuyez sur **⌃⌘Esc** (Ctrl+Win+Esc).\n\n## Enregistrer avec la caméra ou le micro\n\nChoisissez **Caméra** ou **Audio** dans la barre d’outils, cliquez sur **Ouvrir Caméra** ou **Ouvrir Audio**, puis choisissez **Démarrer l’enregistrement** dans le menu **Enregistrement**. Autorisez l’accès sur l’écran de votre iPhone quand il le demande.\n\n## Sauvegarder un enregistrement\n\nUn enregistrement terminé s’ouvre dans Lecteur multimédia et n’est pas encore sauvegardé. Choisissez **Enregistrer…**, ou **Supprimer…** si vous n’en voulez pas.\n\n> Un enregistrement s’arrête si ExpanseOS passe en arrière-plan ou si l’écran est déconnecté. Ce qui a été enregistré est conservé.\n"
+  },
+  {
+   "id": "calculator",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calculator",
+   "title": "Calculer et convertir des unités",
+   "summary": "Calculs simples et scientifiques, conversion d’unités et historique de vos résultats.",
+   "tags": [
+    "calculette",
+    "calculatrice",
+    "calcul",
+    "maths",
+    "somme",
+    "scientifique",
+    "convertir",
+    "unités",
+    "longueur",
+    "poids",
+    "température",
+    "taille de données",
+    "pourcentage",
+    "historique"
+   ],
+   "app": "com.pocketdesktop.calculator",
+   "body": "Ouvrez [Calculette](expanseos://app/com.pocketdesktop.calculator) et tapez. Appuyez sur **Retour** pour obtenir le résultat.\n\n## Choisir un mode\n\n- **Basique :** **⌘1** (Win+1)\n- **Scientifique :** **⌘2** (Win+2). Appuyez sur **⌘R** (Win+R) pour passer des degrés aux radians.\n- **Conversion :** **⌘3** (Win+3)\n\n## Convertir des unités\n\nConvertissez des longueurs, des surfaces, des volumes, des masses, des températures, des vitesses et des tailles de données. Appuyez sur **⌘F** (Win+F) pour chercher une unité, et sur **⇧⌘S** (Maj+Win+S) pour intervertir les deux unités. **Haute précision**, dans le menu **Présentation**, affiche plus de chiffres.\n\n## Utiliser l’historique\n\nAppuyez sur **⌘Y** (Win+Y) pour afficher ou masquer l’historique. Faites un clic droit sur une ligne et choisissez **Utiliser le résultat** ou **Utiliser l’expression** pour la réutiliser. **Effacer l’historique…** est dans le menu **Édition**.\n\n## Copier et coller\n\n- **Copier le résultat :** **⌘C** (Win+C)\n- **Copier l’expression :** **⇧⌘C** (Maj+Win+C)\n- **Coller :** **⌘V** (Win+V)\n\nPour un calcul rapide, vous pouvez aussi le taper dans le [Launcher](expanseos://launcher).\n"
+  },
+  {
+   "id": "clock",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.clock",
+   "title": "Horloge mondiale, chronomètre et minuteurs",
+   "summary": "Voir l’heure dans d’autres villes, chronométrer ou lancer un compte à rebours.",
+   "tags": [
+    "horloge",
+    "heure",
+    "horloge mondiale",
+    "fuseau horaire",
+    "ville",
+    "chronomètre",
+    "tour",
+    "minuteur",
+    "compte à rebours",
+    "sonnerie"
+   ],
+   "app": "com.pocketdesktop.clock",
+   "body": "[Horloge](expanseos://app/com.pocketdesktop.clock) a trois vues. Passez de l’une à l’autre avec **⌘1**, **⌘2** et **⌘3** (Win+1, 2 et 3).\n\n## Horloge mondiale\n\nAppuyez sur **⌘N** (Win+N), tapez le nom d’une ville ou d’un pays et choisissez-le. Faites glisser une ville pour changer l’ordre. Faites un clic droit sur une ville pour la déplacer ou la retirer.\n\n## Chronomètre\n\n- **Démarrer ou arrêter :** appuyez sur **Espace**.\n- **Tour :** appuyez sur **L** pendant qu’il tourne.\n- **Réinitialiser :** appuyez sur **R** quand il est arrêté.\n\n## Minuteurs\n\n1. Ouvrez **Minuteurs**.\n2. Cliquez sur une durée préréglée, de 1 minute à 1 heure, ou choisissez **Personnalisé…** (**⌘N**, Win+N) et saisissez la durée.\n3. Choisissez le son sous **À la fin du minuteur**.\n\nVous pouvez lancer plusieurs minuteurs. Vous pouvez aussi fermer la fenêtre Horloge : ExpanseOS vous prévient quand même à la fin d’un minuteur.\n\nPour afficher l’heure dans la barre des menus au format 12 ou 24 heures, ouvrez les [réglages Date et heure](expanseos://settings/dateTime).\n"
   },
   {
    "id": "terminal",
@@ -561,6 +786,31 @@
    ],
    "app": "com.pocketdesktop.taskmanager",
    "body": "Si votre iPhone est chaud ou si la batterie se vide vite, repérez la fenêtre la plus active dans le [Gestionnaire des tâches](expanseos://app/com.pocketdesktop.taskmanager) et fermez-la ou rechargez-la.\n\n1. Ouvrez le Gestionnaire des tâches.\n2. Choisissez **Présentation › Trier par impact énergétique**. Les fenêtres les plus actives sont en haut.\n3. Faites un clic droit sur la fenêtre et choisissez **Recharger**. Cela règle souvent le cas d’une page web trop active.\n4. Toujours aussi active ? Faites de nouveau un clic droit et choisissez **Fermer la fenêtre**. Si elle ne répond pas, choisissez **Forcer à quitter…**.\n\n## Que signifient les chiffres\n\n- **La chaleur, la batterie et le processeur du téléphone** sont exacts.\n- **L’impact énergétique** de chaque fenêtre est une estimation, car iOS ne communique pas la consommation exacte de chaque page.\n- **La réception et l’envoi** indiquent le débit réseau de tout votre iPhone, pas seulement d’ExpanseOS.\n- **En sommeil** signifie qu’une page web se repose pour économiser la mémoire. Elle se réveille quand vous ouvrez sa fenêtre.\n\n## Une app est bloquée\n\nVous n’avez pas besoin du Gestionnaire des tâches pour cela. Appuyez sur **⌥⌘Esc** (Alt+Win+Esc), choisissez l’app et forcez-la à quitter.\n\n::: more\nPour économiser davantage d’énergie, consultez [Batterie, charge et chaleur](expanseos://guide/battery-charging-and-heat).\n:::\n"
+  },
+  {
+   "id": "system-settings",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.system",
+   "title": "Modifier les réglages dans Système",
+   "summary": "Trouver le réglage voulu pour l’écran, le pointeur, le clavier, le son, le verrouillage et plus.",
+   "tags": [
+    "système",
+    "réglages système",
+    "réglages",
+    "paramètres",
+    "préférences",
+    "options",
+    "panneau de configuration",
+    "format de l’heure",
+    "fuseau horaire",
+    "orthographe",
+    "défilement",
+    "confidentialité",
+    "autorisations",
+    "stockage"
+   ],
+   "app": "com.pocketdesktop.system",
+   "body": "Choisissez **Réglages Système…** dans le menu ExpanseOS, ou ouvrez [Système](expanseos://app/com.pocketdesktop.system). Choisissez une rubrique dans la barre latérale ou dans le menu **Présentation**.\n\nVous pouvez aussi taper ce que vous voulez changer, par exemple *mode sombre*, dans le [Launcher](expanseos://launcher).\n\n## Où trouver quoi\n\n| Réglages | Ce que vous y changez |\n|---|---|\n| [Écran et apparence](expanseos://settings/display) | Clair ou sombre, couleur d’accentuation, taille du texte et des commandes, forme de l’écran |\n| [Bureau et Dock](expanseos://settings/desktopDock) | Fond d’écran, icônes du bureau, position et taille du Dock |\n| [Saisie et clavier](expanseos://settings/input) | Vitesse du trackpad et de la souris, défilement, orthographe |\n| [Son](expanseos://settings/sound) | Volume et sortie |\n| [Économie d’énergie](expanseos://settings/energy) | Économiseur d’écran, baisse de luminosité de l’iPhone, mise en veille de l’écran |\n| [Date et heure](expanseos://settings/dateTime) | Format 12 ou 24 heures, fuseau horaire |\n| [Notifications](expanseos://settings/notifications) | Bannières, périodes de silence, notifications des apps de l’iPhone |\n| [Code et sécurité](expanseos://settings/security) | Code du bureau, verrouillage, mots de passe enregistrés |\n| [Confidentialité](expanseos://settings/privacy) | Ce que les apps peuvent utiliser |\n| [Stockage](expanseos://settings/storage) | Espace utilisé, recherche de fichiers, emplacement des nouveaux fichiers |\n| [Sauvegarde](expanseos://settings/backup) | Sauvegarder et restaurer ExpanseOS |\n\n::: more\nVoir aussi : [Personnaliser le bureau](expanseos://guide/personalize-your-desktop), [Modifier la résolution et la taille](expanseos://guide/resolution-and-size), [Verrouiller le bureau et définir un code](expanseos://guide/lock-and-passcode), [Sauvegarder et restaurer](expanseos://guide/backup-and-restore)\n:::\n"
   },
   {
    "id": "browse-the-web",
@@ -739,6 +989,9 @@
     "WhatsApp",
     "Afficher sur le moniteur"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "ExpanseOS peut afficher les notifications que reçoit votre iPhone, comme les nouveaux messages et les codes de connexion. Il utilise pour cela une automatisation de l’app Raccourcis d’Apple, à configurer une seule fois. Il vous faut iOS 27 ou ultérieur.\n\n## Configurer Messages\n\n1. Sur le moniteur, ouvrez les [réglages Notifications](expanseos://settings/notifications). Sous **Apps iPhone**, cliquez sur **Comment configurer**. **Voir la vidéo** montre les étapes.\n2. Cliquez sur **Obtenir le raccourci**. Sur votre iPhone, touchez **Ajouter ce raccourci**.\n3. Dans Raccourcis, revenez à **Bibliothèque** et touchez **Automatisation**.\n4. Activez l’interrupteur de la nouvelle automatisation.\n\nSi Raccourcis demande d’autoriser le raccourci à accéder à Messages, touchez **Toujours autoriser**.\n\n## Configurer une autre app\n\nCréez une automatisation par app.\n\n1. Dans Raccourcis sur votre iPhone, ouvrez **Automatisation** et touchez le bouton d’ajout.\n2. Choisissez **Notification**, puis une seule app.\n3. Activez **Exécuter immédiatement**, puis touchez **Suivant**.\n4. Choisissez **Nouvelle automatisation vide**.\n5. Ajoutez l’action **Afficher sur le moniteur**.\n6. Attribuez à **App**, **Titre**, **Corps**, **Expéditeur** et **Destinataires** les valeurs correspondantes de la notification.\n7. Touchez **Terminé**.\n\nL’app apparaît ensuite sous **Apps iPhone** après sa première notification. Cliquez dessus à cet endroit pour changer l’apparence de ses notifications ou les désactiver.\n\n## Lire et ouvrir une notification\n\nCliquez sur une notification pour la déplier et lire tout son texte. **Copier** copie le texte. **Ouvrir dans** suivi du nom de l’app ouvre l’app.\n\n- Si vous avez installé le même service comme app web dans ExpanseOS, c’est elle qui s’ouvre sur le moniteur. Sinon, l’app s’ouvre sur votre iPhone, et le moniteur affiche l’écran de l’iPhone jusqu’à ce que vous reveniez à ExpanseOS.\n- Avec le raccourci Messages prêt à l’emploi, un message s’ouvre dans sa propre conversation. Si ExpanseOS doit rechercher l’expéditeur, votre iPhone demande une fois l’accès à vos contacts.\n- Tant que le même service est ouvert dans ExpanseOS et autorisé à envoyer des notifications, vous ne voyez que sa propre notification, sans doublon venant de l’iPhone.\n\nPour les apps autres que Messages, iOS ne transmet que les 256 premiers caractères. Ouvrez l’app pour lire la suite.\n\n## Utiliser un code de connexion\n\nUne notification contenant un code a un bouton **Remplir** quand un champ de code est sélectionné sur une page web. Sinon, elle a **Copier le code**. La notification disparaît au bout de 3 minutes.\n\n## Si rien ne s’affiche sur le moniteur\n\n- Vérifiez que l’automatisation est activée dans Raccourcis et réglée sur **Exécuter immédiatement**.\n- Vérifiez que les champs d’**Afficher sur le moniteur** sont remplis.\n- Dans les [réglages Notifications](expanseos://settings/notifications), vérifiez que **Silence** est désactivé et que l’app n’est pas désactivée.\n- Gardez votre bureau sur le moniteur. Les notifications arrivées quand il n’y est pas ne sont pas affichées ensuite.\n\nExpanseOS n’enregistre pas les notifications de l’iPhone. Elles disparaissent à sa fermeture.\n"
   },
   {
@@ -780,6 +1033,9 @@
     "verrouillage automatique",
     "code oublié"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "Appuyez sur **⌥⌘L** (Alt+Win+L), ou choisissez **Verrouiller maintenant** dans le menu ExpanseOS en haut à gauche de la barre des menus.\n\nPour déverrouiller, saisissez le code du bureau sur le moniteur. Si vous n’en avez pas défini, choisissez **Déverrouiller avec l’iPhone** et confirmez avec Face ID ou le code de votre iPhone.\n\n## Définir un code\n\nLe code du bureau comporte six chiffres. Il est distinct du code de votre iPhone, mais votre iPhone doit d’abord en avoir un.\n\n1. Ouvrez les [réglages Code et sécurité](expanseos://settings/security).\n2. Cliquez sur **Définir le code…** et confirmez sur votre iPhone.\n3. Saisissez six chiffres, puis saisissez-les de nouveau.\n\nLe même code sert sur le moniteur à afficher et à remplir vos mots de passe enregistrés.\n\n## Verrouiller automatiquement\n\nLe verrouillage automatique est désactivé tant que vous ne l’avez pas choisi, pendant la configuration ou dans les [réglages Code et sécurité](expanseos://settings/security) :\n\n- **Verrouiller en cas d’inactivité** verrouille au bout de 1, 5 ou 15 minutes, ou 1 heure. Il n’y a pas de verrouillage pendant une vidéo en plein écran, une présentation ou un enregistrement.\n- **Verrouiller au démarrage de l’économiseur d’écran ou à la mise en veille de l’écran.**\n- **Verrouiller à la connexion d’un écran.**\n\nSi vous débranchez l’écran pendant que le bureau est verrouillé, il le reste à la reconnexion.\n\nVous pouvez aussi choisir ce qu’affiche le bureau verrouillé. Les alarmes, les minuteurs et les alertes de batterie apparaissent toujours.\n\n## Si vous oubliez votre code\n\nSur le bureau verrouillé, choisissez **Réinitialiser le code…**. Confirmez votre identité sur votre iPhone, puis choisissez un nouveau code.\n"
   },
   {
@@ -818,6 +1074,9 @@
     "Notes",
     "transfert",
     "backup"
+   ],
+   "apps": [
+    "com.pocketdesktop.system"
    ],
    "body": "ExpanseOS sauvegarde vos réglages, vos bureaux et vos Notes dans iCloud après chaque session, si quelque chose a changé. Il conserve les 5 dernières sauvegardes. Vous devez être connecté à iCloud sur votre iPhone.\n\nDeux choses ne figurent pas dans une sauvegarde :\n\n::: cards 2 key folder\n- **Les mots de passe et les connexions.** Vous vous reconnectez aux sites après une restauration.\n- **Vos autres fichiers.** Si votre dossier ExpanseOS est dans iCloud Drive, ils y sont déjà. S’il est sur cet iPhone, ils sont supprimés si vous supprimez l’app. Pour déplacer le dossier, ouvrez les [réglages Stockage](expanseos://settings/storage) et choisissez **Déplacer vers iCloud…**.\n:::\n\n## Sauvegarder maintenant\n\n1. Ouvrez les [réglages Sauvegarde](expanseos://settings/backup).\n2. Cliquez sur **Sauvegarder maintenant**.\n\nPour enregistrer les sauvegardes dans un dossier plutôt que dans iCloud, cliquez sur **Changer…** au même endroit.\n\n## Restaurer une sauvegarde\n\n1. Ouvrez les [réglages Sauvegarde](expanseos://settings/backup).\n2. Sous **Restaurer**, repérez la sauvegarde voulue et cliquez sur **Restaurer…**.\n3. Vérifiez son contenu, puis cliquez sur **Restaurer**.\n4. Fermez ExpanseOS et rouvrez-le pour terminer.\n\nExpanseOS sauvegarde d’abord ce qui se trouve actuellement sur l’iPhone, pour que vous puissiez revenir en arrière.\n\n## Passer à un nouvel iPhone\n\nConnectez-vous au même compte iCloud, installez ExpanseOS et ouvrez-le. La configuration propose votre dernière sauvegarde iCloud. Choisissez **Restaurer**.\n\nSi la configuration ne la propose pas, par exemple après une réinstallation de l’app, terminez la configuration et restaurez depuis les [réglages Sauvegarde](expanseos://settings/backup). Vos sauvegardes s’y trouvent toujours.\n"
   },
@@ -973,6 +1232,10 @@
     "vidéo",
     "cette page a cessé de fonctionner",
     "mémoire"
+   ],
+   "apps": [
+    "com.pocketdesktop.web",
+    "com.pocketdesktop.media"
    ],
    "body": "## Le son sort au mauvais endroit\n\n1. Cliquez sur l’icône du son dans la barre des menus.\n2. Cliquez sur **Choisir la sortie…**.\n3. Sur votre iPhone, choisissez où lire le son.\n\nLes écouteurs Bluetooth y apparaissent après avoir été jumelés dans Réglages › Bluetooth sur votre iPhone.\n\nSi le moniteur devient noir après que vous avez choisi le haut-parleur de l’iPhone, choisissez plutôt l’écran ou vos écouteurs pour le son, et [envoyez un commentaire](expanseos://guide/contact-support).\n\n## Le volume ne change pas\n\nSi le menu du son indique que le volume se règle sur l’écran, utilisez les boutons ou la télécommande de votre moniteur ou téléviseur. En HDMI, c’est l’écran qui commande le volume, et les boutons de l’iPhone ne le changent pas.\n\n## Il n’y a pas de son\n\n- Vérifiez que le moniteur a des haut-parleurs. Beaucoup n’en ont pas. Dans ce cas, utilisez des écouteurs ou branchez des haut-parleurs.\n- Vérifiez que le son du moniteur ou du téléviseur n’est pas coupé.\n- Vérifiez que la vidéo ou le site lui-même n’est pas en sourdine.\n\n## « Cette page a cessé de fonctionner »\n\nLa page a utilisé trop de mémoire ou rencontré un problème. iOS limite la mémoire que chaque page web peut utiliser, et arrête une page qui la dépasse.\n\n1. Cliquez sur **Recharger**.\n2. Si cela se reproduit, fermez les autres onglets et fenêtres inutiles, puis rechargez la page.\n3. Si la page reste trop lourde, désactivez les extensions dont vous n’avez pas besoin.\n\n## La vidéo saccade\n\n- Choisissez une qualité inférieure dans le lecteur vidéo.\n- Si vous utilisez AirPlay, essayez un câble.\n- Si votre iPhone est chaud, laissez-le refroidir. iOS le ralentit quand il a trop chaud.\n\n::: more\nVoir aussi : [Naviguer sur le Web](expanseos://guide/browse-the-web), [Batterie, charge et chaleur](expanseos://guide/battery-charging-and-heat)\n:::\n"
   },

@@ -2,6 +2,7 @@
 title: Video ve ses sorunları
 summary: Sesin nereden çıkacağını seçin, ses düzeyini değiştirin ve duran sayfayı yeniden yükleyin.
 tags: [ses, ses yok, ses düzeyi, sessize alma, hoparlör, hoparlor, kulaklık, HDMI, AirPods, çıkış, video, bu sayfa çalışmayı durdurdu, bellek]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## Ses yanlış yerden çıkıyor

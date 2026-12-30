@@ -2,6 +2,7 @@
 title: 个性化桌面
 summary: 更改背景、颜色、图标和程序坞。
 tags: [壁纸, 墙纸, 背景, 深色模式, 暗黑模式, 浅色模式, 强调色, 主题, 图标]
+apps: [com.pocketdesktop.system]
 ---
 
 大部分外观设置集中在两处：“[显示与外观](expanseos://settings/display)”和“[桌面与程序坞](expanseos://settings/desktopDock)”。

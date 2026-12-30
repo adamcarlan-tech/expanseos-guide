@@ -2,6 +2,7 @@
 title: iPhone-meldingen op de monitor
 summary: Toon berichten, inlogcodes en andere meldingen op je bureaublad met de app Opdrachten van Apple.
 tags: [meldingen, notificaties, Berichten, sms, verificatiecode, tweestapsverificatie, 2FA, Opdrachten, Shortcuts, automatisering, WhatsApp, Toon op monitor]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS kan de meldingen tonen die je iPhone ontvangt, zoals nieuwe berichten en inlogcodes. Daarvoor gebruikt het een automatisering in de app Opdrachten van Apple, die je één keer instelt. Je hebt iOS 27 of nieuwer nodig.

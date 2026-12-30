@@ -2,6 +2,7 @@
 title: Backup maken en terugzetten
 summary: Wat er in automatische backups zit, en hoe je ze terugzet op deze iPhone of een nieuwe.
 tags: [backup, back-up, reservekopie, terugzetten, herstellen, iCloud, nieuwe iPhone, opnieuw installeren, instellingen kwijt, Notities, overzetten]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS maakt na elke sessie een backup van je instellingen, bureaubladen en Notities in iCloud, als er iets is veranderd. De laatste 5 backups worden bewaard. Je moet op je iPhone zijn ingelogd bij iCloud.

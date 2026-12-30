@@ -2,6 +2,7 @@
 title: Problèmes de vidéo et de son
 summary: Choisir la sortie du son, régler le volume et recharger une page qui s’est arrêtée.
 tags: [son, audio, volume, muet, sourdine, haut-parleurs, écouteurs, casque, HDMI, AirPods, sortie, vidéo, cette page a cessé de fonctionner, mémoire]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## Le son sort au mauvais endroit

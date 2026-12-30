@@ -2,6 +2,7 @@
 title: Calendario, Promemoria e Contatti
 summary: Vedi e modifica ciò che è già sul tuo iPhone.
 tags: [calendario, promemoria, contatti, evento, appuntamento, cose da fare, rubrica, Google Calendar, Exchange, autorizzazione, invito]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 Queste tre app mostrano ciò che è già sul tuo iPhone. Quando modifichi qualcosa qui, cambia anche sull’iPhone.

@@ -2,6 +2,7 @@
 title: Notifiche dell’iPhone sul monitor
 summary: Usa l’app Comandi Rapidi di Apple per mostrare sulla scrivania messaggi, codici di accesso e altre notifiche.
 tags: [notifiche, Messaggi, SMS, codice di verifica, due fattori, 2FA, Comandi Rapidi, automazione, WhatsApp, Mostra sul monitor]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS può mostrare le notifiche che riceve l’iPhone, come nuovi messaggi e codici di accesso. Usa un’automazione dell’app Comandi Rapidi di Apple che configuri una volta sola. Serve iOS 27 o successivo.

@@ -2,6 +2,7 @@
 title: 备份和恢复
 summary: 自动备份包含什么，以及如何在本机或新iPhone上恢复。
 tags: [备份, 恢复, 还原, iCloud, 换新手机, 重新安装, 设置丢失, 备忘录, 迁移]
+apps: [com.pocketdesktop.system]
 ---
 
 每次使用结束后，如有更改，ExpanseOS会将你的设置、桌面和备忘录备份到iCloud。它保留最近5个备份。你需要在iPhone上登录iCloud。

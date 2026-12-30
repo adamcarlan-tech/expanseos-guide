@@ -2,6 +2,7 @@
 title: Kalender, Erinnerungen, Kontakte
 summary: Ansehen und ändern, was schon auf deinem iPhone ist.
 tags: [Kalender, Erinnerungen, Kontakte, Termin, Ereignis, Aufgaben, To-do, Adressbuch, Google Kalender, Exchange, Berechtigung, Zugriff, Einladung, einladen]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 Diese drei Apps zeigen, was schon auf deinem iPhone ist. Wenn du hier etwas änderst, ändert es sich auch auf deinem iPhone.

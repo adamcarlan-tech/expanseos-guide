@@ -2,6 +2,7 @@
 title: バックアップと復元
 summary: 自動バックアップに含まれるものと、このiPhoneや新しいiPhoneでの復元方法。
 tags: [バックアップ, 復元, リストア, iCloud, 機種変更, 新しいiPhone, 再インストール, 設定が消えた, メモ, 移行, 引き継ぎ]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOSは、変更があった場合、使用後に設定、デスクトップ、メモをiCloudにバックアップします。直近の5回分が保存されます。iPhoneでiCloudにサインインしている必要があります。

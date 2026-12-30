@@ -3,6 +3,7 @@ title: Dia’s presenteren
 summary: Toon PowerPoint-, Keynote- of pdf-dia’s op het scherm, met je notities op de iPhone.
 tags: [presenteren, presentatie, diavoorstelling, PowerPoint, Keynote, PDF, sprekersnotities, presentator, clicker, beamer]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 Je dia’s vullen het scherm en op je iPhone-scherm zie je je notities en de volgende dia.

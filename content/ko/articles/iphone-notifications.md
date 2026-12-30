@@ -2,6 +2,7 @@
 title: 디스플레이에서 iPhone 알림 보기
 summary: Apple의 단축어 앱으로 메시지, 인증 코드 등의 알림을 데스크탑에 표시합니다.
 tags: [알림, 메시지, 문자, 인증 코드, 인증번호, 2단계 인증, 2FA, 단축어, 자동화, WhatsApp, 디스플레이에 표시]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS는 새 메시지와 인증 코드처럼 iPhone이 받는 알림을 표시할 수 있습니다. 한 번 설정하는 Apple 단축어 앱의 자동화를 사용합니다. iOS 27 이상이 필요합니다.

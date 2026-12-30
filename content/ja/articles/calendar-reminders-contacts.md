@@ -2,6 +2,7 @@
 title: カレンダー、リマインダー、連絡先
 summary: iPhoneにあるデータを表示して、変更します。
 tags: [カレンダー, リマインダー, 連絡先, 予定, スケジュール, ToDo, やることリスト, アドレス帳, Googleカレンダー, Exchange, アクセス許可, 招待]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 この3つのAppは、iPhoneにすでにあるデータを表示します。ここで変更すると、iPhone側も変わります。

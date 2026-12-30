@@ -2,6 +2,7 @@
 title: Kalendarz, Przypomnienia i Kontakty
 summary: Przeglądaj i zmieniaj to, co masz już na iPhonie.
 tags: [kalendarz, przypomnienia, kontakty, wydarzenie, spotkanie, zadania, książka adresowa, Google Calendar, Exchange, uprawnienia, zaproszenie]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 Te trzy aplikacje pokazują to, co masz już na iPhonie. Zmiany wprowadzone tutaj pojawią się też na iPhonie.

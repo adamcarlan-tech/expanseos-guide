@@ -2,6 +2,7 @@
 title: Fotos, Videos und Musik
 summary: Fotos deines iPhones durchsehen und Video- und Audiodateien abspielen.
 tags: [Fotos, Bilder, Diashow, Video, Musik, Medienplayer, MP4, MP3, Untertitel, Live Photo, Alben]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## Fotos ansehen

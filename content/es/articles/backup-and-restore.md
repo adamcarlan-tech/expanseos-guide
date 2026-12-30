@@ -2,6 +2,7 @@
 title: Copia de seguridad y restauración
 summary: Qué incluyen las copias automáticas y cómo restaurarlas en este iPhone o en uno nuevo.
 tags: [copia de seguridad, respaldo, backup, restaurar, iCloud, iPhone nuevo, reinstalar, ajustes perdidos, Notas, transferir]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS hace una copia de tus ajustes, escritorios y Notas en iCloud después de cada sesión, si algo ha cambiado. Conserva las 5 últimas copias. Necesitas tener la sesión de iCloud iniciada en el iPhone.

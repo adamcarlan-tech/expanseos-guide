@@ -2,6 +2,7 @@
 title: 데스크탑 꾸미기
 summary: 배경, 색상, 아이콘, Dock을 바꿉니다.
 tags: [배경화면, 바탕화면, 배경, 다크 모드, 라이트 모드, 강조 색상, 테마, 아이콘]
+apps: [com.pocketdesktop.system]
 ---
 
 대부분의 모양 설정은 [디스플레이 및 모양](expanseos://settings/display)과 [데스크탑 및 Dock](expanseos://settings/desktopDock) 두 곳에 있습니다.

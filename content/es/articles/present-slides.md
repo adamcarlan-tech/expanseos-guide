@@ -3,6 +3,7 @@ title: Presentar diapositivas
 summary: Muestra diapositivas de PowerPoint, Keynote o PDF en la pantalla, con tus notas en el iPhone.
 tags: [presentar, presentación, diapositivas, PowerPoint, Keynote, PDF, notas del orador, presentador, clicker, proyector]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 Las diapositivas llenan la pantalla, y la pantalla del iPhone muestra tus notas y la diapositiva siguiente.

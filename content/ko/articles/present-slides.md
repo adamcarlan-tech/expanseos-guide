@@ -3,6 +3,7 @@ title: 슬라이드 발표하기
 summary: PowerPoint, Keynote, PDF 슬라이드를 디스플레이에 띄우고 iPhone에서 메모를 봅니다.
 tags: [발표, 프레젠테이션, 슬라이드쇼, PowerPoint, 파워포인트, Keynote, 키노트, PDF, 발표자 노트, 클리커, 프로젝터]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 슬라이드가 디스플레이를 가득 채우고 iPhone 화면에는 메모와 다음 슬라이드가 표시됩니다.

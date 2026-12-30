@@ -2,6 +2,7 @@
 title: iPhone bildirimleri monitörde
 summary: Apple’ın Kestirmeler uygulamasıyla mesajları, giriş kodlarını ve diğer bildirimleri masaüstünüzde gösterin.
 tags: [bildirimler, bildirim, Mesajlar, SMS, doğrulama kodu, dogrulama kodu, iki faktörlü, 2FA, Kestirmeler, otomasyon, WhatsApp, Monitörde Göster]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS, iPhone’unuza gelen yeni mesajlar ve giriş kodları gibi bildirimleri gösterebilir. Bunun için Apple’ın Kestirmeler uygulamasında bir kez ayarladığınız bir otomasyonu kullanır. iOS 27 veya sonrası gerekir.

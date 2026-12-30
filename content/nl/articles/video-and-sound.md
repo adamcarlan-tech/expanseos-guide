@@ -2,6 +2,7 @@
 title: Problemen met video en geluid
 summary: Kies waar geluid klinkt, wijzig het volume en laad een vastgelopen pagina opnieuw.
 tags: [geluid, audio, volume, dempen, speakers, luidsprekers, koptelefoon, HDMI, AirPods, uitvoer, video, deze pagina werkt niet meer, geheugen]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## Geluid klinkt op de verkeerde plek

@@ -2,6 +2,7 @@
 title: ビデオと音声の問題
 summary: 音の出力先の選択、音量の変更、止まったページの再読み込み。
 tags: [サウンド, 音声, 音が出ない, 音量, 消音, ミュート, スピーカー, ヘッドフォン, HDMI, AirPods, 出力, ビデオ, 動画, このページは動作しなくなりました, メモリ]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## 違う場所から音が出る

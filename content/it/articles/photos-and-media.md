@@ -2,6 +2,7 @@
 title: Foto, video e musica
 summary: Sfoglia le foto dell’iPhone e riproduci file video e audio.
 tags: [foto, immagini, presentazione, slideshow, video, musica, lettore multimediale, MP4, MP3, sottotitoli, live photo, album]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## Guarda le tue foto

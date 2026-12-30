@@ -2,6 +2,7 @@
 title: Backup e restauração
 summary: O que os backups automáticos incluem e como restaurá-los neste ou em um novo iPhone.
 tags: [backup, cópia de segurança, restaurar, iCloud, iPhone novo, reinstalar, ajustes perdidos, Notas, transferir]
+apps: [com.pocketdesktop.system]
 ---
 
 O ExpanseOS faz backup dos seus ajustes, mesas e Notas no iCloud depois de cada sessão, quando algo mudou. Ele guarda os 5 últimos backups. Você precisa ter uma sessão iniciada no iCloud no iPhone.

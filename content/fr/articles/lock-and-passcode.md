@@ -2,6 +2,7 @@
 title: Verrouiller le bureau et définir un code
 summary: Verrouiller le moniteur quand vous vous absentez et le déverrouiller avec un code ou votre iPhone.
 tags: [verrouiller, verrouillage, code, mot de passe, sécurité, Face ID, confidentialité, verrouillage automatique, code oublié]
+apps: [com.pocketdesktop.system]
 ---
 
 Appuyez sur **⌥⌘L** (Alt+Win+L), ou choisissez **Verrouiller maintenant** dans le menu ExpanseOS en haut à gauche de la barre des menus.

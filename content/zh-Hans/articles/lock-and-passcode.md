@@ -2,6 +2,7 @@
 title: 锁定桌面和设定密码
 summary: 离开时锁定显示器，用密码或iPhone解锁。
 tags: [锁定, 锁屏, 密码, 安全, 面容ID, 隐私, 自动锁定, 忘记密码, 离开]
+apps: [com.pocketdesktop.system]
 ---
 
 按 **⌥⌘L**（Alt+Win+L），或从菜单栏左上角的ExpanseOS菜单中选取“**立即锁定**”。

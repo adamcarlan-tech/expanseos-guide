@@ -2,6 +2,7 @@
 title: 사진, 비디오, 음악
 summary: iPhone의 사진을 둘러보고 비디오와 오디오 파일을 재생합니다.
 tags: [사진, 그림, 슬라이드쇼, 비디오, 동영상, 음악, 미디어 플레이어, MP4, MP3, 자막, Live Photo, 앨범]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## 사진 보기

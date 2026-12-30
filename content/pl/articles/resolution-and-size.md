@@ -2,6 +2,7 @@
 title: Zmień rozdzielczość i rozmiar
 summary: Powiększ lub pomniejsz tekst i popraw obraz, który się nie mieści.
 tags: [skala, powiększenie, zoom, rozmiar tekstu, przeskanowanie, overscan, ultrawide, ultrapanoramiczny, 4k, rozciągnięty, obcięty]
+apps: [com.pocketdesktop.system]
 ---
 
 Aby powiększyć lub pomniejszyć menu, przyciski i tekst, otwórz [Wyświetlacz i wygląd](expanseos://settings/display) i wybierz rozmiar w sekcji **Rozmiar interfejsu**.

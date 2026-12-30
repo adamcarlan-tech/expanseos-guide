@@ -179,6 +179,9 @@
     "çözünürlük",
     "cozunurluk"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "Menüleri, düğmeleri ve metni büyütmek veya küçültmek için [Ekran ve Görünüm](expanseos://settings/display) ayarlarını açıp **Arayüz Boyutu** altından bir boyut seçin.\n\n## Her şeyi büyütme veya küçültme\n\n**Arayüz Boyutu** yalnızca masaüstünün kendi denetimlerini ve metinlerini değiştirir. Web sayfaları dahil her şeyi ölçeklemek için:\n\n1. [Ekran ve Görünüm](expanseos://settings/display) ayarlarını açın.\n2. **Gelişmiş ayarlar** altında **Ekran Ölçeği** bölümünü bulun.\n3. **Ölçek** değerini değiştirin. ExpanseOS bunu bu monitör için hatırlar.\n\nİkisini de iPhone’unuzdan değiştirebilirsiniz. Dişliye dokunun.\n\n## Çözünürlüğü değiştirme\n\n1. [Ekran ve Görünüm](expanseos://settings/display) ayarlarını açın.\n2. **Ekran** altında **Çözünürlük** yanından bir boyut seçin. Bu menü, monitörünüz birden fazla boyut sunduğunda görünür.\n3. Görüntü düzgünse **Tut**’a tıklayın. Hiçbir şey yapmazsanız 15 saniye sonra eski çözünürlük geri gelir.\n\niPhone 4K’ya kadar görüntü gönderir. Lightning girişli iPhone’lar 1080p’ye kadar gönderir.\n\n> iOS, monitörünüzün sonradan geçmediği bir boyutu listeleyebilir. Hiçbir şey değişmezse başka bir boyut seçin.\n\n## Kenarlar kesiliyor\n\nBazı TV’ler görüntüyü kırpar. Masaüstünün tamamını görene kadar **Taşma Payı** altındaki **Güvenli iç boşluk** değerini artırın.\n\n## Ultra geniş monitörde görüntü uzamış görünüyor\n\niPhone 16:9’dan geniş görüntü göndermez, bu yüzden ultra geniş monitör görüntüyü uzatır. Bu, iOS’un bir sınırıdır. İki yoldan biriyle düzeltebilirsiniz:\n\n- **Monitör Şekli** altında monitörünüzün şeklini seçin. Masaüstü ekranı doğru oranlarla doldurur ama metin ve görüntüler biraz daha yumuşak görünür.\n- Monitörün kendi menüsünde en boy oranını 16:9 yapın. Yanlarda siyah şeritlerle daha keskin bir görüntü elde edersiniz.\n"
   },
   {
@@ -347,6 +350,9 @@
     "tema",
     "simgeler"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "Görünümün çoğu iki yerdedir: [Ekran ve Görünüm](expanseos://settings/display) ve [Masaüstü ve Dock](expanseos://settings/desktopDock).\n\n::: columns photo circle.lefthalf.filled\n## Arka planı değiştirme\n\n1. Masaüstüne sağ tıklayıp **Arka Planı Değiştir…** öğesini seçin.\n2. Monitörde önizlemek için bir resme tıklayın.\n3. Kullanmak için **Uygula**’ya, geri dönmek için **İptal**’e tıklayın.\n\nKendi resminizi kullanmak için **Fotoğraflar’dan Ekle…** veya **Dosyalar’dan Ekle…** öğesine tıklayın. Fotoğraflar iPhone’unuzda açılır, resmi orada seçin. **Doldur** ve **Sığdır** resmin ekrana nasıl yerleşeceğini belirler.\n\n## Koyu veya açık görünüm seçme\n\n1. [Ekran ve Görünüm](expanseos://settings/display) ayarlarını açın.\n2. **Mod** yanında **Koyu**, **Açık** veya **Otomatik** seçin. Otomatik, iPhone’unuzu izler.\n3. Düğmeler ve seçimler için bir **Vurgu** rengi seçin.\n\nArka planın Masaüstü ve Dock içinde kendi **Görünüm** ayarı vardır; böylece açık renkli pencerelerle koyu bir resim kullanabilirsiniz.\n:::\n\n## Masaüstü simgelerini düzenleme\n\nMasaüstüne sağ tıklayarak:\n\n- **Hizala** ile simgeleri toparlayın\n- Ada veya türe göre düzenleyin\n- **Kılavuza Hizala** ayarını açın veya kapatın\n- **Masaüstü Kısayollarını Gizle** ile onları gizleyin\n\nSimge boyutu, etiket boyutu ve aralık [Masaüstü ve Dock](expanseos://settings/desktopDock) ayarlarındadır.\n\n## Masaüstüne bir şey ekleme\n\nDock’ta veya Launcher’da bir uygulamaya ya da Dosyalar’da bir dosyaya sağ tıklayıp **Masaüstüne Ekle**’yi seçin. Kaldırmak için sağ tıklayıp **Masaüstünden Kaldır**’ı seçin. Uygulamanın veya dosyanın kendisi silinmez.\n\n::: more\nAyrıca bakın: [Launcher ve Dock’u kullanın](expanseos://guide/launcher-and-dock), [Çözünürlüğü ve boyutu değiştirin](expanseos://guide/resolution-and-size)\n:::\n"
   },
   {
@@ -437,6 +443,33 @@
    "body": "[Notlar](expanseos://app/com.pocketdesktop.text) uygulamasını açıp **⌘N** (Win+N) tuşlarına basın, sonra yazın. Notunuz kendiliğinden kaydedilir.\n\n## Notu biçimlendirme\n\nBir metin seçin, ardından **Biçim** menüsünü veya bir kısayol kullanın:\n\n- **Kalın**, *italik* ve altı çizili: **⌘B**, **⌘I**, **⌘U** (Win+B, Win+I, Win+U)\n- Başlıklar: **⌘1**, **⌘2**, **⌘3**; normal metin için **⌘0**\n- Yapılacaklar listesi: **⇧⌘L** (Shift+Win+L)\n- Bağlantı: **⌘K** (Win+K)\n\nResim veya dosya eklemek için **Görüntü/Ek Ekle…** öğesini seçin.\n\n## Notları düzenli tutma\n\nBir nota sağ tıklayarak onu en üste sabitleyin, yeniden adlandırın, çoğaltın veya silin. Klasörler kenar çubuğundadır.\n\nSilinen notlar siz kaldırana kadar Çöp Sepeti’nde durur. Bir notu geri yüklemek için Notlar’daki Çöp Sepeti’ni açın.\n\n::: columns iphone laptopcomputer\n## Notlarınızı iPhone’da kullanma\n\n- **Monitör olmadan:** aynı notları okuyup yazmak için iPhone’unuzda ExpanseOS’u açın.\n- **Monitör bağlıyken:** nota iPhone ekranında devam etmek için **iPhone’da Düzenle**’yi seçin.\n\n## Notlarınızı Mac’te kullanma\n\nExpanseOS klasörünü iCloud Drive’da tutun ([Depolama ayarları](expanseos://settings/storage)). Böylece notlarınız iCloud Drive’da **ExpanseOS › Notes** içindeki sıradan metin dosyaları olur. Herhangi bir metin düzenleyicide açın.\n:::\n\n## Apple notlarınız\n\niOS diğer uygulamaların iPhone’un kendi Notlar uygulamasını okumasına izin vermez; bu yüzden onlar burada görünmez. Onlara ulaşmak için Web’de [icloud.com/notes](https://www.icloud.com/notes) adresini açın ve Apple Hesabınızla oturum açın. Orada yaptığınız değişiklikler iPhone’unuza eşzamanlanır.\n"
   },
   {
+   "id": "viewer",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.pdf",
+   "title": "PDF ve görüntüleri açıp işaretleyin",
+   "summary": "Görüntüleyici’de PDF ve resimleri okuyun, işaretleyin, doldurun ve kaydedin.",
+   "tags": [
+    "görüntüleyici",
+    "goruntuleyici",
+    "PDF",
+    "görüntü",
+    "resim",
+    "işaretleme",
+    "not ekleme",
+    "imza",
+    "form",
+    "vurgulama",
+    "kırpma",
+    "döndürme",
+    "boyutlandırma",
+    "dışa aktarma",
+    "parola",
+    "önizleme"
+   ],
+   "app": "com.pocketdesktop.pdf",
+   "body": "[Dosyalar](expanseos://app/com.pocketdesktop.files)’da bir PDF’ye veya resme çift tıklayın ya da [Görüntüleyici](expanseos://app/com.pocketdesktop.pdf)’yi açıp **⌘O** (Win+O) tuşlarına basın.\n\n## Okuma\n\n- **PDF’de metin bulma:** **⌘F** (Win+F) tuşlarına basın.\n- **Sayfaya gitme:** **⌥⌘G** (Alt+Win+G) tuşlarına basın.\n- **Yakınlaştırma:** **⌘+** veya **⌘-** (Win+artı veya Win+eksi) tuşlarına basın. **⌘0** (Win+0) gerçek boyutu gösterir.\n- **Küçük resimler, içindekiler, tek sayfa veya sürekli:** **Görünüm** menüsünden seçin.\n\nPDF parola korumalıysa parolayı yazıp **Kilidi Aç** düğmesine tıklayın.\n\n## İşaretleme\n\nİşaretleme araç çubuğunu göstermek için **⇧⌘A** (Shift+Win+A) tuşlarına basın. Çizim yapabilir, vurgulayabilir, çizgi, şekil ve metin, PDF’de ayrıca yorum ekleyebilirsiniz. PDF formu doldurmak için bir alana tıklayıp yazın. **Görünüm** menüsündeki **Form Alanlarını Vurgula** alanların yerini gösterir.\n\n## Resmi değiştirme\n\n**Araçlar** menüsünü kullanın:\n\n- **Kırpma:** **⌘K** (Win+K) tuşlarına basın, çerçeveyi sürükleyin, sonra **Return** tuşuna basın.\n- **Döndürme:** **⌘L** veya **⌘R** (Win+L veya Win+R) tuşlarına basın.\n- **Boyutlandırma:** **Boyutu Ayarla…** öğesini seçin.\n- **Ayrıntılar:** **Bilgiyi Göster** öğesini seçin.\n\nHareketli GIF’ler gibi bazı resimler yalnızca görüntülenebilir.\n\n## Kaydetme\n\nKaydetmek için **⌘S** (Win+S), kopyasını kaydetmek için **⇧⌘S** (Shift+Win+S) tuşlarına basın. Resmi başka bir biçimde kaydetmek için **Dosya** menüsünden **Dışa Aktar…** öğesini seçin.\n\n::: more\nPDF’yi bir topluluğa göstermek için [Slayt sunun](expanseos://guide/present-slides) konusuna bakın.\n:::\n"
+  },
+  {
    "id": "office-documents",
    "section": "apps",
    "symbol": "doc.text",
@@ -481,6 +514,9 @@
     "projektör"
    ],
    "app": "com.pocketdesktop.office",
+   "apps": [
+    "com.pocketdesktop.pdf"
+   ],
    "body": "Slaytlarınız monitörü doldurur; iPhone ekranınız notlarınızı ve sonraki slaytı gösterir.\n\n1. [Dosyalar](expanseos://app/com.pocketdesktop.files)’dan bir PowerPoint veya Keynote dosyası açın. Sunumlar’da açılır.\n2. **Görünüm › Baştan Sun** öğesini seçin (**⇧⌘Return**, Shift+Win+Enter). Bulunduğunuz slayttan başlamak için **⌥⌘Return** (Alt+Win+Enter) tuşlarına basın.\n3. Durdurmak için **Esc** tuşuna basın veya gösteriyi iPhone’unuzdan bitirin.\n\nPDF’ler de aynı şekilde çalışır. Görüntüleyici’de birini açıp **Baştan Sun** öğesini seçin. PDF’lerde konuşmacı notu yoktur.\n\n## Gösteriyi yönetme\n\n| Ne yapmak için | iPhone ekranınızda | Klavyede |\n|---|---|---|\n| Sonraki slayt | Sola kaydırın | **→** veya **Boşluk** |\n| Önceki slayt | Sağa kaydırın | **←** |\n| Siyah ekran | **Siyah** düğmesine dokunun | **B** |\n| Bir slayta gitme | | Numarasını yazıp **Return** tuşuna basın |\n\niPhone’unuz bir zamanlayıcı da gösterir. İki metin boyutu düğmesiyle notları büyütün veya küçültün.\n\nSlaytta bir şeyi işaret etmek için iPhone’unuzdaki imleç düğmesine dokunun. Sunucu görünümüne dönene kadar iPhone izleme dörtgeni olur.\n\n## Bilmeniz iyi olur\n\n- Sunum yaparken bildirimlerin içeriği gizlenir. Bunu [Bildirimler](expanseos://settings/notifications) ayarlarından değiştirebilirsiniz.\n- Keynote dosyalarında parça parça beliren tablo ve grafikler bütün olarak görünür.\n- Parolalı Keynote dosyaları açılamaz. Önce parolayı Keynote’ta kaldırın.\n\n::: more\nBir sunumu değiştirmek için [Office belgelerini açın ve düzenleyin](expanseos://guide/office-documents) konusuna bakın.\n:::\n"
   },
   {
@@ -505,7 +541,81 @@
     "izin",
     "davet"
    ],
+   "apps": [
+    "com.pocketdesktop.calendar",
+    "com.pocketdesktop.reminders",
+    "com.pocketdesktop.contacts"
+   ],
    "body": "Bu üç uygulama iPhone’unuzda zaten olanları gösterir. Burada bir şeyi değiştirdiğinizde iPhone’unuzda da değişir.\n\nHer uygulamayı ilk açtığınızda **Devam**’a tıklayın ve iPhone ekranınızdan erişime izin verin.\n\n## Takvim\n\niCloud, Google, Exchange ve diğer takvimlerinizi görmek için [Takvim](expanseos://app/com.pocketdesktop.calendar)’i açın.\n\n::: cards 2 calendar.badge.plus arrow.up.and.down.and.arrow.left.and.right calendar 1.square\n- **Etkinlik ekleme:** bir saate çift tıklayın veya **⌘N** (Win+N) tuşlarına basın.\n- **Etkinlik taşıma:** sürükleyin.\n- **Görünümü değiştirme:** **⌘1** – **⌘4** (Win+1 – Win+4) tuşlarına basın.\n- **Bugüne gitme:** **⌘T** (Win+T) tuşlarına basın.\n:::\n\nKişileri iPhone’unuzdan davet edersiniz. ExpanseOS önce etkinliği kaydeder, sonra onları orada eklersiniz.\n\n## Anımsatıcılar\n\nListelerinizi görmek için [Anımsatıcılar](expanseos://app/com.pocketdesktop.reminders)’ı açın.\n\n- **Anımsatıcı ekleme:** **⌘N** (Win+N) tuşlarına basın.\n- **Tarih, yineleme veya öncelik ekleme:** anımsatıcıyı seçip ayrıntıları için **⌘I** (Win+I) tuşlarına basın.\n- **Anımsatıcıyı tamamlama:** **⌘Return** (Win+Enter) tuşlarına basın.\n\n## Kişiler\n\nKişi aramak, eklemek, düzenlemek, silmek ve listelerde gruplamak için [Kişiler](expanseos://app/com.pocketdesktop.contacts)’i açın.\n\nAramalar ve mesajlar iPhone’unuzda sürer. **Ara** veya **Mesaj** düğmesine tıklayın, ardından iPhone ekranında tamamlayın.\n\nBir kişiyi silmek onu iPhone’unuzdan ve aynı hesabı kullanan diğer aygıtlardan da kaldırır. Bu işlem geri alınamaz.\n\n## Uygulama hiçbir şey göstermiyorsa\n\nErişim kapalı olabilir. iPhone’unuzda **Ayarlar › ExpanseOS** bölümünü açıp Takvimler, Anımsatıcılar veya Kişiler için tam erişime izin verin.\n"
+  },
+  {
+   "id": "calendar",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calendar",
+   "title": "Takvim ile zamanınızı planlayın",
+   "summary": "iPhone’unuzun takvimlerindeki etkinlikleri ekleyin, taşıyın ve bulun.",
+   "tags": [
+    "takvim",
+    "etkinlik",
+    "randevu",
+    "toplantı",
+    "program",
+    "gün",
+    "hafta",
+    "ay",
+    "ajanda",
+    "yineleme",
+    "uyarı",
+    "anımsatıcı",
+    "davet"
+   ],
+   "app": "com.pocketdesktop.calendar",
+   "body": "[Takvim](expanseos://app/com.pocketdesktop.calendar), iPhone’unuzdaki takvimleri gösterir; değişiklikleriniz oraya kaydedilir.\n\n## Etkinlik ekleme\n\n- **Hızlıca:** bir saate çift tıklayın veya istediğiniz saatler boyunca sürükleyin. Bir başlık yazıp **Ekle**’ye tıklayın.\n- **Tüm ayrıntılarla:** **⌘N** (Win+N) tuşlarına basın. Konumu, yinelemeyi, uyarıları ve takvimi ayarlayıp **Kaydet**’e tıklayın.\n\n## Etkinliği değiştirme\n\n- **Açma:** çift tıklayın veya seçip **⌘E** (Win+E) tuşlarına basın.\n- **Taşıma:** sürükleyin. Uzatmak veya kısaltmak için alt kenarını sürükleyin.\n- **Kopyalama:** **⌘C** ve **⌘V** (Win+C ve Win+V) tuşlarını, çoğaltmak için **⌘D** (Win+D) tuşlarını kullanın.\n- **Silme:** seçip **⌫** (Backspace) tuşuna basın.\n- **Geri alma:** **⌘Z** (Win+Z) tuşlarına basın.\n\n## Gezinme\n\n- **Gün, hafta, ay veya ajanda:** **⌘1** – **⌘4** (Win+1 – Win+4) tuşlarına basın.\n- **Önceki veya sonraki:** **⌘←** veya **⌘→** (Win+← veya Win+→) tuşlarına basın. **⌘T** (Win+T) bugüne gider.\n- **Arama:** **⌘F** (Win+F) tuşlarına basın.\n- **Takvim gizleme:** kenar çubuğunda takvime tıklayın. Yalnızca onu göstermek için **⌥** (Alt) tuşunu basılı tutup tıklayın.\n\n::: more\nİzin ve davetler için [Takvim, Anımsatıcılar ve Kişiler](expanseos://guide/calendar-reminders-contacts) konusuna bakın.\n:::\n"
+  },
+  {
+   "id": "reminders",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.reminders",
+   "title": "Yapılacaklarınızı Anımsatıcılar’da tutun",
+   "summary": "Anımsatıcı ekleyin, tarih ve öncelik verin, bitince işaretleyin.",
+   "tags": [
+    "anımsatıcılar",
+    "animsaticilar",
+    "hatırlatıcı",
+    "yapılacaklar",
+    "görev",
+    "kontrol listesi",
+    "liste",
+    "son tarih",
+    "yineleme",
+    "öncelik",
+    "tamamlanan"
+   ],
+   "app": "com.pocketdesktop.reminders",
+   "body": "[Anımsatıcılar](expanseos://app/com.pocketdesktop.reminders), iPhone’unuzdaki listeleri gösterir; değişiklikleriniz oraya kaydedilir.\n\n## Ekleme ve tamamlama\n\n1. Kenar çubuğundan bir liste seçin.\n2. **⌘N** (Win+N) tuşlarına basın, anımsatıcıyı yazın ve **Return** tuşuna basın.\n3. Tamamlandı olarak işaretlemek için seçip **⌘Return** (Win+Enter) tuşlarına basın.\n\nYeni liste için **⇧⌘N** (Shift+Win+N) tuşlarına basın.\n\n## Ayrıntı ekleme\n\nÖnce bir anımsatıcı seçin.\n\n- **Son tarih:** **⌘D** (Win+D) tuşlarına basın.\n- **Notlar, saat ve yineleme:** ayrıntıları göstermek için **⌘I** (Win+I) tuşlarına basın.\n- **Öncelik:** düşük, orta veya yüksek için **⌥1**, **⌥2** veya **⌥3** (Alt+1, 2 veya 3) tuşlarına basın. **⌥0** (Alt+0) önceliği kaldırır.\n- **Başka liste:** anımsatıcıya sağ tıklayıp **Listeye Taşı**’yı seçin.\n\n## Sırada ne var\n\n**Bugün**, **Zamanlanmış**, **Tümü** ve **Tamamlananlar** için **⌘1** – **⌘4** (Win+1 – Win+4) tuşlarına basın. Aramak için **⌘F** (Win+F) tuşlarına basın.\n\n## Hatayı düzeltme\n\nGeri almak için **⌘Z** (Win+Z) tuşlarına basın. Anımsatıcıları kesip kopyalayıp yapıştırabilir veya **⌫** (Backspace) ile silebilirsiniz.\n\n::: more\nAnımsatıcılarınıza erişim izni için [Takvim, Anımsatıcılar ve Kişiler](expanseos://guide/calendar-reminders-contacts) konusuna bakın.\n:::\n"
+  },
+  {
+   "id": "contacts",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.contacts",
+   "title": "Kişilerinizi yönetin",
+   "summary": "Kişileri bulun, kartlarını düzenleyin; e-posta veya mesaj gönderin, arayın.",
+   "tags": [
+    "kişiler",
+    "kisiler",
+    "rehber",
+    "adres defteri",
+    "telefon numarası",
+    "e-posta",
+    "arama",
+    "mesaj",
+    "liste",
+    "grup",
+    "doğum günü",
+    "fotoğraf"
+   ],
+   "app": "com.pocketdesktop.contacts",
+   "body": "[Kişiler](expanseos://app/com.pocketdesktop.contacts), iPhone’unuzdaki kişileri gösterir; değişiklikleriniz oraya kaydedilir.\n\n## Ekleme ve düzenleme\n\n- **Birini bulma:** **⌘F** (Win+F) tuşlarına basıp yazın.\n- **Yeni kişi:** **⌘N** (Win+N) tuşlarına basın.\n- **Kart düzenleme:** kişiyi seçip **⌘E** (Win+E) tuşlarına basın. Fotoğraf, numara, adres, doğum günü ve daha fazlasını ekleyebilirsiniz.\n- **Bilgi kopyalama:** bilgiye tıklayıp **⌘C** (Win+C) tuşlarına basın.\n\n## İletişim kurma\n\nBir kişi seçip **Kişi** menüsünü kullanın:\n\n- **Yeni E-posta:** **⇧⌘E** (Shift+Win+E)\n- **iPhone’da Mesaj Gönder:** **⇧⌘M** (Shift+Win+M)\n- **iPhone’da Ara:** **⇧⌘C** (Shift+Win+C)\n\n**Web Sitesini Aç** veya **Adresi Haritalar’da Göster** öğesini de seçebilirsiniz.\n\n## Liste oluşturma\n\n**Dosya** menüsünden **Yeni Liste…**’yi seçin. Bir kişiyi listeye eklemek için sağ tıklayıp **Listeler**’i seçin. Birden fazla kişi seçmek için **⌘** (Win) tuşunu basılı tutup tıklayın.\n\n## Silme\n\nBir kişiyi seçip **⌫** (Backspace) tuşuna basın. Bu, kişiyi iPhone’unuzdan ve aynı hesabı kullanan diğer aygıtlardan da kaldırır; işlem geri alınamaz.\n\n::: more\nKişilerinize erişim izni için [Takvim, Anımsatıcılar ve Kişiler](expanseos://guide/calendar-reminders-contacts) konusuna bakın.\n:::\n"
   },
   {
    "id": "photos-and-media",
@@ -528,7 +638,124 @@
     "live photo",
     "albüm"
    ],
+   "apps": [
+    "com.pocketdesktop.photos",
+    "com.pocketdesktop.media"
+   ],
    "body": "## Fotoğraflarınızı görme\n\n1. [Fotoğraflar](expanseos://app/com.pocketdesktop.photos)’ı açıp **Devam**’a tıklayın.\n2. iPhone ekranınızda tüm fotoğrafları mı yoksa yalnızca bazılarını mı paylaşacağınızı seçin.\n3. Bir fotoğrafı büyük görmek için çift tıklayın. Sonrakine geçmek için **←** ve **→** tuşlarını kullanın.\n\nHiçbir şey kopyalanmaz veya yüklenmez. Çektiğiniz yeni fotoğraflar kendiliğinden görünür.\n\n::: cards 3 play.rectangle.on.rectangle info.circle photo.on.rectangle\n- **Slayt gösterisi:** **⌥⌘S** (Alt+Win+S) tuşlarına basın.\n- **Fotoğraf ayrıntıları:** **⌘I** (Win+I) tuşlarına basın.\n- **Daha büyük veya küçük önizlemeler:** **⌘+** veya **⌘-** (Win+artı veya Win+eksi) tuşlarına basın.\n:::\n\nFotoğraflar yalnızca arşivinizi gösterir. Bir fotoğrafı düzenlemek veya silmek için iPhone’unuzdaki Fotoğraflar uygulamasını kullanın. Fotoğrafın bir kopyası üzerinde burada çalışmak için onu açıp **Dosya** menüsünden **Görüntüleyici ile Aç**’ı seçin.\n\nYalnızca bazı fotoğrafları paylaştıysanız daha fazla eklemek için **Seçimi Yönet…** öğesini seçin. Albümler, tüm fotoğrafları paylaştığınızda görünür.\n\n## Video veya ses dosyası oynatma\n\n[Dosyalar](expanseos://app/com.pocketdesktop.files)’da dosyaya çift tıklayın. MP4, MOV, M4V, MP3, M4A, WAV ve AIFF dosyalarını oynatan [Medya Oynatıcı](expanseos://app/com.pocketdesktop.media)’da açılır.\n\n::: cards 2 playpause arrow.up.left.and.arrow.down.right gauge.with.dots.needle.67percent captions.bubble\n- **Oynatma veya duraklatma:** **Boşluk** tuşuna basın.\n- **Tam ekran:** **⌃⌘F** (Ctrl+Win+F) tuşlarına basın.\n- **Daha hızlı veya yavaş:** **⌘]** veya **⌘[** (Win+] veya Win+[) tuşlarına basın.\n- **Altyazılar ve diller:** dosyada varsa **Oynatma** menüsünden seçin.\n:::\n\nYayın hizmetleri için [Web](expanseos://app/com.pocketdesktop.web) uygulamasını veya bir [web uygulaması](expanseos://guide/web-apps) kullanın. Bir şey oynamıyorsa [Video ve ses sorunları](expanseos://guide/video-and-sound) konusuna bakın.\n"
+  },
+  {
+   "id": "photos",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.photos",
+   "title": "Fotoğraflarınıza göz atın",
+   "summary": "iPhone’unuzdaki fotoğrafları monitörde bulun, yakınlaştırın ve oynatın.",
+   "tags": [
+    "fotoğraflar",
+    "fotograflar",
+    "resimler",
+    "albümler",
+    "favoriler",
+    "videolar",
+    "ekran resimleri",
+    "slayt gösterisi",
+    "yakınlaştırma",
+    "live photo",
+    "panorama"
+   ],
+   "app": "com.pocketdesktop.photos",
+   "body": "[Fotoğraflar](expanseos://app/com.pocketdesktop.photos), iPhone’unuzdaki fotoğraf arşivini gösterir.\n\n## Fotoğraf bulma\n\n- **Kenar çubuğu:** tüm arşivi, **Favoriler**’i, **Videolar** veya **Ekran Resimleri** gibi bir ortam türünü ya da bir albümü seçin.\n- **Tarihe göre:** arşivi yıllara, aylara veya günlere göre gruplamak için **⌃⌘2**, **⌃⌘3** veya **⌃⌘4** (Ctrl+Win+2, 3 veya 4) tuşlarına basın. **⌃⌘1** (Ctrl+Win+1) tüm fotoğrafları gösterir.\n- **Klavye:** ok tuşlarıyla gezinin ve açmak için **Return** tuşuna basın.\n\n## Yakından bakma\n\nAçmak için bir fotoğrafa çift tıklayın.\n\n- **Sonraki veya önceki:** **←** veya **→** tuşuna basın.\n- **Yakınlaştırma:** **⌘+** veya **⌘-** (Win+artı veya Win+eksi) tuşlarına basın. **⌘0** (Win+0) gerçek boyutu gösterir, **⌘9** (Win+9) pencereye sığdırır.\n- **Ayrıntılar:** **⌘I** (Win+I) tuşlarına basın.\n- **Arşive dönme:** **Esc** tuşuna basın.\n\n## Slayt gösterisi oynatma\n\n**⌥⌘S** (Alt+Win+S) tuşlarına basın. Duraklatmak için **Boşluk**, durdurmak için **Esc** tuşuna basın. Her öğenin ekranda ne kadar kalacağını seçebilirsiniz.\n\n::: more\nYalnızca bazı fotoğrafları paylaşmak ve bir kopya üzerinde çalışmak için [Fotoğraflar, videolar ve müzik](expanseos://guide/photos-and-media) konusuna bakın.\n:::\n"
+  },
+  {
+   "id": "media-player",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.media",
+   "title": "Video ve ses oynatın",
+   "summary": "Medya Oynatıcı’da oynatmayı, hızı, sesi ve altyazıları yönetin.",
+   "tags": [
+    "medya oynatıcı",
+    "medya oynatici",
+    "video",
+    "ses",
+    "müzik",
+    "film",
+    "MP4",
+    "MOV",
+    "MP3",
+    "altyazı",
+    "oynatma hızı",
+    "tam ekran",
+    "tekrar"
+   ],
+   "app": "com.pocketdesktop.media",
+   "body": "[Medya Oynatıcı](expanseos://app/com.pocketdesktop.media) MP4, MOV, M4V, MP3, M4A, WAV ve AIFF dosyalarını oynatır. [Dosyalar](expanseos://app/com.pocketdesktop.files)’da bir dosyaya çift tıklayın veya Medya Oynatıcı’da **⌘O** (Win+O) tuşlarına basın. **Fotoğraflar’dan Seç** ile bir video da seçebilirsiniz.\n\n## Oynatmayı yönetme\n\n| Kısayol | Windows klavyesi | Ne yapar |\n|---|---|---|\n| **Boşluk** | Boşluk | Oynatır veya duraklatır |\n| **←** ve **→** | ← ve → | 5 saniye atlar |\n| **J** ve **L** | J ve L | 10 saniye atlar |\n| **↑** ve **↓** | ↑ ve ↓ | Ses düzeyini değiştirir |\n| **M** | M | Sesi kapatır |\n| **F** | F | Tam ekran |\n| **⌘]** ve **⌘[** | Win+] ve Win+[ | Hızlandırır veya yavaşlatır |\n| **⌘0** | Win+0 | Normal hız |\n| **⌘I** | Win+I | Dosya ayrıntılarını gösterir |\n\n## Tekrar, ses ve altyazılar\n\n**Oynatma** menüsünde **Tekrar** bulunur. Dosyada birden fazla ses parçası veya altyazı varsa onları da buradan seçin.\n\n## Kaldığınız yerden devam etme\n\nMedya Oynatıcı bir dosyada kaldığınız yeri hatırlar. Son dosyalar **Dosya** menüsündedir.\n\n::: more\nHiç ses duymuyorsanız [Video ve ses sorunları](expanseos://guide/video-and-sound) konusuna bakın.\n:::\n"
+  },
+  {
+   "id": "capture",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.capture",
+   "title": "Ekran resmi alın ve kayıt yapın",
+   "summary": "Masaüstünün resmini alın veya masaüstünü, kameranızı ya da mikrofonunuzu kaydedin.",
+   "tags": [
+    "yakalama",
+    "ekran resmi",
+    "ekran görüntüsü",
+    "ekran kaydı",
+    "kayıt",
+    "kamera",
+    "mikrofon",
+    "sesli not",
+    "ses",
+    "geri sayım",
+    "PNG",
+    "JPEG"
+   ],
+   "app": "com.pocketdesktop.capture",
+   "body": "[Yakalama](expanseos://app/com.pocketdesktop.capture) uygulamasını açın veya araç çubuğunu göstermek için **⌃⇧⌘5** (Ctrl+Shift+Win+5) tuşlarına basın.\n\n## Ekran resmi alma\n\n- **Tüm masaüstü:** **⌃⇧⌘3** (Ctrl+Shift+Win+3) tuşlarına basın.\n- **Bir alan:** **⌃⇧⌘4** (Ctrl+Shift+Win+4) tuşlarına basıp sürükleyin. Bunun yerine pencere seçmek için **Boşluk** tuşuna basın.\n\nEkran resimleri **iPhone’umda › ExpanseOS › Ekran Resimleri** klasörüne kaydedilir. **Seçenekler**’de başka bir klasör seçebilir, PNG veya JPEG belirleyebilir, imleci dahil edebilir ya da **Kaydetmeden önce gözden geçir**’i seçebilirsiniz.\n\n## Masaüstünü kaydetme\n\n1. Araç çubuğunda **Ekranı Kaydet**, **Pencereyi Kaydet** veya **Seçili Alanı Kaydet** öğesini seçin.\n2. İsterseniz **Seçenekler**’den bir mikrofon ve geri sayım seçin.\n3. **Kaydet** düğmesine tıklayın.\n4. Durdurmak için **⌃⌘Esc** (Ctrl+Win+Esc) tuşlarına basın.\n\n## Kamera veya ses kaydetme\n\nAraç çubuğunda **Kamera** veya **Ses** öğesini seçin, **Kamerayı Aç** veya **Sesi Aç** düğmesine tıklayın, ardından **Kayıt** menüsünden **Kaydı Başlat**’ı seçin. Sorulduğunda iPhone ekranınızdan erişime izin verin.\n\n## Kaydı saklama\n\nBiten kayıt Medya Oynatıcı’da açılır ve henüz kaydedilmemiştir. **Kaydet…** öğesini, istemiyorsanız **Sil…** öğesini seçin.\n\n> ExpanseOS arka plana geçerse veya ekran bağlantısı kesilirse kayıt durur. O ana kadar kaydedilenler korunur.\n"
+  },
+  {
+   "id": "calculator",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calculator",
+   "title": "Hesap yapın ve birim dönüştürün",
+   "summary": "Temel ve bilimsel işlemler, birim dönüştürme ve sonuç geçmişi.",
+   "tags": [
+    "hesap makinesi",
+    "matematik",
+    "toplama",
+    "bilimsel",
+    "dönüştürme",
+    "birim",
+    "uzunluk",
+    "ağırlık",
+    "sıcaklık",
+    "veri boyutu",
+    "yüzde",
+    "geçmiş"
+   ],
+   "app": "com.pocketdesktop.calculator",
+   "body": "[Hesap Makinesi](expanseos://app/com.pocketdesktop.calculator)’ni açıp yazın. Sonuç için **Return** tuşuna basın.\n\n## Kip seçme\n\n- **Temel:** **⌘1** (Win+1)\n- **Bilimsel:** **⌘2** (Win+2). Derece ile radyan arasında geçiş için **⌘R** (Win+R) tuşlarına basın.\n- **Dönüştür:** **⌘3** (Win+3)\n\n## Birim dönüştürme\n\nUzunluk, alan, hacim, kütle, sıcaklık, hız ve veri boyutu dönüştürün. Birim aramak için **⌘F** (Win+F), iki birimin yerini değiştirmek için **⇧⌘S** (Shift+Win+S) tuşlarına basın. **Görünüm** menüsündeki **Yüksek Duyarlık** daha fazla basamak gösterir.\n\n## Geçmişi kullanma\n\nGeçmişi göstermek veya gizlemek için **⌘Y** (Win+Y) tuşlarına basın. Bir kayıtla yeniden çalışmak için sağ tıklayıp **Sonucu Kullan** veya **İfadeyi Kullan** öğesini seçin. **Geçmişi Temizle…** **Düzen** menüsündedir.\n\n## Kopyalama ve yapıştırma\n\n- **Sonucu kopyalama:** **⌘C** (Win+C)\n- **İfadeyi kopyalama:** **⇧⌘C** (Shift+Win+C)\n- **Yapıştırma:** **⌘V** (Win+V)\n\nHızlı bir işlemi [Launcher](expanseos://launcher)’a da yazabilirsiniz.\n"
+  },
+  {
+   "id": "clock",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.clock",
+   "title": "Dünya saati, kronometre ve zamanlayıcılar",
+   "summary": "Başka şehirlerde saate bakın, süre tutun veya geri sayım kurun.",
+   "tags": [
+    "saat",
+    "zaman",
+    "dünya saati",
+    "saat dilimi",
+    "şehir",
+    "kronometre",
+    "tur",
+    "zamanlayıcı",
+    "geri sayım",
+    "alarm sesi"
+   ],
+   "app": "com.pocketdesktop.clock",
+   "body": "[Saat](expanseos://app/com.pocketdesktop.clock) uygulamasında üç görünüm vardır. **⌘1**, **⌘2** ve **⌘3** (Win+1, 2 ve 3) ile geçiş yapın.\n\n## Dünya Saati\n\n**⌘N** (Win+N) tuşlarına basın, bir şehir veya ülke yazıp seçin. Sırayı değiştirmek için bir şehri sürükleyin. Taşımak veya kaldırmak için şehre sağ tıklayın.\n\n## Kronometre\n\n- **Başlatma veya durdurma:** **Boşluk** tuşuna basın.\n- **Tur:** çalışırken **L** tuşuna basın.\n- **Sıfırla:** durmuşken **R** tuşuna basın.\n\n## Zamanlayıcılar\n\n1. **Zamanlayıcılar**’ı açın.\n2. 1 dakika ile 1 saat arasındaki hazır sürelerden birine tıklayın ya da **Özel…** (**⌘N**, Win+N) öğesini seçip süreyi yazın.\n3. **Zamanlayıcı Bittiğinde** altından sesi seçin.\n\nBirden fazla zamanlayıcı çalıştırabilirsiniz. Saat penceresini kapatabilirsiniz de: ExpanseOS zamanlayıcı bittiğinde yine haber verir.\n\nMenü çubuğunda saati 12 veya 24 saatlik göstermek için [Tarih ve Saat ayarları](expanseos://settings/dateTime)’nı açın.\n"
   },
   {
    "id": "terminal",
@@ -574,6 +801,30 @@
    ],
    "app": "com.pocketdesktop.taskmanager",
    "body": "iPhone’unuz ısınıyorsa veya pil hızla bitiyorsa [Görev Yöneticisi](expanseos://app/com.pocketdesktop.taskmanager)’nde en yoğun pencereyi bulup kapatın veya yeniden yükleyin.\n\n1. Görev Yöneticisi’ni açın.\n2. **Görünüm › Enerji Etkisine Göre Sırala** öğesini seçin. En yoğun pencereler en üsttedir.\n3. Pencereye sağ tıklayıp **Yeniden Yükle**’yi seçin. Bu, çoğu zaman yoğun çalışan bir web sayfasını düzeltir.\n4. Hâlâ yoğun mu? Tekrar sağ tıklayıp **Pencereyi Kapat**’ı seçin. Yanıt vermiyorsa **Çıkmaya Zorla…** öğesini seçin.\n\n## Sayılar ne anlama gelir\n\n- **Isı, pil ve telefon işlemcisi** değerleri kesindir.\n- Her pencerenin **Enerji etkisi** bir tahmindir, çünkü iOS her sayfanın tam kullanımını paylaşmaz.\n- **İndirme ve yükleme**, yalnızca ExpanseOS’un değil, tüm iPhone’unuzun ağ hızını gösterir.\n- **Uyuyor**, bir web sayfasının bellekten tasarruf için dinlendiği anlamına gelir. Penceresini açtığınızda uyanır.\n\n## Bir uygulama takıldı\n\nBunun için Görev Yöneticisi gerekmez. **⌥⌘Esc** (Alt+Win+Esc) tuşlarına basın, uygulamayı seçip çıkmaya zorlayın.\n\n::: more\nGüçten tasarruf etmenin başka yolları için [Pil, şarj ve ısı](expanseos://guide/battery-charging-and-heat) konusuna bakın.\n:::\n"
+  },
+  {
+   "id": "system-settings",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.system",
+   "title": "Sistem’de ayarları değiştirin",
+   "summary": "Ekran, imleç, klavye, ses, kilit ve daha fazlası için aradığınız ayarı bulun.",
+   "tags": [
+    "sistem",
+    "sistem ayarları",
+    "ayarlar",
+    "tercihler",
+    "seçenekler",
+    "denetim masası",
+    "saat biçimi",
+    "saat dilimi",
+    "yazım denetimi",
+    "kaydırma",
+    "gizlilik",
+    "izinler",
+    "depolama"
+   ],
+   "app": "com.pocketdesktop.system",
+   "body": "ExpanseOS menüsünden **Sistem Ayarları…** öğesini seçin veya [Sistem](expanseos://app/com.pocketdesktop.system)’i açın. Kenar çubuğundan veya **Görünüm** menüsünden bir konu seçin.\n\nDeğiştirmek istediğiniz şeyi, örneğin *koyu mod*, [Launcher](expanseos://launcher)’a da yazabilirsiniz.\n\n## Ne nerede\n\n| Ayarlar | Orada neyi değiştirirsiniz |\n|---|---|\n| [Ekran ve Görünüm](expanseos://settings/display) | Açık veya koyu görünüm, vurgu rengi, metin ve denetim boyutu, ekran biçimi |\n| [Masaüstü ve Dock](expanseos://settings/desktopDock) | Arka plan, masaüstü simgeleri, Dock konumu ve boyutu |\n| [Giriş ve Klavye](expanseos://settings/input) | İzleme dörtgeni ve fare hızı, kaydırma, yazım denetimi |\n| [Ses](expanseos://settings/sound) | Ses düzeyi ve çıkış |\n| [Enerji Tasarrufu](expanseos://settings/energy) | Ekran koruyucu, iPhone’un karartılması, ekranın uykuya geçmesi |\n| [Tarih ve Saat](expanseos://settings/dateTime) | 12 veya 24 saatlik biçim, saat dilimi |\n| [Bildirimler](expanseos://settings/notifications) | Afişler, sessiz saatler, iPhone uygulama bildirimleri |\n| [Parola ve Güvenlik](expanseos://settings/security) | Masaüstü parolası, kilitleme, kayıtlı parolalar |\n| [Gizlilik](expanseos://settings/privacy) | Uygulamaların neleri kullanabileceği |\n| [Depolama](expanseos://settings/storage) | Kullanılan alan, dosya arama, yeni dosyaların kaydedildiği yer |\n| [Yedekleme](expanseos://settings/backup) | ExpanseOS’u yedekleme ve geri yükleme |\n\n::: more\nAyrıca bakın: [Masaüstünüzü kişiselleştirin](expanseos://guide/personalize-your-desktop), [Çözünürlüğü ve boyutu değiştirin](expanseos://guide/resolution-and-size), [Kilitleme ve parola](expanseos://guide/lock-and-passcode), [Yedekleme ve geri yükleme](expanseos://guide/backup-and-restore)\n:::\n"
   },
   {
    "id": "browse-the-web",
@@ -749,6 +1000,9 @@
     "WhatsApp",
     "Monitörde Göster"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "ExpanseOS, iPhone’unuza gelen yeni mesajlar ve giriş kodları gibi bildirimleri gösterebilir. Bunun için Apple’ın Kestirmeler uygulamasında bir kez ayarladığınız bir otomasyonu kullanır. iOS 27 veya sonrası gerekir.\n\n## Mesajlar’ı ayarlama\n\n1. Monitörde [Bildirimler ayarları](expanseos://settings/notifications) bölümünü açın. **iPhone Uygulamaları** altında **Nasıl Ayarlanır**’a tıklayın. **Videoyu İzle** adımları gösterir.\n2. **Kısayolu Al**’a tıklayın. iPhone’unuzda **Kestirme Ekle**’ye dokunun.\n3. Kestirmeler’de **Arşiv**’e dönüp **Otomasyon**’a dokunun.\n4. Yeni otomasyonun anahtarını açın.\n\nKestirmeler, kestirmenin Mesajlar’a erişmesine izin verilsin mi diye sorarsa **Her Zaman İzin Ver**’e dokunun.\n\n## Başka bir uygulamayı ayarlama\n\nHer uygulama için bir otomasyon oluşturun.\n\n1. iPhone’unuzdaki Kestirmeler’de **Otomasyon**’u açıp ekle düğmesine dokunun.\n2. **Bildirim**’i, ardından bir uygulama seçin.\n3. **Hemen Çalıştır**’ı açıp **Sonraki**’ye dokunun.\n4. **Yeni Boş Otomasyon**’u seçin.\n5. **Monitörde Göster** eylemini ekleyin.\n6. **Uygulama**, **Başlık**, **Gövde**, **Gönderen** ve **Alıcılar** alanlarını bildirimin karşılık gelen değerlerine ayarlayın.\n7. **Bitti**’ye dokunun.\n\nUygulama ilk bildiriminden sonra **iPhone Uygulamaları** altında görünür. Bildirimlerinin görünüşünü değiştirmek veya kapatmak için orada üzerine tıklayın.\n\n## Bildirimi okuma ve açma\n\nBir bildirimi genişletip tüm metnini okumak için üzerine tıklayın. **Kopyala** metni kopyalar. Uygulamanın adını taşıyan **uygulamasında aç** düğmesi uygulamayı açar.\n\n- Aynı hizmeti ExpanseOS’a web uygulaması olarak yüklediyseniz o, monitörde açılır. Aksi halde uygulama iPhone’unuzda açılır ve siz ExpanseOS’a dönene kadar monitör iPhone’un ekranını gösterir.\n- Hazır Mesajlar kestirmesiyle bir SMS kendi yazışmasında açılır. ExpanseOS’un göndereni araması gerekirse iPhone’unuz kişilerinize erişim için bir kez sorar.\n- Aynı hizmet ExpanseOS’ta açıksa ve bildirim göndermesine izin verilmişse yalnızca onun bildirimini görürsünüz, iPhone’dan ikinci bir kopya gelmez.\n\nMesajlar dışındaki uygulamalarda iOS yalnızca ilk 256 karakteri aktarır. Kalanını okumak için uygulamayı açın.\n\n## Giriş kodu kullanma\n\nKod içeren bir bildirimde, web sayfasında bir kod alanı seçiliyken **Doldur** düğmesi bulunur. Aksi halde **Kodu Kopyala** düğmesi vardır. Bildirim 3 dakika sonra kaldırılır.\n\n## Monitörde hiçbir şey görünmüyorsa\n\n- Otomasyonun Kestirmeler’de açık ve **Hemen Çalıştır** olarak ayarlı olduğunu denetleyin.\n- **Monitörde Göster** alanlarının dolu olduğunu denetleyin.\n- [Bildirimler ayarları](expanseos://settings/notifications) bölümünde **Sessiz** ayarının kapalı ve uygulamanın kapatılmamış olduğunu denetleyin.\n- Masaüstünüzü monitörde tutun. Masaüstü monitörde değilken gelen bildirimler sonradan gösterilmez.\n\nExpanseOS iPhone bildirimlerini kaydetmez. Kapandığında silinirler.\n"
   },
   {
@@ -793,6 +1047,9 @@
     "parolamı unuttum",
     "şifremi unuttum"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "**⌥⌘L** (Alt+Win+L) tuşlarına basın veya menü çubuğunun sol üstündeki ExpanseOS menüsünden **Şimdi Kilitle**’yi seçin.\n\nKilidi açmak için monitörde masaüstü parolanızı yazın. Parola ayarlamadıysanız **iPhone ile Kilidi Aç**’ı seçip Face ID veya iPhone parolanızla onaylayın.\n\n## Parola ayarlama\n\nMasaüstü parolası altı hanelidir. iPhone parolanızdan ayrıdır, ama önce iPhone’unuzda bir parola olmalıdır.\n\n1. [Parola ve Güvenlik ayarları](expanseos://settings/security) bölümünü açın.\n2. **Parola Ayarla…** düğmesine tıklayıp iPhone’unuzda onaylayın.\n3. Altı hane yazın, sonra tekrar yazın.\n\nAynı parola monitörde kayıtlı parolalarınızı göstermek ve doldurmak için de kullanılır.\n\n## Otomatik kilitleme\n\nOtomatik kilitleme, kurulum sırasında veya [Parola ve Güvenlik ayarları](expanseos://settings/security) bölümünde siz seçene kadar kapalıdır:\n\n- **Boştayken kilitle**, 1, 5 veya 15 dakika ya da 1 saat sonra kilitler. Tam ekran video, sunum veya kayıt sırasında kilitlemez.\n- **Ekran koruyucu başladığında veya ekranlar uyuduğunda kilitle.**\n- **Bir ekran bağlandığında kilitle.**\n\nMasaüstü kilitliyken monitörün bağlantısını keserseniz yeniden bağladığınızda da kilitli olur.\n\nKilitli masaüstünde neyin gösterileceğini de seçebilirsiniz. Alarmlar, zamanlayıcılar ve pil uyarıları her zaman görünür.\n\n## Parolanızı unutursanız\n\nKilitli masaüstünde **Parolayı Sıfırla…** öğesini seçin. iPhone’unuzda siz olduğunuzu onaylayın, ardından yeni bir parola seçin.\n"
   },
   {
@@ -830,6 +1087,9 @@
     "kaybolan ayarlar",
     "Notlar",
     "aktarma"
+   ],
+   "apps": [
+    "com.pocketdesktop.system"
    ],
    "body": "ExpanseOS, bir şey değiştiyse her oturumdan sonra ayarlarınızı, masaüstlerinizi ve Notlar’ı iCloud’a yedekler. Son 5 yedeği saklar. iPhone’unuzda iCloud’da oturum açmış olmanız gerekir.\n\nİki şey yedekte yer almaz:\n\n::: cards 2 key folder\n- **Parolalar ve oturumlar.** Geri yüklemeden sonra web sitelerinde yeniden oturum açarsınız.\n- **Diğer dosyalarınız.** ExpanseOS klasörünüz iCloud Drive’daysa zaten oradadır. Bu iPhone’daysa uygulamayı sildiğinizde silinir. Klasörü taşımak için [Depolama ayarları](expanseos://settings/storage) bölümünü açıp **iCloud’a Taşı…** öğesini seçin.\n:::\n\n## Şimdi yedekleme\n\n1. [Yedekleme ayarları](expanseos://settings/backup) bölümünü açın.\n2. **Şimdi Yedekle**’ye tıklayın.\n\nYedekleri iCloud yerine bir klasöre kaydetmek için aynı yerdeki **Değiştir…** düğmesine tıklayın.\n\n## Yedeği geri yükleme\n\n1. [Yedekleme ayarları](expanseos://settings/backup) bölümünü açın.\n2. **Geri Yükle** altında istediğiniz yedeği bulup **Geri Yükle…** düğmesine tıklayın.\n3. İçeriğini denetleyin, ardından **Geri Yükle**’ye tıklayın.\n4. Tamamlamak için ExpanseOS’u kapatıp yeniden açın.\n\nExpanseOS önce iPhone’da şu anda bulunanları yedekler, böylece geri dönebilirsiniz.\n\n## Yeni bir iPhone’a geçme\n\nAynı iCloud hesabında oturum açın, ExpanseOS’u yükleyip açın. Kurulum en son iCloud yedeğinizi önerir. **Geri Yükle**’yi seçin.\n\nKurulum bunu önermezse (örneğin uygulamayı yeniden yükledikten sonra) kurulumu bitirip [Yedekleme ayarları](expanseos://settings/backup) bölümünden geri yükleyin. Yedekleriniz hâlâ oradadır.\n"
   },
@@ -988,6 +1248,10 @@
     "video",
     "bu sayfa çalışmayı durdurdu",
     "bellek"
+   ],
+   "apps": [
+    "com.pocketdesktop.web",
+    "com.pocketdesktop.media"
    ],
    "body": "## Ses yanlış yerden çıkıyor\n\n1. Menü çubuğundaki ses simgesine tıklayın.\n2. **Çıkış Seç…** öğesine tıklayın.\n3. iPhone’unuzda sesin nereden çalınacağını seçin.\n\nBluetooth kulaklıklar, iPhone’unuzda Ayarlar › Bluetooth bölümünde eşledikten sonra orada görünür.\n\niPhone’un kendi hoparlörünü seçtikten sonra monitör kararırsa ses için monitörü veya kulaklığınızı seçin ve [geri bildirim gönderin](expanseos://guide/contact-support).\n\n## Ses düzeyi değişmiyor\n\nSes menüsü ses düzeyinin ekranda ayarlandığını söylüyorsa monitörünüzün veya TV’nizin düğmelerini ya da kumandasını kullanın. HDMI’da ses düzeyini monitör belirler ve iPhone’un düğmeleri bunu değiştirmez.\n\n## Ses yok\n\n- Monitörde hoparlör olup olmadığını denetleyin. Birçoğunda yoktur. Sizinkinde yoksa kulaklık kullanın veya hoparlör bağlayın.\n- Monitörün veya TV’nin sessizde olmadığını denetleyin.\n- Videonun veya web sitesinin kendisinin sessizde olmadığını denetleyin.\n\n## “Bu sayfa çalışmayı durdurdu”\n\nSayfa çok fazla bellek kullandı veya bir sorunla karşılaştı. iOS her web sayfasının kullanabileceği belleği sınırlar ve sınırı aşan sayfayı durdurur.\n\n1. **Yeniden Yükle**’ye tıklayın.\n2. Yine olursa gerekmeyen diğer sekme ve pencereleri kapatıp sayfayı yeniden yükleyin.\n3. Sayfa hâlâ çok ağırsa gerekmeyen uzantıları kapatın.\n\n## Video takılıyor\n\n- Video oynatıcıda daha düşük bir kalite seçin.\n- AirPlay kullanıyorsanız kablo deneyin.\n- iPhone’unuz sıcaksa soğumasını bekleyin. Çok ısındığında iOS onu yavaşlatır.\n\n::: more\nAyrıca bakın: [Web’de gezinin](expanseos://guide/browse-the-web), [Pil, şarj ve ısı](expanseos://guide/battery-charging-and-heat)\n:::\n"
   },

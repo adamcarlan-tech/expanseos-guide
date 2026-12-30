@@ -2,6 +2,7 @@
 title: Zdjęcia, filmy i muzyka
 summary: Przeglądaj zdjęcia z iPhone’a i odtwarzaj pliki wideo i audio.
 tags: [zdjęcia, fotki, pokaz slajdów, wideo, filmy, muzyka, odtwarzacz, MP4, MP3, napisy, live photo, albumy]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## Przeglądanie zdjęć

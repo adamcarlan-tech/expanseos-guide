@@ -2,6 +2,7 @@
 title: Çözünürlüğü ve boyutu değiştirin
 summary: Metni büyütün veya küçültün, sığmayan görüntüyü düzeltin.
 tags: [ölçek, olcek, yakınlaştırma, metin boyutu, yazı boyutu, overscan, ultra geniş, 4k, uzamış görüntü, kesik, çözünürlük, cozunurluk]
+apps: [com.pocketdesktop.system]
 ---
 
 Menüleri, düğmeleri ve metni büyütmek veya küçültmek için [Ekran ve Görünüm](expanseos://settings/display) ayarlarını açıp **Arayüz Boyutu** altından bir boyut seçin.

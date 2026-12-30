@@ -2,6 +2,7 @@
 title: Fotoğraflar, videolar ve müzik
 summary: iPhone’unuzdaki fotoğraflara göz atın, video ve ses dosyalarını oynatın.
 tags: [fotoğraf, fotograf, resim, slayt gösterisi, video, müzik, muzik, medya oynatıcı, MP4, MP3, altyazı, live photo, albüm]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## Fotoğraflarınızı görme

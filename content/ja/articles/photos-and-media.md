@@ -2,6 +2,7 @@
 title: 写真、ビデオ、音楽
 summary: iPhoneの写真を見たり、ビデオやオーディオのファイルを再生したりします。
 tags: [写真, 画像, スライドショー, ビデオ, 動画, 音楽, メディアプレーヤ, MP4, MP3, 字幕, Live Photos, アルバム]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## 写真を見る

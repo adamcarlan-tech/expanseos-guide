@@ -3,6 +3,7 @@ title: Folien präsentieren
 summary: PowerPoint-, Keynote- oder PDF-Folien auf dem Display zeigen, mit Notizen auf dem iPhone.
 tags: [präsentieren, Präsentation, Diashow, Vortrag, PowerPoint, Keynote, PDF, Vortragsnotizen, Referentenansicht, Presenter, Klicker, Beamer]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 Deine Folien füllen das Display, und auf deinem iPhone-Bildschirm siehst du deine Notizen und die nächste Folie.

@@ -2,6 +2,7 @@
 title: Personalize sua mesa
 summary: Mude o fundo, as cores, os ícones e o Dock.
 tags: [papel de parede, fundo de tela, modo escuro, modo claro, cor de destaque, tema, ícones, wallpaper]
+apps: [com.pocketdesktop.system]
 ---
 
 Quase toda a aparência fica em dois lugares: [Monitor e Aparência](expanseos://settings/display) e [Mesa e Dock](expanseos://settings/desktopDock).

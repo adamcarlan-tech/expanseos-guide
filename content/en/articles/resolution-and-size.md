@@ -2,6 +2,7 @@
 title: Change the resolution and size
 summary: Make text larger or smaller, and fix a picture that doesn't fit.
 tags: [scale, zoom, text size, overscan, ultrawide, 4k, stretched, cut off]
+apps: [com.pocketdesktop.system]
 ---
 
 To make menus, buttons and text larger or smaller, open [Display & Appearance](expanseos://settings/display) and choose a size under **Interface Size**.

@@ -27,6 +27,7 @@ changes once published, because links in the app point to it.
     Text starts here.
 
 - `title` and `summary` are required. `tags` are extra search words. `app` marks an article about one built-in app.
+  `apps` lists more apps whose Help menu finds a shared article, written like `tags`: `apps: [com.pocketdesktop.calendar]`.
 - `minVersion` hides the article from older versions of ExpanseOS.
 - The body uses `##` and `###` headings, paragraphs, **bold**, *italic*, `code`, numbered and bulleted lists, simple
   tables, links and pictures. A paragraph starting with `>` is a note.

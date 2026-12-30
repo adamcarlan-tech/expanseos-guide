@@ -2,6 +2,7 @@
 title: Photos, vidéos et musique
 summary: Parcourir les photos de votre iPhone et lire des fichiers vidéo et audio.
 tags: [photos, images, diaporama, vidéo, musique, lecteur multimédia, MP4, MP3, sous-titres, live photo, albums]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## Voir vos photos

@@ -2,6 +2,7 @@
 title: Notifications de l’iPhone sur le moniteur
 summary: Afficher messages, codes de connexion et autres notifications sur votre bureau avec l’app Raccourcis d’Apple.
 tags: [notifications, Messages, SMS, textos, code de vérification, double authentification, 2FA, Raccourcis, automatisation, WhatsApp, Afficher sur le moniteur]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS peut afficher les notifications que reçoit votre iPhone, comme les nouveaux messages et les codes de connexion. Il utilise pour cela une automatisation de l’app Raccourcis d’Apple, à configurer une seule fois. Il vous faut iOS 27 ou ultérieur.

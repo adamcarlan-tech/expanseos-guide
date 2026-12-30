@@ -2,6 +2,7 @@
 title: Takvim, Anımsatıcılar ve Kişiler
 summary: iPhone’unuzda zaten olanları görün ve değiştirin.
 tags: [takvim, anımsatıcı, animsatici, hatırlatıcı, kişiler, kisiler, rehber, etkinlik, randevu, yapılacaklar, Google Takvim, Exchange, izin, davet]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 Bu üç uygulama iPhone’unuzda zaten olanları gösterir. Burada bir şeyi değiştirdiğinizde iPhone’unuzda da değişir.

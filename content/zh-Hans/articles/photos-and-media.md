@@ -2,6 +2,7 @@
 title: 照片、视频和音乐
 summary: 浏览iPhone的照片，播放视频和音频文件。
 tags: [照片, 图片, 相册, 幻灯片, 视频, 音乐, 播放器, MP4, MP3, 字幕, 实况照片, 相簿]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## 查看照片

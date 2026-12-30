@@ -2,6 +2,7 @@
 title: Photos, videos and music
 summary: Browse your iPhone's photos and play video and audio files.
 tags: [photos, pictures, slideshow, video, music, media player, MP4, MP3, subtitles, live photo, albums]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## See your photos

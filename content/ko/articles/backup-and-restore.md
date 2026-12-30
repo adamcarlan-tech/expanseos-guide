@@ -2,6 +2,7 @@
 title: ExpanseOS 백업 및 복원하기
 summary: 자동 백업에 포함되는 것과, 이 iPhone 또는 새 iPhone에서 복원하는 방법입니다.
 tags: [백업, 복원, iCloud, 새 iPhone, 재설치, 설정 사라짐, 메모, 이전, 옮기기]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS는 사용할 때마다 변경 사항이 있으면 설정, 데스크탑, 메모를 iCloud에 백업합니다. 최근 백업 5개를 보관합니다. iPhone에서 iCloud에 로그인되어 있어야 합니다.

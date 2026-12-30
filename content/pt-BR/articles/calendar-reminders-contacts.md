@@ -2,6 +2,7 @@
 title: Calendário, Lembretes e Contatos
 summary: Veja e altere o que já está no seu iPhone.
 tags: [calendário, agenda, lembretes, contatos, evento, compromisso, tarefas, lista de endereços, Google Agenda, Exchange, permissão, convite]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 Esses três apps mostram o que já está no iPhone. Quando você altera algo aqui, muda também no iPhone.

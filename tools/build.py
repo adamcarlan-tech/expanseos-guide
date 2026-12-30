@@ -21,7 +21,7 @@ EMAIL = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 PANES = {"display", "energy", "dateTime", "input", "sound", "desktopDock", "notifications", "privacy", "security",
          "storage", "backup"}
 LAYOUTS = {"beside", "cards", "columns", "flow", "hero", "more", "topics"}
-KEYS = {"title", "summary", "tags", "app", "minVersion"}
+KEYS = {"title", "summary", "tags", "app", "apps", "minVersion"}
 MAX_IMAGE = 1_500_000
 errors = []
 
@@ -54,7 +54,7 @@ def parse(path, where):
         if not colon or key not in KEYS:
             fail(where, f"unknown front matter line: {line!r}")
             continue
-        if key == "tags":
+        if key in ("tags", "apps"):
             meta[key] = [tag.strip() for tag in value.strip("[]").split(",") if tag.strip()]
         else:
             meta[key] = value[1:-1] if len(value) > 1 and value[0] == value[-1] == '"' else value

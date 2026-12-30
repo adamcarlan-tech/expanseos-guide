@@ -2,6 +2,7 @@
 title: Sauvegarder et restaurer
 summary: Ce que contiennent les sauvegardes automatiques, et comment les restaurer sur cet iPhone ou un nouveau.
 tags: [sauvegarde, sauvegarder, restaurer, restauration, iCloud, nouvel iPhone, réinstaller, réglages perdus, Notes, transfert, backup]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS sauvegarde vos réglages, vos bureaux et vos Notes dans iCloud après chaque session, si quelque chose a changé. Il conserve les 5 dernières sauvegardes. Vous devez être connecté à iCloud sur votre iPhone.

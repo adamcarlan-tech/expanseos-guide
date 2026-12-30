@@ -2,6 +2,7 @@
 title: Problems with video and sound
 summary: Choose where sound plays, change the volume and reload a page that stopped.
 tags: [sound, audio, volume, mute, speakers, headphones, HDMI, AirPods, output, video, this page stopped working, memory]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## Sound plays in the wrong place

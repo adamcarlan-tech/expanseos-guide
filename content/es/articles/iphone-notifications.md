@@ -2,6 +2,7 @@
 title: Notificaciones del iPhone en el monitor
 summary: Usa la app Atajos de Apple para ver mensajes, códigos de verificación y otras notificaciones en el escritorio.
 tags: [notificaciones, Mensajes, SMS, código de verificación, dos factores, 2FA, Atajos, automatización, WhatsApp, Mostrar en el monitor]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS puede mostrar las notificaciones que recibe tu iPhone, como mensajes nuevos y códigos de inicio de sesión. Usa una automatización de la app Atajos de Apple que se configura una sola vez. Necesitas iOS 27 o posterior.

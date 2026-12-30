@@ -2,6 +2,7 @@
 title: Probleme mit Video und Ton
 summary: Tonausgabe wählen, Lautstärke ändern und eine stehen gebliebene Seite neu laden.
 tags: [Ton, Sound, Audio, Lautstärke, stumm, Lautsprecher, Kopfhörer, HDMI, AirPods, Ausgabe, Video, Seite funktioniert nicht mehr, Speicher, kein Ton]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## Der Ton kommt aus dem falschen Gerät

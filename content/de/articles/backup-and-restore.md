@@ -2,6 +2,7 @@
 title: Backup und Wiederherstellen
 summary: Was automatische Backups enthalten und wie du sie wiederherstellst.
 tags: [Backup, Sicherung, Datensicherung, wiederherstellen, iCloud, neues iPhone, neu installieren, Einstellungen verloren, Notizen, übertragen, umziehen]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS sichert deine Einstellungen, Schreibtische und Notizen nach jeder Sitzung in iCloud, wenn sich etwas geändert hat. Die letzten 5 Backups bleiben erhalten. Du musst auf deinem iPhone bei iCloud angemeldet sein.

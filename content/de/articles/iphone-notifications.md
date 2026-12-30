@@ -2,6 +2,7 @@
 title: iPhone-Mitteilungen auf dem Monitor
 summary: Mit Apples App „Kurzbefehle“ Nachrichten, Codes und Mitteilungen auf dem Schreibtisch zeigen.
 tags: [Mitteilungen, Benachrichtigungen, Nachrichten, SMS, iMessage, Bestätigungscode, Zwei-Faktor, 2FA, Kurzbefehle, Shortcuts, Automation, WhatsApp, Auf Monitor anzeigen]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS kann die Mitteilungen deines iPhones zeigen, etwa neue Nachrichten und Anmeldecodes. Dafür richtest du einmal eine Automation in Apples App „Kurzbefehle“ ein. Du brauchst iOS 27 oder neuer.

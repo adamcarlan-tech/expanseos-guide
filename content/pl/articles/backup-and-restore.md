@@ -2,6 +2,7 @@
 title: Twórz i przywracaj kopie zapasowe
 summary: Co obejmują automatyczne kopie zapasowe i jak je przywrócić na tym lub nowym iPhonie.
 tags: [kopia zapasowa, backup, przywracanie, iCloud, nowy iPhone, ponowna instalacja, utracone ustawienia, notatki, przenoszenie]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS zapisuje w iCloud kopię ustawień, pulpitów i Notatek po każdej sesji, jeśli coś się zmieniło. Przechowuje 5 ostatnich kopii. Wymaga to zalogowania do iCloud na iPhonie.

@@ -3,6 +3,7 @@ title: スライドを発表する
 summary: PowerPoint、Keynote、PDFのスライドをディスプレイに映し、ノートはiPhoneで確認します。
 tags: [発表, プレゼン, プレゼンテーション, スライドショー, PowerPoint, パワポ, Keynote, PDF, 発表者ノート, 発表者, クリッカー, プロジェクター]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 スライドはディスプレイいっぱいに表示され、iPhoneの画面にはノートと次のスライドが表示されます。

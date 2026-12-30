@@ -2,6 +2,7 @@
 title: 비디오 및 사운드 문제
 summary: 소리 출력 위치를 고르고, 음량을 바꾸고, 멈춘 페이지를 다시 로드합니다.
 tags: [사운드, 소리, 소리 안 남, 음량, 볼륨, 음소거, 스피커, 헤드폰, HDMI, AirPods, 에어팟, 출력, 비디오, 동영상, 페이지가 작동을 멈췄습니다, 메모리]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## 소리가 다른 곳에서 나는 경우

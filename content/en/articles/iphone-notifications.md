@@ -2,6 +2,7 @@
 title: See iPhone notifications on the monitor
 summary: Use Apple's Shortcuts app to show messages, sign-in codes and other notifications on your desktop.
 tags: [notifications, Messages, texts, verification code, two-factor, 2FA, Shortcuts, automation, WhatsApp, Show on Monitor]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS can show the notifications your iPhone gets, such as new messages and sign-in codes. It uses an automation in Apple's Shortcuts app that you set up once. You need iOS 27 or later.

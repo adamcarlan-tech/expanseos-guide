@@ -2,6 +2,7 @@
 title: Cambiar la resolución y el tamaño
 summary: Agranda o reduce el texto y corrige una imagen que no cabe.
 tags: [escala, zoom, tamaño del texto, letra grande, overscan, ultrapanorámico, ultrawide, 4k, estirada, cortada, resolución]
+apps: [com.pocketdesktop.system]
 ---
 
 Para que los menús, los botones y el texto se vean más grandes o más pequeños, abre [Pantalla y apariencia](expanseos://settings/display) y elige un tamaño en **Tamaño de la interfaz**.

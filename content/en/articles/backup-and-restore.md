@@ -2,6 +2,7 @@
 title: Back up and restore ExpanseOS
 summary: What automatic backups include, and how to restore them on this iPhone or a new one.
 tags: [backup, restore, iCloud, new iPhone, reinstall, lost settings, Notes, transfer]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS backs up your settings, desktops and Notes to iCloud after each session, when something has changed. It keeps the last 5 backups. You need to be signed in to iCloud on your iPhone.

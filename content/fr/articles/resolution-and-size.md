@@ -2,6 +2,7 @@
 title: Modifier la résolution et la taille
 summary: Agrandir ou réduire le texte, et corriger une image qui ne s’ajuste pas.
 tags: [échelle, zoom, taille du texte, surbalayage, overscan, ultralarge, ultrawide, 4k, étiré, coupé, rogné]
+apps: [com.pocketdesktop.system]
 ---
 
 Pour agrandir ou réduire les menus, les boutons et le texte, ouvrez [Écran et apparence](expanseos://settings/display) et choisissez une taille sous **Taille de l’interface**.

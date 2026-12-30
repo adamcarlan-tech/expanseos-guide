@@ -2,6 +2,7 @@
 title: 更改分辨率和大小
 summary: 放大或缩小文字，并解决画面不匹配的问题。
 tags: [缩放, 字体大小, 文字大小, 过扫描, 超宽屏, 带鱼屏, 4k, 拉伸, 画面被裁切]
+apps: [com.pocketdesktop.system]
 ---
 
 若要放大或缩小菜单、按钮和文字，请打开“[显示与外观](expanseos://settings/display)”，在“**界面大小**”下选取一种大小。

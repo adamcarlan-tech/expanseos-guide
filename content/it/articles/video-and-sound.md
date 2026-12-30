@@ -2,6 +2,7 @@
 title: Problemi con video e audio
 summary: Scegli dove esce l’audio, cambia il volume e ricarica una pagina che si è fermata.
 tags: [suono, audio, volume, muto, altoparlanti, casse, cuffie, HDMI, AirPods, uscita, video, pagina ha smesso di funzionare, memoria]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## L’audio esce dal posto sbagliato

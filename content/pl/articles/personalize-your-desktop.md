@@ -2,6 +2,7 @@
 title: Spersonalizuj pulpit
 summary: Zmień tło, kolory, ikony i Dock.
 tags: [tapeta, tło, tryb ciemny, tryb jasny, kolor akcentu, motyw, ikony]
+apps: [com.pocketdesktop.system]
 ---
 
 Większość ustawień wyglądu jest w dwóch miejscach: [Wyświetlacz i wygląd](expanseos://settings/display) oraz [Pulpit i Dock](expanseos://settings/desktopDock).

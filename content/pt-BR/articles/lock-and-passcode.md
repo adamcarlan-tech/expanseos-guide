@@ -2,6 +2,7 @@
 title: Bloqueio e código da mesa
 summary: Bloqueie o monitor ao se afastar e desbloqueie com um código ou com o iPhone.
 tags: [bloquear, código, senha, segurança, Face ID, privacidade, bloqueio automático, esqueci o código, travar tela]
+apps: [com.pocketdesktop.system]
 ---
 
 Pressione **⌥⌘L** (Alt+Win+L) ou escolha **Bloquear Agora** no menu ExpanseOS, no canto superior esquerdo da barra de menus.

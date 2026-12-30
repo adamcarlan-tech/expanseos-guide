@@ -2,6 +2,7 @@
 title: Personalizar el escritorio
 summary: Cambia el fondo, los colores, los iconos y el Dock.
 tags: [fondo de pantalla, wallpaper, fondo, modo oscuro, modo claro, color de acento, tema, iconos]
+apps: [com.pocketdesktop.system]
 ---
 
 Casi todo el aspecto se ajusta en dos sitios: [Pantalla y apariencia](expanseos://settings/display) y [Escritorio y Dock](expanseos://settings/desktopDock).

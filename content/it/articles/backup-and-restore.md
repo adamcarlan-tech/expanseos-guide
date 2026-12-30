@@ -2,6 +2,7 @@
 title: Backup e ripristino di ExpanseOS
 summary: Cosa includono i backup automatici e come ripristinarli su questo iPhone o su uno nuovo.
 tags: [backup, ripristino, ripristinare, iCloud, nuovo iPhone, reinstallare, impostazioni perse, Note, trasferire]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS esegue il backup su iCloud di impostazioni, scrivanie e Note dopo ogni sessione, se qualcosa è cambiato. Conserva gli ultimi 5 backup. Devi avere effettuato l’accesso a iCloud sull’iPhone.

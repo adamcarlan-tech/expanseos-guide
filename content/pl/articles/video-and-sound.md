@@ -2,6 +2,7 @@
 title: Problemy z obrazem wideo i dźwiękiem
 summary: Wybierz, gdzie gra dźwięk, zmień głośność i wczytaj ponownie stronę, która przestała działać.
 tags: [dźwięk, audio, głośność, wyciszenie, głośniki, słuchawki, HDMI, AirPods, wyjście, wideo, ta strona przestała działać, pamięć]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## Dźwięk gra nie tam, gdzie trzeba

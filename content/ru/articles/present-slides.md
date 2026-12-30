@@ -3,6 +3,7 @@ title: Показ слайдов
 summary: Показывайте слайды PowerPoint, Keynote или PDF на дисплее, а заметки — на iPhone.
 tags: [показ, презентация, слайд-шоу, PowerPoint, Keynote, PDF, заметки докладчика, докладчик, кликер, проектор]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 Слайды занимают весь дисплей, а на экране iPhone видны заметки и следующий слайд.

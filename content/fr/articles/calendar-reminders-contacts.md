@@ -2,6 +2,7 @@
 title: Calendrier, Rappels et Contacts
 summary: Voir et modifier ce qui se trouve déjà sur votre iPhone.
 tags: [calendrier, agenda, rappels, contacts, événement, rendez-vous, tâches, carnet d’adresses, Google Agenda, Exchange, autorisation, invitation]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 Ces trois apps affichent ce qui se trouve déjà sur votre iPhone. Ce que vous modifiez ici change aussi sur votre iPhone.

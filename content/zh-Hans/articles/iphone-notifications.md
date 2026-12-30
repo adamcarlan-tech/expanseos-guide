@@ -2,6 +2,7 @@
 title: 在显示器上查看iPhone通知
 summary: 用Apple的“快捷指令”App，在桌面上显示信息、验证码和其他通知。
 tags: [通知, 信息, 短信, 验证码, 双重认证, 2FA, 快捷指令, 自动化, WhatsApp, 在显示器上显示]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS可以显示iPhone收到的通知，例如新信息和验证码。这需要在Apple的“快捷指令”App中设置一次自动化。需要iOS 27或更高版本。

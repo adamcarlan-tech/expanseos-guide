@@ -3,6 +3,7 @@ title: Présenter des diapositives
 summary: Afficher des diapositives PowerPoint, Keynote ou PDF à l’écran, avec vos notes sur l’iPhone.
 tags: [présenter, présentation, diaporama, PowerPoint, Keynote, PDF, notes du présentateur, présentateur, télécommande, projecteur]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 Vos diapositives remplissent l’écran, et celui de l’iPhone affiche vos notes et la diapositive suivante.

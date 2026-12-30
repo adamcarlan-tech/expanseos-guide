@@ -167,6 +167,9 @@
     "uitgerekt",
     "afgesneden"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "Wil je menu’s, knoppen en tekst groter of kleiner maken? Open [Scherm en weergave](expanseos://settings/display) en kies een grootte bij **Interfacegrootte**.\n\n## Alles groter of kleiner maken\n\n**Interfacegrootte** verandert alleen de knoppen en tekst van het bureaublad zelf. Zo schaal je alles, ook webpagina’s:\n\n1. Open [Scherm en weergave](expanseos://settings/display).\n2. Zoek bij **Geavanceerde instellingen** naar **Schermschaal**.\n3. Wijzig **Schaal**. ExpanseOS onthoudt dit voor dit scherm.\n\nJe kunt beide ook op je iPhone wijzigen. Tik op het tandwiel.\n\n## De resolutie wijzigen\n\n1. Open [Scherm en weergave](expanseos://settings/display).\n2. Kies onder **Scherm** een grootte naast **Resolutie**. Dit menu verschijnt als je scherm meer dan één grootte biedt.\n3. Klik op **Behoud** als het beeld er goed uitziet. Doe je niets, dan komt na 15 seconden de oude resolutie terug.\n\niPhone verstuurt maximaal 4K. iPhones met een Lightning-poort versturen maximaal 1080p.\n\n> iOS kan een grootte tonen waar je scherm vervolgens niet naar overschakelt. Verandert er niets, kies dan een andere.\n\n## De randen zijn afgesneden\n\nSommige tv’s snijden een deel van het beeld af. Verhoog bij **Overscanmarge** de **Veilige marge** tot je het hele bureaublad ziet.\n\n## Het beeld is uitgerekt op een ultrawide scherm\n\niPhone verstuurt geen beeld dat breder is dan 16:9, dus een ultrawide scherm rekt het uit. Dit is een beperking van iOS. Je kunt het op twee manieren oplossen:\n\n- Kies bij **Monitorvorm** de vorm van je scherm. Het bureaublad vult het dan in de juiste verhoudingen, maar tekst en afbeeldingen zijn iets minder scherp.\n- Stel in het menu van het scherm zelf de beeldverhouding in op 16:9. Je krijgt een scherper beeld met zwarte balken aan de zijkanten.\n"
   },
   {
@@ -328,6 +331,9 @@
     "pictogrammen",
     "iconen"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "Het uiterlijk regel je vooral op twee plekken: [Scherm en weergave](expanseos://settings/display) en [Bureaublad en Dock](expanseos://settings/desktopDock).\n\n::: columns photo circle.lefthalf.filled\n## De achtergrond wijzigen\n\n1. Klik met rechts op het bureaublad en kies **Wijzig achtergrond…**.\n2. Klik op een afbeelding om die op je scherm te bekijken.\n3. Klik op **Pas toe** om hem te houden, of op **Annuleer** om terug te gaan.\n\nWil je een eigen afbeelding gebruiken, klik dan op **Voeg toe uit Foto’s…** of **Voeg toe uit Bestanden…**. Foto’s opent op je iPhone, dus kies de foto daar. Met **Vul** en **Pas aan** bepaal je hoe hij op het scherm staat.\n\n## Donker of licht kiezen\n\n1. Open [Scherm en weergave](expanseos://settings/display).\n2. Kies naast **Modus** voor **Donker**, **Licht** of **Automatisch**. Automatisch volgt je iPhone.\n3. Kies een **Accent**-kleur voor knoppen en selecties.\n\nDe achtergrond heeft een eigen instelling **Weergave** in Bureaublad en Dock, zodat je een donkere afbeelding met lichte vensters kunt houden.\n:::\n\n## De bureaubladsymbolen ordenen\n\nKlik met rechts op het bureaublad om:\n\n- De symbolen op te ruimen met **Ruim op**\n- Ze op naam of soort te ordenen\n- **Lijn uit op raster** aan of uit te zetten\n- Ze te verbergen met **Verberg bureaubladsnelkoppelingen**\n\nSymboolgrootte, grootte van de namen en tussenruimte stel je in bij [Bureaublad en Dock](expanseos://settings/desktopDock).\n\n## Iets aan het bureaublad toevoegen\n\nKlik met rechts op een app in het Dock of de Launcher, of op een bestand in Bestanden, en kies **Voeg toe aan bureaublad**. Wil je het weghalen, klik er dan met rechts op en kies **Verwijder van bureaublad**. De app of het bestand zelf wordt niet verwijderd.\n\n::: more\nZie ook: [De Launcher en het Dock gebruiken](expanseos://guide/launcher-and-dock), [Resolutie en grootte wijzigen](expanseos://guide/resolution-and-size)\n:::\n"
   },
   {
@@ -421,6 +427,32 @@
    "body": "Open [Notities](expanseos://app/com.pocketdesktop.text), druk op **⌘N** (Win+N) en typ. Je notitie wordt vanzelf bewaard.\n\n## Een notitie opmaken\n\nSelecteer wat tekst en gebruik het menu **Indeling** of een toetsencombinatie:\n\n- **Vet**, *cursief* en onderstreept: **⌘B**, **⌘I**, **⌘U** (Win+B, Win+I, Win+U)\n- Koppen: **⌘1**, **⌘2**, **⌘3**, en **⌘0** voor gewone tekst\n- Checklist: **⇧⌘L** (Shift+Win+L)\n- Link: **⌘K** (Win+K)\n\nWil je een afbeelding of bestand toevoegen, kies dan **Voeg afbeelding/bijlage in…**.\n\n## Notities ordenen\n\nKlik met rechts op een notitie om hem bovenaan vast te zetten, de naam te wijzigen, hem te dupliceren of te verwijderen. Mappen staan in de navigatiekolom.\n\nVerwijderde notities blijven in de prullenmand tot je ze definitief verwijdert. Open de prullenmand in Notities om er een terug te zetten.\n\n::: columns iphone laptopcomputer\n## Je notities op je iPhone gebruiken\n\n- **Zonder scherm:** open ExpanseOS op je iPhone om dezelfde notities te lezen en te schrijven.\n- **Terwijl de monitor is verbonden:** kies **Wijzig op iPhone** om op het iPhone-scherm verder te gaan met de notitie.\n\n## Je notities op een Mac gebruiken\n\nBewaar de map ExpanseOS in iCloud Drive ([Instellingen voor opslag](expanseos://settings/storage)). Je notities zijn dan gewone tekstbestanden in iCloud Drive, in **ExpanseOS › Notes**. Open ze in elke teksteditor.\n:::\n\n## Je Apple-notities\n\niOS laat andere apps de notities van de iPhone zelf niet lezen, dus die verschijnen hier niet. Open [icloud.com/notes](https://www.icloud.com/notes) in Web en log in met je Apple Account om erbij te komen. Wat je daar wijzigt, wordt gesynchroniseerd met je iPhone.\n"
   },
   {
+   "id": "viewer",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.pdf",
+   "title": "Pdf’s en afbeeldingen openen en markeren",
+   "summary": "Lees, markeer, vul in en bewaar pdf’s en afbeeldingen in Viewer.",
+   "tags": [
+    "viewer",
+    "pdf",
+    "afbeelding",
+    "foto",
+    "markeren",
+    "annoteren",
+    "ondertekenen",
+    "formulier invullen",
+    "accentueren",
+    "bijsnijden",
+    "draaien",
+    "formaat wijzigen",
+    "exporteren",
+    "wachtwoord",
+    "voorvertoning"
+   ],
+   "app": "com.pocketdesktop.pdf",
+   "body": "Dubbelklik op een pdf of afbeelding in [Bestanden](expanseos://app/com.pocketdesktop.files), of open [Viewer](expanseos://app/com.pocketdesktop.pdf) en druk op **⌘O** (Win+O).\n\n## Lezen\n\n- **Tekst zoeken in een pdf:** druk op **⌘F** (Win+F).\n- **Naar een pagina gaan:** druk op **⌥⌘G** (Alt+Win+G).\n- **Zoomen:** druk op **⌘+** of **⌘-** (Win+plus of Win+min). **⌘0** (Win+0) toont de ware grootte.\n- **Miniaturen, overzicht, één pagina of doorlopend:** kies ze in het menu **Weergave**.\n\nHeeft een pdf een wachtwoord, typ het dan en klik op **Ontgrendel**.\n\n## Markeren\n\nDruk op **⇧⌘A** (Shift+Win+A) om de markeringsknoppenbalk te tonen. Je kunt tekenen, accentueren, lijnen, vormen en tekst toevoegen, en in een pdf ook opmerkingen. Wil je een pdf-formulier invullen, klik dan op een veld en typ. Met **Markeer formuliervelden** in het menu **Weergave** zie je waar ze zitten.\n\n## Een afbeelding wijzigen\n\nGebruik het menu **Gereedschappen**:\n\n- **Bijsnijden:** druk op **⌘K** (Win+K), sleep het kader en druk dan op **Return**.\n- **Draaien:** druk op **⌘L** of **⌘R** (Win+L of Win+R).\n- **Formaat wijzigen:** kies **Pas formaat aan…**.\n- **Details:** kies **Toon info**.\n\nSommige afbeeldingen, zoals bewegende GIF’s, kun je alleen bekijken.\n\n## Bewaren\n\nDruk op **⌘S** (Win+S) om te bewaren, of op **⇧⌘S** (Shift+Win+S) om een kopie te bewaren. Wil je een afbeelding in een andere structuur bewaren, kies dan **Exporteer…** in het menu **Bestand**.\n\n::: more\nWil je een pdf aan publiek laten zien, lees dan [Dia’s presenteren](expanseos://guide/present-slides).\n:::\n"
+  },
+  {
    "id": "office-documents",
    "section": "apps",
    "symbol": "doc.text",
@@ -465,6 +497,9 @@
     "beamer"
    ],
    "app": "com.pocketdesktop.office",
+   "apps": [
+    "com.pocketdesktop.pdf"
+   ],
    "body": "Je dia’s vullen het scherm en op je iPhone-scherm zie je je notities en de volgende dia.\n\n1. Open een PowerPoint- of Keynote-bestand vanuit [Bestanden](expanseos://app/com.pocketdesktop.files). Het opent in Presentaties.\n2. Kies **Weergave › Presenteer vanaf begin** (**⇧⌘Return**, Shift+Win+Enter). Wil je beginnen bij de huidige dia, druk dan op **⌥⌘Return** (Alt+Win+Enter).\n3. Druk op **Esc** om te stoppen, of beëindig de voorstelling op je iPhone.\n\nPdf’s werken op dezelfde manier. Open er een in Viewer en kies **Presenteer vanaf begin**. Pdf’s hebben geen sprekersnotities.\n\n## De voorstelling bedienen\n\n| Om dit te doen | Op je iPhone-scherm | Op een toetsenbord |\n|---|---|---|\n| Volgende dia | Veeg naar links | **→** of **Spatiebalk** |\n| Vorige dia | Veeg naar rechts | **←** |\n| Zwart scherm | Tik op **Zwart** | **B** |\n| Naar een dia gaan | | Typ het nummer en druk op **Return** |\n\nOp je iPhone staat ook een timer. Maak de notities groter of kleiner met de twee knoppen voor de tekstgrootte.\n\nWil je iets op de dia aanwijzen, tik dan op de aanwijzerknop op je iPhone. De iPhone wordt een trackpad tot je teruggaat naar de presentatorweergave.\n\n## Goed om te weten\n\n- Tijdens het presenteren verbergen meldingen hun inhoud. Je kunt dit wijzigen bij [Meldingen](expanseos://settings/notifications).\n- In Keynote-bestanden verschijnen tabellen en diagrammen die in delen worden opgebouwd in hun geheel.\n- Keynote-bestanden met een wachtwoord kunnen niet worden geopend. Verwijder eerst het wachtwoord in Keynote.\n\n::: more\nWil je een presentatie wijzigen, zie dan [Office-documenten openen en bewerken](expanseos://guide/office-documents).\n:::\n"
   },
   {
@@ -488,7 +523,80 @@
     "toestemming",
     "uitnodigen"
    ],
+   "apps": [
+    "com.pocketdesktop.calendar",
+    "com.pocketdesktop.reminders",
+    "com.pocketdesktop.contacts"
+   ],
    "body": "Deze drie apps tonen wat al op je iPhone staat. Als je hier iets wijzigt, verandert het ook op je iPhone.\n\nKlik de eerste keer dat je een app opent op **Ga door** en geef toegang op je iPhone-scherm.\n\n## Agenda\n\nOpen [Agenda](expanseos://app/com.pocketdesktop.calendar) om je agenda’s van iCloud, Google, Exchange en andere te zien.\n\n::: cards 2 calendar.badge.plus arrow.up.and.down.and.arrow.left.and.right calendar 1.square\n- **Een activiteit toevoegen:** dubbelklik op een tijd of druk op **⌘N** (Win+N).\n- **Een activiteit verplaatsen:** sleep hem.\n- **De weergave wijzigen:** druk op **⌘1** tot en met **⌘4** (Win+1 tot en met Win+4).\n- **Naar vandaag gaan:** druk op **⌘T** (Win+T).\n:::\n\nMensen uitnodigen doe je op je iPhone. ExpanseOS bewaart eerst de activiteit, daarna voeg je ze daar toe.\n\n## Herinneringen\n\nOpen [Herinneringen](expanseos://app/com.pocketdesktop.reminders) om je lijsten te zien.\n\n- **Een herinnering toevoegen:** druk op **⌘N** (Win+N).\n- **Een datum, herhaling of prioriteit toevoegen:** selecteer de herinnering en druk op **⌘I** (Win+I) voor de details.\n- **Een herinnering voltooien:** druk op **⌘Return** (Win+Enter).\n\n## Contacten\n\nOpen [Contacten](expanseos://app/com.pocketdesktop.contacts) om contacten te zoeken, toe te voegen, te wijzigen en te verwijderen, en ze in lijsten te groeperen.\n\nGesprekken en berichten gaan verder op je iPhone. Klik op **Bel** of **Bericht** en rond het af op het iPhone-scherm.\n\nEen contact dat je verwijdert, verdwijnt ook van je iPhone en van andere apparaten met hetzelfde account. Dit kan niet ongedaan worden gemaakt.\n\n## Als een app niets toont\n\nMogelijk staat de toegang uit. Open op je iPhone **Instellingen › ExpanseOS** en geef volledige toegang tot Agenda’s, Herinneringen of Contacten.\n"
+  },
+  {
+   "id": "calendar",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calendar",
+   "title": "Je tijd plannen in Agenda",
+   "summary": "Voeg activiteiten uit de agenda’s van je iPhone toe, verplaats ze en zoek ze.",
+   "tags": [
+    "agenda",
+    "kalender",
+    "activiteit",
+    "afspraak",
+    "vergadering",
+    "planning",
+    "dag",
+    "week",
+    "maand",
+    "lijst",
+    "herhalen",
+    "melding",
+    "herinnering",
+    "uitnodiging"
+   ],
+   "app": "com.pocketdesktop.calendar",
+   "body": "[Agenda](expanseos://app/com.pocketdesktop.calendar) toont de agenda’s op je iPhone, en je wijzigingen worden daar bewaard.\n\n## Een activiteit toevoegen\n\n- **Snel:** dubbelklik op een tijd of sleep over de uren die je wilt. Typ een titel en klik op **Voeg toe**.\n- **Met alle details:** druk op **⌘N** (Win+N). Stel locatie, herhaling, meldingen en agenda in en klik op **Bewaar**.\n\n## Een activiteit wijzigen\n\n- **Openen:** dubbelklik erop, of selecteer hem en druk op **⌘E** (Win+E).\n- **Verplaatsen:** sleep hem. Sleep de onderrand om hem langer of korter te maken.\n- **Kopiëren:** druk op **⌘C** en **⌘V** (Win+C en Win+V), of op **⌘D** (Win+D) om hem te dupliceren.\n- **Verwijderen:** selecteer hem en druk op **⌫** (Backspace).\n- **Herstellen:** druk op **⌘Z** (Win+Z).\n\n## De weg vinden\n\n- **Dag, Week, Maand of Lijst:** druk op **⌘1** tot en met **⌘4** (Win+1 tot en met Win+4).\n- **Eerder of later:** druk op **⌘←** of **⌘→** (Win+← of Win+→). **⌘T** (Win+T) gaat naar vandaag.\n- **Zoeken:** druk op **⌘F** (Win+F).\n- **Een agenda verbergen:** klik erop in de navigatiekolom. Houd **⌥** (Alt) ingedrukt en klik om alleen die ene te tonen.\n\n::: more\nOver toestemming en uitnodigingen lees je in [Agenda, Herinneringen en Contacten](expanseos://guide/calendar-reminders-contacts).\n:::\n"
+  },
+  {
+   "id": "reminders",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.reminders",
+   "title": "Taken bijhouden in Herinneringen",
+   "summary": "Voeg herinneringen toe, geef ze een datum en prioriteit, en vink ze af.",
+   "tags": [
+    "herinneringen",
+    "to-do",
+    "todo",
+    "taak",
+    "checklist",
+    "lijst",
+    "vervaldatum",
+    "herhalen",
+    "prioriteit",
+    "voltooid"
+   ],
+   "app": "com.pocketdesktop.reminders",
+   "body": "[Herinneringen](expanseos://app/com.pocketdesktop.reminders) toont de lijsten op je iPhone, en je wijzigingen worden daar bewaard.\n\n## Toevoegen en voltooien\n\n1. Kies een lijst in de navigatiekolom.\n2. Druk op **⌘N** (Win+N), typ de herinnering en druk op **Return**.\n3. Wil je hem afvinken, selecteer hem dan en druk op **⌘Return** (Win+Enter).\n\nVoor een nieuwe lijst druk je op **⇧⌘N** (Shift+Win+N).\n\n## Details toevoegen\n\nSelecteer eerst een herinnering.\n\n- **Vervaldatum:** druk op **⌘D** (Win+D).\n- **Notities, tijd en herhaling:** druk op **⌘I** (Win+I) om de details te tonen.\n- **Prioriteit:** druk op **⌥1**, **⌥2** of **⌥3** (Alt+1, 2 of 3) voor laag, normaal of hoog. **⌥0** (Alt+0) verwijdert de prioriteit.\n- **Een andere lijst:** klik met rechts op de herinnering en kies **Verplaats naar lijst**.\n\n## Zien wat er moet gebeuren\n\nDruk op **⌘1** tot en met **⌘4** (Win+1 tot en met Win+4) voor **Vandaag**, **Gepland**, **Alles** en **Voltooid**. Zoeken doe je met **⌘F** (Win+F).\n\n## Een fout herstellen\n\nDruk op **⌘Z** (Win+Z) om te herstellen. Je kunt herinneringen ook knippen, kopiëren en plakken, of verwijderen met **⌫** (Backspace).\n\n::: more\nOver toestemming voor je herinneringen lees je in [Agenda, Herinneringen en Contacten](expanseos://guide/calendar-reminders-contacts).\n:::\n"
+  },
+  {
+   "id": "contacts",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.contacts",
+   "title": "Je contacten beheren",
+   "summary": "Vind mensen, wijzig hun kaarten en mail, bericht of bel ze.",
+   "tags": [
+    "contacten",
+    "adresboek",
+    "mensen",
+    "telefoonnummer",
+    "e-mail",
+    "bellen",
+    "bericht",
+    "lijst",
+    "groep",
+    "verjaardag",
+    "foto"
+   ],
+   "app": "com.pocketdesktop.contacts",
+   "body": "[Contacten](expanseos://app/com.pocketdesktop.contacts) toont de contacten op je iPhone, en je wijzigingen worden daar bewaard.\n\n## Toevoegen en wijzigen\n\n- **Iemand zoeken:** druk op **⌘F** (Win+F) en typ.\n- **Nieuw contact:** druk op **⌘N** (Win+N).\n- **Een kaart wijzigen:** selecteer de persoon en druk op **⌘E** (Win+E). Je kunt een foto, nummers, adressen, een verjaardag en meer toevoegen.\n- **Een gegeven kopiëren:** klik erop en druk op **⌘C** (Win+C).\n\n## Contact opnemen\n\nSelecteer iemand en gebruik dan het menu **Contact**:\n\n- **Nieuwe e-mail:** **⇧⌘E** (Shift+Win+E)\n- **Bericht op iPhone:** **⇧⌘M** (Shift+Win+M)\n- **Bel op iPhone:** **⇧⌘C** (Shift+Win+C)\n\nJe kunt ook **Open website** of **Toon adres in Kaarten** kiezen.\n\n## Lijsten maken\n\nKies **Nieuwe lijst…** in het menu **Bestand**. Klik met rechts op een contact en kies **Lijsten** om het aan een lijst toe te voegen. Houd **⌘** (Win) ingedrukt en klik om meerdere mensen te selecteren.\n\n## Verwijderen\n\nSelecteer een contact en druk op **⌫** (Backspace). Het verdwijnt dan ook van je iPhone en van andere apparaten met hetzelfde account, en dat kun je niet herstellen.\n\n::: more\nOver toestemming voor je contacten lees je in [Agenda, Herinneringen en Contacten](expanseos://guide/calendar-reminders-contacts).\n:::\n"
   },
   {
    "id": "photos-and-media",
@@ -510,7 +618,126 @@
     "live photo",
     "albums"
    ],
+   "apps": [
+    "com.pocketdesktop.photos",
+    "com.pocketdesktop.media"
+   ],
    "body": "## Je foto’s bekijken\n\n1. Open [Foto’s](expanseos://app/com.pocketdesktop.photos) en klik op **Ga door**.\n2. Kies op je iPhone-scherm of je alle foto’s deelt of alleen sommige.\n3. Dubbelklik op een foto om hem groot te zien. Ga met **←** en **→** naar de volgende.\n\nEr wordt niets gekopieerd of geüpload. Nieuwe foto’s die je maakt, verschijnen vanzelf.\n\n::: cards 3 play.rectangle.on.rectangle info.circle photo.on.rectangle\n- **Diavoorstelling:** druk op **⌥⌘S** (Alt+Win+S).\n- **Details van een foto:** druk op **⌘I** (Win+I).\n- **Grotere of kleinere miniaturen:** druk op **⌘+** of **⌘-** (Win+plus of Win+min).\n:::\n\nFoto’s toont alleen je bibliotheek. Gebruik de app Foto’s op je iPhone om een foto te wijzigen of te verwijderen. Wil je hier met een kopie van een foto werken, open hem dan en kies **Open in Viewer** in het menu **Bestand**.\n\nHeb je alleen sommige foto’s gedeeld, kies dan **Beheer selectie…** om er meer toe te voegen. Albums verschijnen als je alle foto’s deelt.\n\n## Een video- of audiobestand afspelen\n\nDubbelklik op het bestand in [Bestanden](expanseos://app/com.pocketdesktop.files). Het opent in [Mediaspeler](expanseos://app/com.pocketdesktop.media), die MP4-, MOV-, M4V-, MP3-, M4A-, WAV- en AIFF-bestanden afspeelt.\n\n::: cards 2 playpause arrow.up.left.and.arrow.down.right gauge.with.dots.needle.67percent captions.bubble\n- **Afspelen of pauzeren:** druk op de **spatiebalk**.\n- **Volledig scherm:** druk op **⌃⌘F** (Ctrl+Win+F).\n- **Sneller of langzamer:** druk op **⌘]** of **⌘[** (Win+] of Win+[).\n- **Ondertiteling en talen:** kies ze in het menu **Afspelen**, als het bestand die heeft.\n:::\n\nGebruik voor streamingdiensten [Web](expanseos://app/com.pocketdesktop.web) of een [web-app](expanseos://guide/web-apps). Speelt iets niet af, zie dan [Problemen met video en geluid](expanseos://guide/video-and-sound).\n"
+  },
+  {
+   "id": "photos",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.photos",
+   "title": "Je foto’s bekijken",
+   "summary": "Zoek, vergroot en speel de foto’s van je iPhone af op de monitor.",
+   "tags": [
+    "foto’s",
+    "fotos",
+    "afbeeldingen",
+    "albums",
+    "favorieten",
+    "video’s",
+    "schermafbeeldingen",
+    "screenshots",
+    "diavoorstelling",
+    "zoomen",
+    "live photo",
+    "panorama"
+   ],
+   "app": "com.pocketdesktop.photos",
+   "body": "[Foto’s](expanseos://app/com.pocketdesktop.photos) toont de fotobibliotheek op je iPhone.\n\n## Een foto vinden\n\n- **Navigatiekolom:** kies je hele bibliotheek, **Favorieten**, een mediatype zoals **Video’s** of **Schermafbeeldingen**, of een album.\n- **Op datum:** druk op **⌃⌘2**, **⌃⌘3** of **⌃⌘4** (Ctrl+Win+2, 3 of 4) om de bibliotheek te groeperen op jaar, maand of dag. **⌃⌘1** (Ctrl+Win+1) toont alle foto’s.\n- **Toetsenbord:** verplaats met de pijltoetsen en druk op **Return** om te openen.\n\n## Van dichtbij bekijken\n\nDubbelklik op een foto om hem te openen.\n\n- **Volgende of vorige:** druk op **←** of **→**.\n- **Zoomen:** druk op **⌘+** of **⌘-** (Win+plus of Win+min). **⌘0** (Win+0) toont de ware grootte en **⌘9** (Win+9) past de foto in het venster.\n- **Details:** druk op **⌘I** (Win+I).\n- **Terug naar de bibliotheek:** druk op **Esc**.\n\n## Een diavoorstelling afspelen\n\nDruk op **⌥⌘S** (Alt+Win+S). Druk op de **spatiebalk** om te pauzeren en op **Esc** om te stoppen. Je kunt kiezen hoelang elk onderdeel in beeld blijft.\n\n::: more\nAlleen bepaalde foto’s delen en op een kopie werken lees je in [Foto’s, video’s en muziek](expanseos://guide/photos-and-media).\n:::\n"
+  },
+  {
+   "id": "media-player",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.media",
+   "title": "Video en audio afspelen",
+   "summary": "Bedien het afspelen, de snelheid, het geluid en de ondertiteling in Mediaspeler.",
+   "tags": [
+    "mediaspeler",
+    "video",
+    "audio",
+    "muziek",
+    "film",
+    "MP4",
+    "MOV",
+    "MP3",
+    "ondertiteling",
+    "afspeelsnelheid",
+    "volledig scherm",
+    "herhalen"
+   ],
+   "app": "com.pocketdesktop.media",
+   "body": "[Mediaspeler](expanseos://app/com.pocketdesktop.media) speelt MP4-, MOV-, M4V-, MP3-, M4A-, WAV- en AIFF-bestanden af. Dubbelklik op een bestand in [Bestanden](expanseos://app/com.pocketdesktop.files), of druk in Mediaspeler op **⌘O** (Win+O). Je kunt ook een video kiezen met **Kies uit Foto’s**.\n\n## Het afspelen bedienen\n\n| Combinatie | Windows-toetsenbord | Wat het doet |\n|---|---|---|\n| **Spatiebalk** | Spatiebalk | Afspelen of pauzeren |\n| **←** en **→** | ← en → | 5 seconden overslaan |\n| **J** en **L** | J en L | 10 seconden overslaan |\n| **↑** en **↓** | ↑ en ↓ | Volume wijzigen |\n| **M** | M | Geluid uit |\n| **F** | F | Volledig scherm |\n| **⌘]** en **⌘[** | Win+] en Win+[ | Sneller of langzamer |\n| **⌘0** | Win+0 | Normale snelheid |\n| **⌘I** | Win+I | Details van het bestand tonen |\n\n## Herhalen, geluid en ondertiteling\n\nIn het menu **Afspelen** staat **Herhaal**. Heeft een bestand meer dan één audiospoor of ondertiteling, dan kies je die daar ook.\n\n## Verder waar je was\n\nMediaspeler onthoudt waar je in een bestand was. Recente bestanden staan in het menu **Bestand**.\n\n::: more\nHoor je niets, lees dan [Problemen met video en geluid](expanseos://guide/video-and-sound).\n:::\n"
+  },
+  {
+   "id": "capture",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.capture",
+   "title": "Schermafbeeldingen en opnamen maken",
+   "summary": "Leg het bureaublad vast of neem het op, of je camera of microfoon.",
+   "tags": [
+    "opname",
+    "schermafbeelding",
+    "screenshot",
+    "schermopname",
+    "opnemen",
+    "camera",
+    "microfoon",
+    "spraakmemo",
+    "audio",
+    "aftellen",
+    "PNG",
+    "JPEG"
+   ],
+   "app": "com.pocketdesktop.capture",
+   "body": "Open [Opname](expanseos://app/com.pocketdesktop.capture), of druk op **⌃⇧⌘5** (Ctrl+Shift+Win+5) om de knoppenbalk te tonen.\n\n## Een schermafbeelding maken\n\n- **Hele bureaublad:** druk op **⌃⇧⌘3** (Ctrl+Shift+Win+3).\n- **Een gebied:** druk op **⌃⇧⌘4** (Ctrl+Shift+Win+4) en sleep. Druk op de **spatiebalk** om in plaats daarvan een venster te kiezen.\n\nSchermafbeeldingen worden bewaard in **Op mijn iPhone › ExpanseOS › Schermafbeeldingen**. Bij **Opties** kun je een andere map kiezen, PNG of JPEG instellen, de aanwijzer meenemen of **Bekijk vóór het bewaren** kiezen.\n\n## Het bureaublad opnemen\n\n1. Kies in de knoppenbalk **Neem scherm op**, **Neem venster op** of **Neem geselecteerd gebied op**.\n2. Kies bij **Opties** eventueel een microfoon en een aftelklok.\n3. Klik op **Neem op**.\n4. Druk op **⌃⌘Esc** (Ctrl+Win+Esc) om te stoppen.\n\n## Camera of audio opnemen\n\nKies **Camera** of **Audio** in de knoppenbalk, klik op **Open Camera** of **Open Audio** en kies dan **Start opname** in het menu **Opname**. Geef toegang op je iPhone-scherm als daarom wordt gevraagd.\n\n## Een opname bewaren\n\nEen voltooide opname opent in Mediaspeler en is nog niet bewaard. Kies **Bewaar…**, of **Verwijder…** als je hem niet wilt houden.\n\n> Een opname stopt als ExpanseOS naar de achtergrond gaat of het scherm wordt losgekoppeld. Wat al was opgenomen, blijft behouden.\n"
+  },
+  {
+   "id": "calculator",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.calculator",
+   "title": "Rekenen en eenheden omrekenen",
+   "summary": "Gewone en wetenschappelijke berekeningen, eenheden omrekenen en een geschiedenis van je uitkomsten.",
+   "tags": [
+    "rekenmachine",
+    "calculator",
+    "rekenen",
+    "som",
+    "wetenschappelijk",
+    "omrekenen",
+    "eenheden",
+    "lengte",
+    "gewicht",
+    "temperatuur",
+    "gegevensgrootte",
+    "procent",
+    "geschiedenis"
+   ],
+   "app": "com.pocketdesktop.calculator",
+   "body": "Open [Rekenmachine](expanseos://app/com.pocketdesktop.calculator) en typ. Druk op **Return** voor de uitkomst.\n\n## Een modus kiezen\n\n- **Standaard:** **⌘1** (Win+1)\n- **Wetenschappelijk:** **⌘2** (Win+2). Druk op **⌘R** (Win+R) om te wisselen tussen graden en radialen.\n- **Omrekenen:** **⌘3** (Win+3)\n\n## Eenheden omrekenen\n\nReken lengte, oppervlakte, volume, massa, temperatuur, snelheid en gegevensgrootte om. Druk op **⌘F** (Win+F) om een eenheid te zoeken, en op **⇧⌘S** (Shift+Win+S) om de twee eenheden om te wisselen. **Hoge precisie** in het menu **Weergave** toont meer cijfers.\n\n## Je geschiedenis gebruiken\n\nDruk op **⌘Y** (Win+Y) om de geschiedenis te tonen of te verbergen. Klik met rechts op een regel en kies **Gebruik resultaat** of **Gebruik uitdrukking** om er weer mee te werken. **Wis geschiedenis…** staat in het menu **Wijzig**.\n\n## Kopiëren en plakken\n\n- **De uitkomst kopiëren:** **⌘C** (Win+C)\n- **De uitdrukking kopiëren:** **⇧⌘C** (Shift+Win+C)\n- **Plakken:** **⌘V** (Win+V)\n\nVoor een snelle som kun je die ook in de [Launcher](expanseos://launcher) typen.\n"
+  },
+  {
+   "id": "clock",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.clock",
+   "title": "Wereldklok, stopwatch en timers",
+   "summary": "Bekijk de tijd in andere steden, klok iets of stel een aftelklok in.",
+   "tags": [
+    "klok",
+    "tijd",
+    "wereldklok",
+    "tijdzone",
+    "stad",
+    "stopwatch",
+    "ronde",
+    "timer",
+    "aftellen",
+    "wekker",
+    "alarmgeluid"
+   ],
+   "app": "com.pocketdesktop.clock",
+   "body": "[Klok](expanseos://app/com.pocketdesktop.clock) heeft drie weergaven. Wissel met **⌘1**, **⌘2** en **⌘3** (Win+1, 2 en 3).\n\n## Wereldklok\n\nDruk op **⌘N** (Win+N), typ een stad of land en kies het. Sleep een stad om de volgorde te wijzigen. Klik met rechts op een stad om hem te verplaatsen of te verwijderen.\n\n## Stopwatch\n\n- **Starten of stoppen:** druk op de **spatiebalk**.\n- **Ronde:** druk op **L** terwijl hij loopt.\n- **Opnieuw instellen:** druk op **R** als hij stilstaat.\n\n## Timers\n\n1. Open **Timers**.\n2. Klik op een vaste tijd van 1 minuut tot 1 uur, of kies **Eigen…** (**⌘N**, Win+N) en typ de duur.\n3. Kies het geluid bij **Als timer afloopt**.\n\nJe kunt meerdere timers tegelijk laten lopen. Je kunt ook het venster van Klok sluiten: ExpanseOS meldt het nog steeds als een timer afloopt.\n\nWil je de tijd in de menubalk als 12-uurs of 24-uurs tonen, open dan de [instellingen voor Datum en tijd](expanseos://settings/dateTime).\n"
   },
   {
    "id": "terminal",
@@ -559,6 +786,30 @@
    ],
    "app": "com.pocketdesktop.taskmanager",
    "body": "Is je iPhone heet of loopt de batterij snel leeg, zoek dan het drukste venster in [Taakbeheer](expanseos://app/com.pocketdesktop.taskmanager) en sluit het of laad het opnieuw.\n\n1. Open Taakbeheer.\n2. Kies **Weergave › Sorteer op energieverbruik**. De drukste vensters staan bovenaan.\n3. Klik met rechts op het venster en kies **Laad opnieuw**. Dit verhelpt een drukke webpagina vaak.\n4. Nog steeds druk? Klik er weer met rechts op en kies **Sluit venster**. Reageert het niet, kies dan **Forceer stop…**.\n\n## Wat de getallen betekenen\n\n- **Warmte, batterij en iPhone-processor** zijn exact.\n- Het **energieverbruik** van elk venster is een schatting, omdat iOS het exacte verbruik per pagina niet deelt.\n- **Download en upload** tonen de netwerksnelheid van je hele iPhone, niet alleen van ExpanseOS.\n- **In slaapstand** betekent dat een webpagina rust om geheugen te besparen. Ze wordt weer actief als je het venster opent.\n\n## Een app zit vast\n\nDaarvoor heb je Taakbeheer niet nodig. Druk op **⌥⌘Esc** (Alt+Win+Esc), kies de app en forceer de stop.\n\n::: more\nMeer manieren om stroom te besparen vind je in [Batterij, opladen en warmte](expanseos://guide/battery-charging-and-heat).\n:::\n"
+  },
+  {
+   "id": "system-settings",
+   "section": "apps",
+   "symbol": "com.pocketdesktop.system",
+   "title": "Instellingen wijzigen",
+   "summary": "Vind de instelling die je zoekt voor scherm, aanwijzer, toetsenbord, geluid, vergrendeling en meer.",
+   "tags": [
+    "systeem",
+    "systeeminstellingen",
+    "instellingen",
+    "voorkeuren",
+    "opties",
+    "configuratiescherm",
+    "tijdnotatie",
+    "tijdzone",
+    "spelling",
+    "scrollen",
+    "privacy",
+    "toestemmingen",
+    "opslag"
+   ],
+   "app": "com.pocketdesktop.system",
+   "body": "Kies **Systeeminstellingen…** in het menu ExpanseOS, of open [Instellingen](expanseos://app/com.pocketdesktop.system). Kies een onderwerp in de navigatiekolom of in het menu **Weergave**.\n\nJe kunt ook in de [Launcher](expanseos://launcher) typen wat je wilt wijzigen, zoals *donkere modus*.\n\n## Wat staat waar\n\n| Instellingen | Wat je daar wijzigt |\n|---|---|\n| [Scherm en weergave](expanseos://settings/display) | Licht of donker, accentkleur, grootte van tekst en regelaars, schermvorm |\n| [Bureaublad en Dock](expanseos://settings/desktopDock) | Achtergrond, bureaubladsymbolen, plaats en grootte van het Dock |\n| [Invoer en toetsenbord](expanseos://settings/input) | Snelheid van trackpad en muis, scrollen, spelling |\n| [Geluid](expanseos://settings/sound) | Volume en uitvoer |\n| [Energiebesparing](expanseos://settings/energy) | Schermbeveiliging, iPhone dimmen, sluimerstand van het scherm |\n| [Datum en tijd](expanseos://settings/dateTime) | 12-uurs of 24-uurs tijd, tijdzone |\n| [Meldingen](expanseos://settings/notifications) | Meldingsstroken, stille tijden, meldingen van iPhone-apps |\n| [Toegangscode en beveiliging](expanseos://settings/security) | Toegangscode van het bureaublad, vergrendelen, bewaarde wachtwoorden |\n| [Privacy](expanseos://settings/privacy) | Wat apps mogen gebruiken |\n| [Opslag](expanseos://settings/storage) | Gebruikte ruimte, zoeken naar bestanden, waar nieuwe bestanden worden bewaard |\n| [Backup](expanseos://settings/backup) | Een backup van ExpanseOS maken en terugzetten |\n\n::: more\nZie ook: [Je bureaublad aanpassen](expanseos://guide/personalize-your-desktop), [Resolutie en grootte wijzigen](expanseos://guide/resolution-and-size), [Vergrendelen en een code instellen](expanseos://guide/lock-and-passcode), [Backup maken en terugzetten](expanseos://guide/backup-and-restore)\n:::\n"
   },
   {
    "id": "browse-the-web",
@@ -740,6 +991,9 @@
     "WhatsApp",
     "Toon op monitor"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "ExpanseOS kan de meldingen tonen die je iPhone ontvangt, zoals nieuwe berichten en inlogcodes. Daarvoor gebruikt het een automatisering in de app Opdrachten van Apple, die je één keer instelt. Je hebt iOS 27 of nieuwer nodig.\n\n## Berichten instellen\n\n1. Open op de monitor de [Instellingen voor meldingen](expanseos://settings/notifications). Klik onder **iPhone-apps** op **Zo stel je het in**. **Bekijk video** toont de stappen.\n2. Klik op **Open opdracht**. Tik op je iPhone op **Voeg opdracht toe**.\n3. Ga in Opdrachten terug naar **Bibliotheek** en tik op **Automatisering**.\n4. Zet de schakelaar van de nieuwe automatisering aan.\n\nVraagt Opdrachten of de opdracht toegang tot Berichten mag hebben, tik dan op **Sta altijd toe**.\n\n## Een andere app instellen\n\nMaak per app één automatisering.\n\n1. Open in Opdrachten op je iPhone **Automatisering** en tik op de knop om toe te voegen.\n2. Kies **Melding** en kies daarna één app.\n3. Zet **Voer onmiddellijk uit** aan en tik op **Volgende**.\n4. Kies **Nieuwe lege automatisering**.\n5. Voeg de actie **Toon op monitor** toe.\n6. Stel **App**, **Titel**, **Tekst**, **Afzender** en **Ontvangers** in op de bijbehorende waarden van de melding.\n7. Tik op **Gereed**.\n\nDe app verschijnt na zijn eerste melding onder **iPhone-apps**. Klik er daar op om het uiterlijk van zijn meldingen te wijzigen of ze uit te zetten.\n\n## Een melding lezen en openen\n\nKlik op een melding om haar uit te vouwen en de hele tekst te lezen. **Kopieer** kopieert de tekst. **Open in** met de naam van de app opent de app.\n\n- Heb je dezelfde dienst als web-app in ExpanseOS geïnstalleerd, dan opent die op de monitor. Anders opent de app op je iPhone en toont de monitor het scherm van de iPhone tot je teruggaat naar ExpanseOS.\n- Met de kant-en-klare opdracht voor Berichten opent een bericht in zijn eigen gesprek. Moet ExpanseOS de afzender opzoeken, dan vraagt je iPhone eenmalig om toegang tot je contacten.\n- Zolang dezelfde dienst in ExpanseOS open is en meldingen mag sturen, zie je alleen zijn eigen melding, niet ook nog een kopie van de iPhone.\n\nVan andere apps dan Berichten geeft iOS alleen de eerste 256 tekens door. Open de app om de rest te lezen.\n\n## Een inlogcode gebruiken\n\nEen melding met een code heeft een knop **Vul** als er op een webpagina een codeveld is geselecteerd. Anders heeft ze **Kopieer code**. De melding wordt na 3 minuten verwijderd.\n\n## Als er niets op de monitor verschijnt\n\n- Controleer of de automatisering aan staat in Opdrachten en is ingesteld op **Voer onmiddellijk uit**.\n- Controleer of de velden van **Toon op monitor** zijn ingevuld.\n- Controleer in de [Instellingen voor meldingen](expanseos://settings/notifications) of **Stil** uit staat en de app niet is uitgezet.\n- Houd je bureaublad op de monitor. Meldingen die binnenkomen terwijl het daar niet staat, worden niet later getoond.\n\nExpanseOS bewaart geen iPhone-meldingen. Ze zijn weg als het sluit.\n"
   },
   {
@@ -782,6 +1036,9 @@
     "code vergeten",
     "weglopen"
    ],
+   "apps": [
+    "com.pocketdesktop.system"
+   ],
    "body": "Druk op **⌥⌘L** (Alt+Win+L) of kies **Vergrendel nu** in het menu ExpanseOS, linksboven in de menubalk.\n\nTyp je bureaubladcode op de monitor om te ontgrendelen. Heb je er geen ingesteld, kies dan **Ontgrendel met iPhone** en bevestig met Face ID of de toegangscode van je iPhone.\n\n## Een code instellen\n\nDe bureaubladcode heeft zes cijfers. Ze staat los van de toegangscode van je iPhone, maar je iPhone moet wel eerst een toegangscode hebben.\n\n1. Open de [Instellingen voor toegangscode en beveiliging](expanseos://settings/security).\n2. Klik op **Stel toegangscode in…** en bevestig op je iPhone.\n3. Typ zes cijfers en typ ze daarna nog eens.\n\nDezelfde code wordt op de monitor gebruikt om je bewaarde wachtwoorden te tonen en in te vullen.\n\n## Automatisch vergrendelen\n\nAutomatisch vergrendelen staat uit tot je het kiest, tijdens de configuratie of in de [Instellingen voor toegangscode en beveiliging](expanseos://settings/security):\n\n- **Vergrendel bij inactiviteit** vergrendelt na 1, 5 of 15 minuten, of na 1 uur. Niet tijdens een video op volledig scherm, een presentatie of een opname.\n- **Vergrendel als de schermbeveiliging start of schermen in de slaapstand gaan.**\n- **Vergrendel als een scherm wordt verbonden.**\n\nKoppel je het scherm los terwijl het bureaublad is vergrendeld, dan is het nog vergrendeld als je weer verbindt.\n\nJe kunt ook kiezen wat het vergrendelde bureaublad toont. Wekkers, timers en batterijwaarschuwingen verschijnen altijd.\n\n## Als je je code vergeet\n\nKies op het vergrendelde bureaublad **Zet toegangscode terug…**. Bevestig op je iPhone dat jij het bent en kies een nieuwe code.\n"
   },
   {
@@ -823,6 +1080,9 @@
     "instellingen kwijt",
     "Notities",
     "overzetten"
+   ],
+   "apps": [
+    "com.pocketdesktop.system"
    ],
    "body": "ExpanseOS maakt na elke sessie een backup van je instellingen, bureaubladen en Notities in iCloud, als er iets is veranderd. De laatste 5 backups worden bewaard. Je moet op je iPhone zijn ingelogd bij iCloud.\n\nTwee dingen zitten niet in een backup:\n\n::: cards 2 key folder\n- **Wachtwoorden en inloggegevens.** Na het terugzetten log je opnieuw in op websites.\n- **Je andere bestanden.** Staat de map ExpanseOS in iCloud Drive, dan zijn ze daar al. Staat ze op deze iPhone, dan worden ze verwijderd als je de app verwijdert. Wil je de map verplaatsen, open dan [Instellingen voor opslag](expanseos://settings/storage) en kies **Verplaats naar iCloud…**.\n:::\n\n## Nu een backup maken\n\n1. Open de [Instellingen voor backup](expanseos://settings/backup).\n2. Klik op **Maak nu een backup**.\n\nWil je backups in een map bewaren in plaats van in iCloud, klik dan op dezelfde plek op **Wijzig…**.\n\n## Een backup terugzetten\n\n1. Open de [Instellingen voor backup](expanseos://settings/backup).\n2. Zoek onder **Zet terug** de gewenste backup en klik op **Zet terug…**.\n3. Controleer wat erin zit en klik op **Zet terug**.\n4. Sluit ExpanseOS en open het opnieuw om af te ronden.\n\nExpanseOS bewaart eerst een backup van wat er nu op de iPhone staat, zodat je terug kunt.\n\n## Overstappen op een nieuwe iPhone\n\nLog in met hetzelfde iCloud-account, installeer ExpanseOS en open het. De configuratie biedt je nieuwste iCloud-backup aan. Kies **Zet terug**.\n\nBiedt de configuratie die niet aan, bijvoorbeeld nadat je de app opnieuw hebt geïnstalleerd, rond dan de configuratie af en zet de backup terug via de [Instellingen voor backup](expanseos://settings/backup). Je backups staan er nog.\n"
   },
@@ -980,6 +1240,10 @@
     "video",
     "deze pagina werkt niet meer",
     "geheugen"
+   ],
+   "apps": [
+    "com.pocketdesktop.web",
+    "com.pocketdesktop.media"
    ],
    "body": "## Geluid klinkt op de verkeerde plek\n\n1. Klik op het geluidssymbool in de menubalk.\n2. Klik op **Kies uitvoer…**.\n3. Kies op je iPhone waar het geluid moet klinken.\n\nBluetooth-koptelefoons verschijnen daar nadat je ze op je iPhone in Instellingen › Bluetooth hebt gekoppeld.\n\nWordt de monitor leeg nadat je de speaker van de iPhone zelf hebt gekozen, kies dan in plaats daarvan het scherm of je koptelefoon voor het geluid en [verstuur feedback](expanseos://guide/contact-support).\n\n## Het volume verandert niet\n\nZegt het geluidsmenu dat het volume op het scherm wordt ingesteld, gebruik dan de knoppen of afstandsbediening van je monitor of tv. Via HDMI regelt het scherm het volume en veranderen de knoppen van de iPhone het niet.\n\n## Er is geen geluid\n\n- Controleer of de monitor speakers heeft. Veel monitoren hebben die niet. Heeft de jouwe er geen, gebruik dan een koptelefoon of sluit speakers aan.\n- Controleer of het geluid van de monitor of tv niet uit staat.\n- Controleer of de video of website zelf niet gedempt is.\n\n## \"Deze pagina werkt niet meer\"\n\nDe pagina gebruikte te veel geheugen of liep tegen een probleem aan. iOS beperkt hoeveel geheugen elke webpagina mag gebruiken en stopt een pagina die erboven komt.\n\n1. Klik op **Laad opnieuw**.\n2. Gebeurt het weer, sluit dan andere tabbladen en vensters die je niet nodig hebt en laad de pagina opnieuw.\n3. Is de pagina nog steeds te zwaar, zet dan extensies uit die je niet nodig hebt.\n\n## Video hapert\n\n- Kies een lagere kwaliteit in de videospeler.\n- Gebruik je AirPlay, probeer dan een kabel.\n- Is je iPhone heet, laat hem dan afkoelen. iOS vertraagt hem als hij te warm is.\n\n::: more\nZie ook: [Surfen op het web](expanseos://guide/browse-the-web), [Batterij, opladen en warmte](expanseos://guide/battery-charging-and-heat)\n:::\n"
   },

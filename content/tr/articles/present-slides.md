@@ -3,6 +3,7 @@ title: Slayt sunun
 summary: PowerPoint, Keynote veya PDF slaytlarını monitörde gösterin; notlarınız iPhone’da olsun.
 tags: [sunum, sunu, slayt gösterisi, slayt, PowerPoint, Keynote, PDF, konuşmacı notları, sunucu, kumanda, projektör]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 Slaytlarınız monitörü doldurur; iPhone ekranınız notlarınızı ve sonraki slaytı gösterir.

@@ -2,6 +2,7 @@
 title: Blocca la scrivania e imposta un codice
 summary: Blocca il monitor quando ti allontani e sbloccalo con un codice o con l’iPhone.
 tags: [blocco, bloccare, codice, password, passcode, sicurezza, Face ID, privacy, blocco automatico, codice dimenticato]
+apps: [com.pocketdesktop.system]
 ---
 
 Premi **⌥⌘L** (Alt+Win+L), o scegli **Blocca ora** dal menu ExpanseOS in alto a sinistra nella barra dei menu.

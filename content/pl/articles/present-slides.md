@@ -3,6 +3,7 @@ title: Prezentuj slajdy
 summary: Pokazuj slajdy PowerPoint, Keynote lub PDF na wyświetlaczu, a notatki miej na iPhonie.
 tags: [prezentacja, pokaz slajdów, PowerPoint, Keynote, PDF, notatki prelegenta, prelegent, pilot, projektor]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 Slajdy wypełniają wyświetlacz, a ekran iPhone’a pokazuje notatki i następny slajd.

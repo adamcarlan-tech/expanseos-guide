@@ -3,6 +3,7 @@ title: Present slides
 summary: Show PowerPoint, Keynote or PDF slides on the display, with your notes on the iPhone.
 tags: [present, presentation, slideshow, PowerPoint, Keynote, PDF, speaker notes, presenter, clicker, projector]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 Your slides fill the display, and your iPhone screen shows your notes and the next slide.

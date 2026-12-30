@@ -2,6 +2,7 @@
 title: Календарь, Напоминания и Контакты
 summary: Просматривайте и меняйте то, что уже есть на iPhone.
 tags: [календарь, напоминания, контакты, событие, встреча, список дел, адресная книга, Google Календарь, Exchange, разрешение, приглашение]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 Эти три приложения показывают то, что уже есть на iPhone. Изменения, сделанные здесь, появляются и на iPhone.

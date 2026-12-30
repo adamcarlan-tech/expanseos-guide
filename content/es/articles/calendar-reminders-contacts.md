@@ -2,6 +2,7 @@
 title: Calendario, Recordatorios y Contactos
 summary: Consulta y cambia lo que ya tienes en el iPhone.
 tags: [calendario, recordatorios, contactos, evento, cita, tareas, agenda, Google Calendar, Exchange, permisos, invitar]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 Estas tres apps muestran lo que ya tienes en el iPhone. Cuando cambias algo aquí, también cambia en el iPhone.

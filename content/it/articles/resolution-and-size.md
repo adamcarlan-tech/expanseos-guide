@@ -2,6 +2,7 @@
 title: Cambia risoluzione e dimensioni
 summary: Ingrandisci o rimpicciolisci il testo e sistema un’immagine che non entra nel display.
 tags: [scala, zoom, dimensione testo, overscan, ultrawide, 4k, immagine allungata, immagine tagliata, risoluzione]
+apps: [com.pocketdesktop.system]
 ---
 
 Per ingrandire o rimpicciolire menu, pulsanti e testo, apri [Display e aspetto](expanseos://settings/display) e scegli una misura in **Dimensione dell’interfaccia**.

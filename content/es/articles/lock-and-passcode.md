@@ -2,6 +2,7 @@
 title: Bloquear el escritorio con un código
 summary: Bloquea el monitor cuando te alejes y desbloquéalo con un código o con el iPhone.
 tags: [bloquear, bloqueo, código, contraseña, seguridad, Face ID, privacidad, bloqueo automático, olvidé el código]
+apps: [com.pocketdesktop.system]
 ---
 
 Pulsa **⌥⌘L** (Alt+Win+L) o elige **Bloquear ahora** en el menú ExpanseOS, arriba a la izquierda de la barra de menús.

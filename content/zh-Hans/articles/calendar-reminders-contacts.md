@@ -2,6 +2,7 @@
 title: 日历、提醒事项和联系人
 summary: 查看和更改iPhone上已有的内容。
 tags: [日历, 提醒事项, 联系人, 通讯录, 日程, 约会, 待办, Google日历, Exchange, 权限, 邀请]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 这三个App显示的是iPhone上已有的内容。你在这里所做的更改，iPhone上也会随之更改。

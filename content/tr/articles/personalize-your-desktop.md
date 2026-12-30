@@ -2,6 +2,7 @@
 title: Masaüstünüzü kişiselleştirin
 summary: Arka planı, renkleri, simgeleri ve Dock’u değiştirin.
 tags: [duvar kağıdı, duvar kagidi, arka plan, koyu mod, açık mod, vurgu rengi, tema, simgeler]
+apps: [com.pocketdesktop.system]
 ---
 
 Görünümün çoğu iki yerdedir: [Ekran ve Görünüm](expanseos://settings/display) ve [Masaüstü ve Dock](expanseos://settings/desktopDock).

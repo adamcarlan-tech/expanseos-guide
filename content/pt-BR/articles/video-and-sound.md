@@ -2,6 +2,7 @@
 title: Problemas com vídeo e som
 summary: Escolha onde o som toca, mude o volume e recarregue uma página que parou.
 tags: [som, áudio, volume, mudo, sem som, alto-falantes, fones, HDMI, AirPods, saída, vídeo, esta página parou de funcionar, memória]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## O som toca no lugar errado

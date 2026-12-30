@@ -2,6 +2,7 @@
 title: Calendar, Reminders and Contacts
 summary: See and change what is already on your iPhone.
 tags: [calendar, reminders, contacts, event, appointment, to-do, address book, Google Calendar, Exchange, permission, invite]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 These three apps show what is already on your iPhone. When you change something here, it changes on your iPhone too.

@@ -2,6 +2,7 @@
 title: 视频和声音问题
 summary: 选取声音播放位置、调整音量，并重新载入停止运行的页面。
 tags: [声音, 音频, 音量, 静音, 扬声器, 耳机, HDMI, AirPods, 输出, 视频, 此页面已停止运行, 内存]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## 声音从错误的设备播放

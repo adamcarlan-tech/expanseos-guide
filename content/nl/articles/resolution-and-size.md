@@ -2,6 +2,7 @@
 title: Resolutie en grootte wijzigen
 summary: Maak tekst groter of kleiner, en los op dat het beeld niet past.
 tags: [schaal, zoom, tekstgrootte, lettergrootte, overscan, ultrawide, breedbeeld, 4k, uitgerekt, afgesneden]
+apps: [com.pocketdesktop.system]
 ---
 
 Wil je menu’s, knoppen en tekst groter of kleiner maken? Open [Scherm en weergave](expanseos://settings/display) en kies een grootte bij **Interfacegrootte**.

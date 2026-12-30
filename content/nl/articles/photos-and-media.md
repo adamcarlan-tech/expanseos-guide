@@ -2,6 +2,7 @@
 title: Foto’s, video’s en muziek
 summary: Blader door de foto’s op je iPhone en speel video- en audiobestanden af.
 tags: [foto’s, fotos, afbeeldingen, diavoorstelling, video, muziek, mediaspeler, MP4, MP3, ondertiteling, live photo, albums]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## Je foto’s bekijken

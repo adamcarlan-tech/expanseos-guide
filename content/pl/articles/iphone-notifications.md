@@ -2,6 +2,7 @@
 title: Powiadomienia iPhone’a na monitorze
 summary: Wiadomości, kody logowania i inne powiadomienia na pulpicie dzięki aplikacji Skróty firmy Apple.
 tags: [powiadomienia, Wiadomości, SMS, kod weryfikacyjny, dwuskładnikowe, 2FA, Skróty, automatyzacja, WhatsApp, Pokaż na monitorze]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS może pokazywać powiadomienia z iPhone’a, np. nowe wiadomości i kody logowania. Korzysta z automatyzacji w aplikacji Skróty firmy Apple, którą konfigurujesz raz. Potrzebujesz iOS 27 lub nowszego.

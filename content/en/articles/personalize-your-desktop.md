@@ -2,6 +2,7 @@
 title: Personalize your desktop
 summary: Change the background, colors, icons and Dock.
 tags: [wallpaper, background, dark mode, light mode, accent color, theme, icons]
+apps: [com.pocketdesktop.system]
 ---
 
 Most of the look is in two places: [Display & Appearance](expanseos://settings/display) and [Desktop & Dock](expanseos://settings/desktopDock).

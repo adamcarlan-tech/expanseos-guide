@@ -3,6 +3,7 @@ title: Apresente slides
 summary: Mostre slides do PowerPoint, Keynote ou PDF no monitor, com as notas no iPhone.
 tags: [apresentar, apresentação, slideshow, PowerPoint, Keynote, PDF, notas do apresentador, passador de slides, projetor]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 Os slides preenchem o monitor, e a tela do iPhone mostra suas notas e o próximo slide.

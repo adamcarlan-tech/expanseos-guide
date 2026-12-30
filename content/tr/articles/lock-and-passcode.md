@@ -2,6 +2,7 @@
 title: Kilitleme ve parola
 summary: Başından ayrılırken monitörü kilitleyin; parolayla veya iPhone’unuzla açın.
 tags: [kilit, kilitleme, parola, şifre, sifre, güvenlik, Face ID, gizlilik, otomatik kilit, parolamı unuttum, şifremi unuttum]
+apps: [com.pocketdesktop.system]
 ---
 
 **⌥⌘L** (Alt+Win+L) tuşlarına basın veya menü çubuğunun sol üstündeki ExpanseOS menüsünden **Şimdi Kilitle**’yi seçin.

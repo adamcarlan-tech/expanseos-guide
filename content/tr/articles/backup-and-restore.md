@@ -2,6 +2,7 @@
 title: Yedekleme ve geri yükleme
 summary: Otomatik yedekler neleri içerir ve bu veya yeni bir iPhone’da nasıl geri yüklenir.
 tags: [yedek, yedekleme, geri yükleme, iCloud, yeni iPhone, yeniden yükleme, kaybolan ayarlar, Notlar, aktarma]
+apps: [com.pocketdesktop.system]
 ---
 
 ExpanseOS, bir şey değiştiyse her oturumdan sonra ayarlarınızı, masaüstlerinizi ve Notlar’ı iCloud’a yedekler. Son 5 yedeği saklar. iPhone’unuzda iCloud’da oturum açmış olmanız gerekir.

@@ -2,6 +2,7 @@
 title: Problemas de vídeo y sonido
 summary: Elige por dónde suena, cambia el volumen y recarga una página que se detuvo.
 tags: [sonido, audio, volumen, silencio, mute, altavoces, bocinas, auriculares, HDMI, AirPods, salida, vídeo, esta página dejó de funcionar, memoria]
+apps: [com.pocketdesktop.web, com.pocketdesktop.media]
 ---
 
 ## El sonido sale por donde no debe

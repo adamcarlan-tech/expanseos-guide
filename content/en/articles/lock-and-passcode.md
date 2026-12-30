@@ -2,6 +2,7 @@
 title: Lock your desktop and set a passcode
 summary: Lock the monitor when you step away and unlock it with a passcode or your iPhone.
 tags: [lock, passcode, password, security, Face ID, privacy, auto-lock, forgot passcode, step away]
+apps: [com.pocketdesktop.system]
 ---
 
 Press **⌥⌘L** (Alt+Win+L), or choose **Lock Now** from the ExpanseOS menu at the top left of the menu bar.

@@ -2,6 +2,7 @@
 title: Agenda, Herinneringen en Contacten
 summary: Bekijk en wijzig wat al op je iPhone staat.
 tags: [agenda, kalender, herinneringen, contacten, activiteit, afspraak, taak, to-do, adresboek, Google Agenda, Exchange, toestemming, uitnodigen]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 Deze drie apps tonen wat al op je iPhone staat. Als je hier iets wijzigt, verandert het ook op je iPhone.

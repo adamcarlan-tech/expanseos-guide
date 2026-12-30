@@ -2,6 +2,7 @@
 title: Fotos, vídeos e música
 summary: Veja as fotos do iPhone e reproduza arquivos de vídeo e áudio.
 tags: [fotos, imagens, apresentação de slides, vídeo, música, player de mídia, MP4, MP3, legendas, live photo, álbuns]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## Ver suas fotos

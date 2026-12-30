@@ -2,6 +2,7 @@
 title: 캘린더, 미리 알림, 연락처
 summary: iPhone에 이미 있는 내용을 보고 바꿉니다.
 tags: [캘린더, 달력, 일정, 미리 알림, 할 일, 연락처, 주소록, 이벤트, Google 캘린더, Exchange, 권한, 초대]
+apps: [com.pocketdesktop.calendar, com.pocketdesktop.reminders, com.pocketdesktop.contacts]
 ---
 
 세 앱은 iPhone에 이미 있는 내용을 보여 줍니다. 여기에서 바꾸면 iPhone에서도 바뀝니다.

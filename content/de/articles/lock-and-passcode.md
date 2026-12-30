@@ -2,6 +2,7 @@
 title: Sperren und Code festlegen
 summary: Den Monitor beim Weggehen sperren und mit Code oder iPhone entsperren.
 tags: [sperren, Sperre, Code, Passcode, Kennwort, Passwort, Sicherheit, Face ID, Datenschutz, automatische Sperre, Code vergessen]
+apps: [com.pocketdesktop.system]
 ---
 
 Drücke **⌥⌘L** (Alt+Win+L) oder wähle **Jetzt sperren** im ExpanseOS-Menü oben links in der Menüleiste.

@@ -3,6 +3,7 @@ title: 演示幻灯片
 summary: 在显示器上放映PowerPoint、Keynote或PDF幻灯片，备注显示在iPhone上。
 tags: [演示, 放映, 幻灯片, PPT, PowerPoint, Keynote, PDF, 演讲者备注, 演讲者视图, 翻页笔, 投影仪]
 app: com.pocketdesktop.office
+apps: [com.pocketdesktop.pdf]
 ---
 
 幻灯片会填满显示器，iPhone屏幕则显示备注和下一张幻灯片。

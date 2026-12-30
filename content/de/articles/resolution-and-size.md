@@ -2,6 +2,7 @@
 title: Auflösung und Größe ändern
 summary: Text vergrößern oder verkleinern und ein unpassendes Bild korrigieren.
 tags: [Skalierung, Zoom, Textgröße, Schriftgröße, Overscan, Ultrawide, 4K, verzerrt, gestreckt, abgeschnitten, Auflösung]
+apps: [com.pocketdesktop.system]
 ---
 
 Um Menüs, Tasten und Text zu vergrößern oder zu verkleinern, öffne [Display & Darstellung](expanseos://settings/display) und wähle unter **Oberflächengröße** eine Größe.

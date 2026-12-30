@@ -2,6 +2,7 @@
 title: Vergrendelen en een code instellen
 summary: Vergrendel de monitor als je wegloopt en ontgrendel hem met een code of je iPhone.
 tags: [vergrendelen, slot, toegangscode, wachtwoord, beveiliging, Face ID, privacy, automatisch vergrendelen, code vergeten, weglopen]
+apps: [com.pocketdesktop.system]
 ---
 
 Druk op **⌥⌘L** (Alt+Win+L) of kies **Vergrendel nu** in het menu ExpanseOS, linksboven in de menubalk.

@@ -2,6 +2,7 @@
 title: Фото, видео и музыка
 summary: Просматривайте фото с iPhone и воспроизводите видео и аудио.
 tags: [фото, фотографии, картинки, слайд-шоу, видео, музыка, медиаплеер, плеер, MP4, MP3, субтитры, live photo, альбомы]
+apps: [com.pocketdesktop.photos, com.pocketdesktop.media]
 ---
 
 ## Ваши фото

@@ -2,6 +2,7 @@
 title: 데스크탑 잠금 및 암호 설정
 summary: 자리를 비울 때 디스플레이를 잠그고 암호나 iPhone으로 잠금 해제합니다.
 tags: [잠금, 암호, 비밀번호, 보안, Face ID, 개인정보, 자동 잠금, 암호 분실, 자리 비움]
+apps: [com.pocketdesktop.system]
 ---
 
 **⌥⌘L**(Alt+Win+L)을 누르거나 메뉴 막대 왼쪽 위의 ExpanseOS 메뉴에서 **지금 잠금**을 선택합니다.

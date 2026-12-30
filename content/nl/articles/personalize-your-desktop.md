@@ -2,6 +2,7 @@
 title: Je bureaublad aanpassen
 summary: Wijzig de achtergrond, kleuren, symbolen en het Dock.
 tags: [wallpaper, achtergrond, bureaubladfoto, donkere modus, lichte modus, accentkleur, thema, symbolen, pictogrammen, iconen]
+apps: [com.pocketdesktop.system]
 ---
 
 Het uiterlijk regel je vooral op twee plekken: [Scherm en weergave](expanseos://settings/display) en [Bureaublad en Dock](expanseos://settings/desktopDock).

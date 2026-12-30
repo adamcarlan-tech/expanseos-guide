@@ -2,6 +2,7 @@
 title: デスクトップをカスタマイズする
 summary: 背景、色、アイコン、Dockを変更します。
 tags: [壁紙, 背景, ダークモード, ライトモード, アクセントカラー, テーマ, アイコン, カスタマイズ]
+apps: [com.pocketdesktop.system]
 ---
 
 見た目の設定の多くは、[ディスプレイと外観](expanseos://settings/display)と[デスクトップとDock](expanseos://settings/desktopDock)の2か所にあります。

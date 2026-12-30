@@ -2,6 +2,7 @@
 title: Zablokuj pulpit i ustaw kod
 summary: Blokuj monitor, gdy odchodzisz, i odblokowuj go kodem lub iPhone’em.
 tags: [blokada, kod, hasło, zabezpieczenia, Face ID, prywatność, automatyczna blokada, zapomniany kod, odejście od komputera]
+apps: [com.pocketdesktop.system]
 ---
 
 Naciśnij **⌥⌘L** (Alt+Win+L) albo wybierz **Zablokuj teraz** z menu ExpanseOS w lewym górnym rogu paska menu.

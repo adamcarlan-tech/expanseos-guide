@@ -2,6 +2,7 @@
 title: Personalizza la scrivania
 summary: Cambia sfondo, colori, icone e Dock.
 tags: [sfondo, wallpaper, modalità scura, modalità chiara, colore accento, tema, icone, personalizzare]
+apps: [com.pocketdesktop.system]
 ---
 
 L’aspetto si regola quasi tutto in due punti: [Display e aspetto](expanseos://settings/display) e [Scrivania e Dock](expanseos://settings/desktopDock).
