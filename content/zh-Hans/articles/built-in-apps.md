@@ -15,11 +15,11 @@ tags: [应用, 软件, 计算器, 时钟, 捕捉, 截屏, 查看器, PDF, 文稿
 
 ## 文稿
 
-::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf
+::: cards com.pocketdesktop.text com.pocketdesktop.office#documents com.pocketdesktop.office#spreadsheets com.pocketdesktop.office#presentations com.pocketdesktop.pdf
 - **[备忘录](expanseos://app/com.pocketdesktop.text)**：在显示器或iPhone上写备忘录。请参阅[写备忘录](expanseos://guide/notes)。
-- **文稿**：阅读Word和Pages文稿，编辑文本和RTF文件。
-- **电子表格**：阅读Excel工作簿和CSV文件。
-- **演示文稿**：阅读和演示PowerPoint与Keynote文件。请参阅[打开和编辑Office文稿](expanseos://guide/office-documents)。
+- **[文稿](expanseos://app/com.pocketdesktop.office%23documents)**：阅读Word和Pages文稿，编辑文本和RTF文件。
+- **[电子表格](expanseos://app/com.pocketdesktop.office%23spreadsheets)**：阅读Excel工作簿和CSV文件。
+- **[演示文稿](expanseos://app/com.pocketdesktop.office%23presentations)**：阅读和演示PowerPoint与Keynote文件。请参阅[打开和编辑Office文稿](expanseos://guide/office-documents)。
 - **[查看器](expanseos://app/com.pocketdesktop.pdf)**：打开PDF和图像。可以添加标记、填写PDF表单，以及裁剪、旋转图像或调整图像大小。
 :::
 

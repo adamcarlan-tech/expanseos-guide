@@ -15,11 +15,11 @@ tags: [アプリ, 計算機, 時計, キャプチャ, スクリーンショッ�
 
 ## 書類
 
-::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf
+::: cards com.pocketdesktop.text com.pocketdesktop.office#documents com.pocketdesktop.office#spreadsheets com.pocketdesktop.office#presentations com.pocketdesktop.pdf
 - **[メモ](expanseos://app/com.pocketdesktop.text):** ディスプレイでもiPhoneでもメモを書けます。[メモを書く](expanseos://guide/notes)を参照してください。
-- **書類:** WordとPagesの書類を読み、テキストとRTFのファイルを編集します。
-- **スプレッドシート:** ExcelのブックとCSVファイルを読みます。
-- **プレゼンテーション:** PowerPointとKeynoteのファイルを表示して発表します。[Office書類を開いて編集する](expanseos://guide/office-documents)を参照してください。
+- **[書類](expanseos://app/com.pocketdesktop.office%23documents):** WordとPagesの書類を読み、テキストとRTFのファイルを編集します。
+- **[スプレッドシート](expanseos://app/com.pocketdesktop.office%23spreadsheets):** ExcelのブックとCSVファイルを読みます。
+- **[プレゼンテーション](expanseos://app/com.pocketdesktop.office%23presentations):** PowerPointとKeynoteのファイルを表示して発表します。[Office書類を開いて編集する](expanseos://guide/office-documents)を参照してください。
 - **[ビューア](expanseos://app/com.pocketdesktop.pdf):** PDFと画像を開きます。マークアップ、PDFフォームへの入力、画像の切り取り、回転、サイズ変更ができます。
 :::
 

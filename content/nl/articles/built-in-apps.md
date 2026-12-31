@@ -15,11 +15,11 @@ Deze apps zijn direct te gebruiken, je hoeft niets te installeren. Open ze vanui
 
 ## Documenten
 
-::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf
+::: cards com.pocketdesktop.text com.pocketdesktop.office#documents com.pocketdesktop.office#spreadsheets com.pocketdesktop.office#presentations com.pocketdesktop.pdf
 - **[Notities](expanseos://app/com.pocketdesktop.text):** schrijf notities op de monitor of op je iPhone. Zie [Notities schrijven](expanseos://guide/notes).
-- **Documenten:** lees documenten van Word en Pages, en bewerk tekst- en RTF-bestanden.
-- **Spreadsheets:** lees Excel-werkmappen en CSV-bestanden.
-- **Presentaties:** lees en presenteer PowerPoint- en Keynote-bestanden. Zie [Office-documenten openen en bewerken](expanseos://guide/office-documents).
+- **[Documenten](expanseos://app/com.pocketdesktop.office%23documents):** lees documenten van Word en Pages, en bewerk tekst- en RTF-bestanden.
+- **[Spreadsheets](expanseos://app/com.pocketdesktop.office%23spreadsheets):** lees Excel-werkmappen en CSV-bestanden.
+- **[Presentaties](expanseos://app/com.pocketdesktop.office%23presentations):** lees en presenteer PowerPoint- en Keynote-bestanden. Zie [Office-documenten openen en bewerken](expanseos://guide/office-documents).
 - **[Viewer](expanseos://app/com.pocketdesktop.pdf):** open pdf’s en afbeeldingen. Je kunt er markeringen op zetten, pdf-formulieren invullen en afbeeldingen bijsnijden, roteren of van formaat veranderen.
 :::
 

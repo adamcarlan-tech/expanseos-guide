@@ -15,11 +15,11 @@ tags: [приложения, программы, калькулятор, час�
 
 ## Документы
 
-::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf
+::: cards com.pocketdesktop.text com.pocketdesktop.office#documents com.pocketdesktop.office#spreadsheets com.pocketdesktop.office#presentations com.pocketdesktop.pdf
 - **[Заметки](expanseos://app/com.pocketdesktop.text):** пишите заметки на мониторе или на iPhone. См. [Заметки](expanseos://guide/notes).
-- **Документы:** чтение документов Word и Pages, редактирование текстовых файлов и RTF.
-- **Таблицы:** чтение книг Excel и файлов CSV.
-- **Презентации:** чтение и показ файлов PowerPoint и Keynote. См. [Документы Office](expanseos://guide/office-documents).
+- **[Документы](expanseos://app/com.pocketdesktop.office%23documents):** чтение документов Word и Pages, редактирование текстовых файлов и RTF.
+- **[Таблицы](expanseos://app/com.pocketdesktop.office%23spreadsheets):** чтение книг Excel и файлов CSV.
+- **[Презентации](expanseos://app/com.pocketdesktop.office%23presentations):** чтение и показ файлов PowerPoint и Keynote. См. [Документы Office](expanseos://guide/office-documents).
 - **[Просмотр](expanseos://app/com.pocketdesktop.pdf):** открывает PDF и изображения. Можно делать пометки, заполнять формы PDF, обрезать, поворачивать и менять размер изображений.
 :::
 

@@ -15,11 +15,11 @@ These apps are ready to use, with nothing to install. Open them from the [Launch
 
 ## Documents
 
-::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf
+::: cards com.pocketdesktop.text com.pocketdesktop.office#documents com.pocketdesktop.office#spreadsheets com.pocketdesktop.office#presentations com.pocketdesktop.pdf
 - **[Notes](expanseos://app/com.pocketdesktop.text):** write notes on the monitor or on your iPhone. See [Write notes](expanseos://guide/notes).
-- **Documents:** read Word and Pages documents, and edit text and RTF files.
-- **Spreadsheets:** read Excel workbooks and CSV files.
-- **Presentations:** read and present PowerPoint and Keynote files. See [Open and edit Office documents](expanseos://guide/office-documents).
+- **[Documents](expanseos://app/com.pocketdesktop.office%23documents):** read Word and Pages documents, and edit text and RTF files.
+- **[Spreadsheets](expanseos://app/com.pocketdesktop.office%23spreadsheets):** read Excel workbooks and CSV files.
+- **[Presentations](expanseos://app/com.pocketdesktop.office%23presentations):** read and present PowerPoint and Keynote files. See [Open and edit Office documents](expanseos://guide/office-documents).
 - **[Viewer](expanseos://app/com.pocketdesktop.pdf):** open PDFs and images. You can mark them up, fill in PDF forms, and crop, rotate or resize images.
 :::
 

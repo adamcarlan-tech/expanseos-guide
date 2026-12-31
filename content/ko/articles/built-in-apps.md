@@ -15,11 +15,11 @@ tags: [앱, 계산기, 시계, 캡처, 스크린샷, 뷰어, PDF, 문서, 스프
 
 ## 문서
 
-::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf
+::: cards com.pocketdesktop.text com.pocketdesktop.office#documents com.pocketdesktop.office#spreadsheets com.pocketdesktop.office#presentations com.pocketdesktop.pdf
 - **[메모](expanseos://app/com.pocketdesktop.text):** 디스플레이나 iPhone에서 메모를 씁니다. [메모 작성하기](expanseos://guide/notes)를 참조하십시오.
-- **문서:** Word와 Pages 문서를 읽고, 텍스트 및 RTF 파일을 편집합니다.
-- **스프레드시트:** Excel 통합 문서와 CSV 파일을 읽습니다.
-- **프레젠테이션:** PowerPoint와 Keynote 파일을 읽고 발표합니다. [Office 문서 열고 편집하기](expanseos://guide/office-documents)를 참조하십시오.
+- **[문서](expanseos://app/com.pocketdesktop.office%23documents):** Word와 Pages 문서를 읽고, 텍스트 및 RTF 파일을 편집합니다.
+- **[스프레드시트](expanseos://app/com.pocketdesktop.office%23spreadsheets):** Excel 통합 문서와 CSV 파일을 읽습니다.
+- **[프레젠테이션](expanseos://app/com.pocketdesktop.office%23presentations):** PowerPoint와 Keynote 파일을 읽고 발표합니다. [Office 문서 열고 편집하기](expanseos://guide/office-documents)를 참조하십시오.
 - **[뷰어](expanseos://app/com.pocketdesktop.pdf):** PDF와 이미지를 엽니다. 마크업하고, PDF 양식을 작성하고, 이미지를 자르거나 회전하거나 크기를 조절할 수 있습니다.
 :::
 

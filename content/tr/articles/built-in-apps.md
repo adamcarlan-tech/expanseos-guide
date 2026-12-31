@@ -15,11 +15,11 @@ Bu uygulamalar kullanıma hazırdır, hiçbir şey yüklemeniz gerekmez. [Launch
 
 ## Belgeler
 
-::: cards com.pocketdesktop.text doc.text tablecells play.rectangle com.pocketdesktop.pdf
+::: cards com.pocketdesktop.text com.pocketdesktop.office#documents com.pocketdesktop.office#spreadsheets com.pocketdesktop.office#presentations com.pocketdesktop.pdf
 - **[Notlar](expanseos://app/com.pocketdesktop.text):** monitörde veya iPhone’unuzda not yazın. [Not yazın](expanseos://guide/notes) konusuna bakın.
-- **Belgeler:** Word ve Pages belgelerini okuyun, metin ve RTF dosyalarını düzenleyin.
-- **Elektronik Tablolar:** Excel çalışma kitaplarını ve CSV dosyalarını okuyun.
-- **Sunumlar:** PowerPoint ve Keynote dosyalarını okuyun ve sunun. [Office belgelerini açın ve düzenleyin](expanseos://guide/office-documents) konusuna bakın.
+- **[Belgeler](expanseos://app/com.pocketdesktop.office%23documents):** Word ve Pages belgelerini okuyun, metin ve RTF dosyalarını düzenleyin.
+- **[Elektronik Tablolar](expanseos://app/com.pocketdesktop.office%23spreadsheets):** Excel çalışma kitaplarını ve CSV dosyalarını okuyun.
+- **[Sunumlar](expanseos://app/com.pocketdesktop.office%23presentations):** PowerPoint ve Keynote dosyalarını okuyun ve sunun. [Office belgelerini açın ve düzenleyin](expanseos://guide/office-documents) konusuna bakın.
 - **[Görüntüleyici](expanseos://app/com.pocketdesktop.pdf):** PDF’leri ve görüntüleri açın. Üzerlerine işaretleme yapabilir, PDF formlarını doldurabilir ve görüntüleri kırpabilir, döndürebilir veya yeniden boyutlandırabilirsiniz.
 :::
 
