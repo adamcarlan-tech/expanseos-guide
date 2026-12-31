@@ -19,8 +19,10 @@ Dropboxのファイルを開くと、次のメッセージが表示され、フ�
 
 1. iPhoneでDropboxのファイルを変更した場合は、アップロードが終わるまで待ちます。
 2. Dropbox Appで、**Personal**をタップして、設定の歯車をタップします。
-3. **Native Files Integration**、**キャッシュを消去**の順にタップします。
-4. ExpanseOSで[ファイル](expanseos://app/com.pocketdesktop.files)を開き、サイドバーの**Dropbox**を選択して、もう一度ファイルを開きます。
+3. **Native Files.app integration**、**キャッシュを消去**の順にタップします。
+4. ExpanseOSで[ファイル](expanseos://app/com.pocketdesktop.files)を開き、ファイルがあったDropboxのフォルダに移動して、1〜2分ほど表示したままにします。
+
+Dropboxの一覧が更新されると、見つからなかったファイルが再び表示されます。ファイルをもう一度ダウンロードする必要がある場合があります。
 
 これらの名前は、Dropbox側で変更される場合があります。
 

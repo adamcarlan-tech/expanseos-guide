@@ -19,8 +19,10 @@ Bu işe yaramazsa Dropbox uygulamasının önbelleğini temizleyin:
 
 1. iPhone’unuzda Dropbox dosyalarını değiştirdiyseniz önce yüklenmelerinin bitmesini bekleyin.
 2. Dropbox uygulamasında **Personal**, ardından ayarlar dişlisine dokunun.
-3. **Native Files Integration**, ardından **Clear Cache** öğesine dokunun.
-4. ExpanseOS’ta [Dosyalar](expanseos://app/com.pocketdesktop.files)’ı açın, kenar çubuğunda **Dropbox**’ı seçip dosyayı yeniden açın.
+3. **Native Files.app integration**, ardından **Clear Cache** öğesine dokunun.
+4. ExpanseOS’ta [Dosyalar](expanseos://app/com.pocketdesktop.files)’ı açın, dosyalarınızın bulunduğu Dropbox klasörüne gidin ve klasörü bir iki dakika ekranda açık bırakın.
+
+Dropbox listesini yenilediğinde eksik dosyalar geri gelir. Dosyaları yeniden indirmeniz gerekebilir.
 
 Dropbox uygulamasında bu adları değiştirebilir.
 

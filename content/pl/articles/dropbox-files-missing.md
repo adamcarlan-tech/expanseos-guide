@@ -19,8 +19,10 @@ Jeśli to nie pomaga, wyczyść pamięć podręczną aplikacji Dropbox:
 
 1. Jeśli na iPhonie zmieniasz pliki w Dropbox, najpierw poczekaj, aż się prześlą.
 2. W aplikacji Dropbox stuknij **Personal**, a potem koło zębate ustawień.
-3. Stuknij **Native Files Integration**, a potem **Wyczyść pamięć podręczną**.
-4. W ExpanseOS otwórz [Pliki](expanseos://app/com.pocketdesktop.files), wybierz **Dropbox** na pasku bocznym i otwórz plik ponownie.
+3. Stuknij **Native Files.app integration**, a potem **Wyczyść pamięć podręczną**.
+4. W ExpanseOS otwórz [Pliki](expanseos://app/com.pocketdesktop.files), przejdź do folderu Dropbox, w którym były pliki, i pozostaw go na ekranie przez minutę lub dwie.
+
+Brakujące pliki wrócą, gdy Dropbox odświeży swoją listę. Może być konieczne ponowne pobranie plików.
 
 Dropbox może zmienić te nazwy w swojej aplikacji.
 

@@ -19,8 +19,10 @@ tags: [Dropbox, 云盘, 文件, 缺失, 消失, 下载, 缓存, 同步]
 
 1. 如果你在iPhone上更改过Dropbox文件，请先等它们上传完毕。
 2. 在Dropbox App中轻点“**Personal**”，然后轻点设置齿轮。
-3. 轻点“**Native Files Integration**”，然后轻点“**清除缓存**”。
-4. 在ExpanseOS中打开“[文件](expanseos://app/com.pocketdesktop.files)”，在边栏中选择 **Dropbox**，再次打开该文件。
+3. 轻点“**Native Files.app integration**”，然后轻点“**清除缓存**”。
+4. 在ExpanseOS中打开“[文件](expanseos://app/com.pocketdesktop.files)”，前往文件原来所在的Dropbox文件夹，并让它在屏幕上停留一两分钟。
+
+Dropbox刷新列表后，缺失的文件会重新出现。你可能需要重新下载文件。
 
 Dropbox可能会在其App中更改这些名称。
 

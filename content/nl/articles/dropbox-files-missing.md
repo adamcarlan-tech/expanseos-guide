@@ -19,8 +19,10 @@ Helpt dat niet, wis dan de cache van de Dropbox-app:
 
 1. Heb je Dropbox-bestanden op je iPhone gewijzigd, wacht dan eerst tot ze zijn geüpload.
 2. Tik in de Dropbox-app op **Personal** en dan op het instellingentandwiel.
-3. Tik op **Native Files Integration** en dan op **Cache wissen**.
-4. Open in ExpanseOS [Bestanden](expanseos://app/com.pocketdesktop.files), selecteer **Dropbox** in de navigatiekolom en open het bestand opnieuw.
+3. Tik op **Native Files.app integration** en dan op **Cache wissen**.
+4. Open in ExpanseOS [Bestanden](expanseos://app/com.pocketdesktop.files), ga naar de Dropbox-map waarin je bestanden stonden en laat die een minuut of twee in beeld.
+
+De ontbrekende bestanden komen terug zodra Dropbox de lijst heeft ververst. Mogelijk moet je bestanden opnieuw downloaden.
 
 Dropbox kan deze namen in zijn app wijzigen.
 
